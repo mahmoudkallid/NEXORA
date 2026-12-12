@@ -1,0 +1,20 @@
+{
+  "laravel_version": "12.62.0",
+  "phpunit": {
+    "name": "C:\\Users\\MAHMOUD\\Desktop\\ملفاتي\\Nexora\\phpunit.xml",
+    "tests": "4",
+    "assertions": "284",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "0.863978"
+  },
+  "public_files_verified": 139,
+  "public_files_unchanged": true,
+  "original_frontend_files_verified": 198,
+  "original_frontend_unchanged": true,
+  "course_lock_unchanged": true,
+  "http_checks_passed": true,
+  "mysql_migrations_executed": false,
+  "visual_browser_check_executed": false
+}

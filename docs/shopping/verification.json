@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-25",
+  "laravel_tests": 142,
+  "laravel_assertions": 1615,
+  "shopping_tests": 17,
+  "browser_checks": 19,
+  "isolated_browser_contexts": 4,
+  "browser_exceptions": [],
+  "geometry_comparisons": 24,
+  "geometry_failures": 0,
+  "original_mysql_tables_preserved": 11,
+  "migration_applied": "2026_11_25_000009",
+  "original_css_files_unchanged": 21,
+  "checkout_and_stock_reservation_implemented": false
+}

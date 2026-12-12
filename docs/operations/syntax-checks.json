@@ -1,0 +1,390 @@
+[
+  {
+    "file": "app/Events/CommerceChanged.php",
+    "passed": true
+  },
+  {
+    "file": "app/Listeners/RecordPortalNotices.php",
+    "passed": true
+  },
+  {
+    "file": "app/Providers/AppServiceProvider.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/User/OfferController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/User/StoreSettingsController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/OfferReviewController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/OwnerCustomerController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/OwnerDataController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/PlatformSettingsController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/OperationsController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Front/NoticeController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Offer.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/OfferReview.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/StorePreference.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/PlatformPreference.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/OperationEvent.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/PortalNotice.php",
+    "passed": true
+  },
+  {
+    "file": "database/migrations/2026_11_27_000018_create_operations_and_offers.php",
+    "passed": true
+  },
+  {
+    "file": "database/migrations/2026_11_27_000019_add_operations_abilities.php",
+    "passed": true
+  },
+  {
+    "file": "routes/notices.php",
+    "passed": true
+  },
+  {
+    "file": "tests/Feature/OffersTest.php",
+    "passed": true
+  },
+  {
+    "file": "tests/Feature/OperationsTest.php",
+    "passed": true
+  },
+  {
+    "file": "tools/operations-parity-fixture.php",
+    "passed": true
+  },
+  {
+    "file": "tools/operations-db-check.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Product.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Mall.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Store.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Order.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/SubOrder.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/ShoppingCart.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Front/CheckoutController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Auth/AuthenticatedSessionController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/AdminPageController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/OwnerPageController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/User/VendorPageController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/FulfillmentController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Middleware/PortalAccess.php",
+    "passed": true
+  },
+  {
+    "file": "routes/catalog.php",
+    "passed": true
+  },
+  {
+    "file": "routes/customer.php",
+    "passed": true
+  },
+  {
+    "file": "routes/dashboard.php",
+    "passed": true
+  },
+  {
+    "file": "routes/owner.php",
+    "passed": true
+  },
+  {
+    "file": "routes/user.php",
+    "passed": true
+  },
+  {
+    "file": "routes/web.php",
+    "passed": true
+  },
+  {
+    "file": "config/nexora.php",
+    "passed": true
+  },
+  {
+    "file": "config/role-permession.php",
+    "passed": true
+  },
+  {
+    "file": "public/notices.js",
+    "passed": true
+  },
+  {
+    "file": "tools/operations-browser-checks.mjs",
+    "passed": true
+  },
+  {
+    "file": "tools/frontend-parity-checks.mjs",
+    "passed": true
+  },
+  {
+    "file": "public/admin/auth.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/client.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/metrics.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/operations.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/panda-login.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/registry.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/reports.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/shell.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/adapter.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/analytics.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/app.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/auth.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/client.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/ledger.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/manage.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/qr.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/analytics.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/app.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/auth-bridge.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/client.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/data.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/neon-lamp.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/views.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/account.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/auth-bridge.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/auth-template.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/client.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/home-count.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/model.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/order-client.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/orders.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/security.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/shop.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/two-factor-challenge.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/view.js",
+    "passed": true
+  },
+  {
+    "file": "public/fulfillment/auth.js",
+    "passed": true
+  },
+  {
+    "file": "public/fulfillment/camera.js",
+    "passed": true
+  },
+  {
+    "file": "public/fulfillment/client.js",
+    "passed": true
+  },
+  {
+    "file": "public/fulfillment/portal.js",
+    "passed": true
+  },
+  {
+    "file": "public/fulfillment/store.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/experience-v2.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/mall-bridge.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/motion.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/product.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/search.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/state.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/store.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/ui.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/data/catalog.js",
+    "passed": true
+  }
+]

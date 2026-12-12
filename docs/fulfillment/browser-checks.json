@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-26",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch",
+  "browser_contexts": 6,
+  "physical_camera_verified": false,
+  "checks": [
+    "mall manager creates a dedicated officer from the existing role-account area",
+    "each ready vendor branch receives a server-authenticated QR with existing print and download controls",
+    "browser demo identity cannot authenticate and an unenrolled officer cannot read orders",
+    "mandatory enrollment and recovery codes unlock the scoped SQL operations room without importing prototype bytes",
+    "subsequent login challenges the enrolled officer and accepts a single-use recovery code",
+    "operations room, order list and scanner retain their responsive layout at desktop and mobile widths",
+    "manual entry requires the trusted QR payload and repeated scans never duplicate receipt",
+    "assembly requires every branch and a lost success response cannot assemble or audit twice",
+    "customer sees real assembled status while delivery, payment and reservation consumption remain pending",
+    "an officer from another mall cannot read or scan the order",
+    "editing the officer preserves secrets and requires a fresh login for existing sessions",
+    "no uncaught JavaScript errors in officer, vendor, manager and customer journeys"
+  ],
+  "exceptions": []
+}

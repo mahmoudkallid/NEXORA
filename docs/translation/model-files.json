@@ -1,0 +1,32 @@
+[
+  {
+    "path": "onnx-community/opus-mt-ar-en/config.json",
+    "bytes": 1393,
+    "sha256": "8cb5557a45d9eeaf4f42cb95624ee7d687dbee37ea1670b80ecd924ea343cc16"
+  },
+  {
+    "path": "onnx-community/opus-mt-ar-en/generation_config.json",
+    "bytes": 288,
+    "sha256": "d1f620d2732198affbfda320d00c3a3c6608aa32441947e3a5c19caf2a720ae9"
+  },
+  {
+    "path": "onnx-community/opus-mt-ar-en/tokenizer.json",
+    "bytes": 6734647,
+    "sha256": "86c78b55d2428e4479e21ce4c27266f7c5e1d52bcabcadff29bfda77f6ad3200"
+  },
+  {
+    "path": "onnx-community/opus-mt-ar-en/tokenizer_config.json",
+    "bytes": 847,
+    "sha256": "0767c968ec39d0fef590b7869b417a01ef7d40aeae0644c89cf2ff9f5733a93a"
+  },
+  {
+    "path": "onnx-community/opus-mt-ar-en/onnx/decoder_model_merged_quantized.onnx",
+    "bytes": 187734036,
+    "sha256": "b7639a1150df9e7a48eb5e04ea8ad4d7100d8e97c72d547d9a175f7d6e7d4aed"
+  },
+  {
+    "path": "onnx-community/opus-mt-ar-en/onnx/encoder_model_quantized.onnx",
+    "bytes": 51765574,
+    "sha256": "7b8e80e9293d3debe958f16db24183b1f33ba442aae6fa7c9b0a595d7b6d8f72"
+  }
+]

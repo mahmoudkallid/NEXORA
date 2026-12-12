@@ -1,0 +1,246 @@
+[
+  {
+    "file": "app/Actions/GenerateTranslation.php",
+    "passed": true
+  },
+  {
+    "file": "app/Console/Commands/CheckTranslation.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Front/LocaleController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Front/TranslationController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Middleware/PortalLocale.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/ContentTranslation.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Concerns/TranslatesContent.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Mall.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Store.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Product.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Floor.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/ShoppingCart.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Front/CheckoutController.php",
+    "passed": true
+  },
+  {
+    "file": "bootstrap/app.php",
+    "passed": true
+  },
+  {
+    "file": "routes/web.php",
+    "passed": true
+  },
+  {
+    "file": "routes/translations.php",
+    "passed": true
+  },
+  {
+    "file": "config/translation.php",
+    "passed": true
+  },
+  {
+    "file": "database/migrations/2026_11_27_000020_create_content_translations.php",
+    "passed": true
+  },
+  {
+    "file": "tests/Feature/TranslationTest.php",
+    "passed": true
+  },
+  {
+    "file": "tools/translation-db-check.php",
+    "passed": true
+  },
+  {
+    "file": "public/customer/auth-bridge.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/account.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/model.js",
+    "passed": true
+  },
+  {
+    "file": "public/script.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/app.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/neon-lamp.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/data.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/views.js",
+    "passed": true
+  },
+  {
+    "file": "public/owner/analytics.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/shell.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/registry.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/metrics.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/reports.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/operations.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/app.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/adapter.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/ledger.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/analytics.js",
+    "passed": true
+  },
+  {
+    "file": "public/vendor/manage.js",
+    "passed": true
+  },
+  {
+    "file": "public/mall/mall-data.js",
+    "passed": true
+  },
+  {
+    "file": "public/mall/mall.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/data/catalog.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/experience-v2.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/mall-bridge.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/product.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/state.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/store.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/ui.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/view.js",
+    "passed": true
+  },
+  {
+    "file": "public/venom-button.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/shop.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/orders.js",
+    "passed": true
+  },
+  {
+    "file": "public/fulfillment/portal.js",
+    "passed": true
+  },
+  {
+    "file": "public/fulfillment/store.js",
+    "passed": true
+  },
+  {
+    "file": "public/thunder-text-animation.js",
+    "passed": true
+  },
+  {
+    "file": "public/localization.js",
+    "passed": true
+  },
+  {
+    "file": "tools/local-translation/worker.mjs",
+    "passed": true
+  },
+  {
+    "file": "tools/local-translation/translate-ui.mjs",
+    "passed": true
+  },
+  {
+    "file": "tools/local-translation/publish-ui.mjs",
+    "passed": true
+  },
+  {
+    "file": "tools/translation-browser-checks.mjs",
+    "passed": true
+  },
+  {
+    "file": "tools/frontend-parity-checks.mjs",
+    "passed": true
+  }
+]

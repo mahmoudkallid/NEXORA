@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-26",
+  "laravel_tests": 162,
+  "laravel_assertions": 1906,
+  "orders_tests": 20,
+  "browser_checks": 13,
+  "isolated_browser_contexts": 5,
+  "browser_exceptions": [],
+  "geometry_comparisons": 26,
+  "geometry_failures": 0,
+  "viewports": [
+    1365,
+    390
+  ],
+  "cairo_fonts_loaded_in_both_versions": true,
+  "original_mysql_tables_preserved": 15,
+  "migrations_applied": [
+    "2026_11_25_000010",
+    "2026_11_25_000011"
+  ],
+  "original_css_files_unchanged": 21,
+  "checkout_and_stock_reservation_implemented": true,
+  "vendor_preparation_implemented": true,
+  "mall_manager_delivery_fee_implemented": true,
+  "fulfillment_qr_delivery_wallet_implemented": false
+}

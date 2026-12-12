@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-26",
+  "laravel_tests": 200,
+  "laravel_assertions": 2313,
+  "laravel_failures": 0,
+  "targeted_tests": 27,
+  "targeted_assertions": 557,
+  "delivery_tests": 23,
+  "delivery_assertions": 268,
+  "browser_checks": 20,
+  "isolated_browser_contexts": 8,
+  "browser_exceptions": [],
+  "physical_camera_verified": false,
+  "geometry_comparisons": 28,
+  "geometry_failures": 0,
+  "geometry_reports": [
+    "delivery-comparison.json",
+    "delivery-customer-comparison.json"
+  ],
+  "viewports": [
+    390,
+    1365
+  ],
+  "cairo_loaded_in_both_versions": true,
+  "original_mysql_tables_preserved": 20,
+  "new_role_abilities": 1,
+  "migrations_applied": [
+    "2026_11_26_000013",
+    "2026_11_26_000014",
+    "2026_11_26_000015"
+  ],
+  "original_css_files_unchanged": 21,
+  "original_frontend_files_unchanged": 198,
+  "syntax_checks": 30,
+  "manager_only_cancellation": true,
+  "customer_cancellation_endpoint": false,
+  "delivery_and_exact_cod_receipt_implemented": true,
+  "reservation_consumption_and_release_implemented": true,
+  "merchant_wallet_settlements_implemented": false,
+  "scratch_cleaned": true
+}

@@ -1,0 +1,4011 @@
+[
+  {
+    "path": "app/Actions/Fortify/CreateNewUser.php",
+    "category": "course-source",
+    "lines": 43,
+    "classes": [
+      "CreateNewUser"
+    ],
+    "methods": [
+      "create"
+    ]
+  },
+  {
+    "path": "app/Actions/Fortify/PasswordValidationRules.php",
+    "category": "course-source",
+    "lines": 19,
+    "classes": [
+      "PasswordValidationRules"
+    ],
+    "methods": [
+      "passwordRules"
+    ]
+  },
+  {
+    "path": "app/Actions/Fortify/ResetUserPassword.php",
+    "category": "course-source",
+    "lines": 32,
+    "classes": [
+      "ResetUserPassword"
+    ],
+    "methods": [
+      "reset"
+    ]
+  },
+  {
+    "path": "app/Actions/Fortify/UpdateUserPassword.php",
+    "category": "course-source",
+    "lines": 35,
+    "classes": [
+      "UpdateUserPassword"
+    ],
+    "methods": [
+      "update"
+    ]
+  },
+  {
+    "path": "app/Actions/Fortify/UpdateUserProfileInformation.php",
+    "category": "course-source",
+    "lines": 61,
+    "classes": [
+      "UpdateUserProfileInformation"
+    ],
+    "methods": [
+      "update",
+      "updateVerifiedUser"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Api/V1/ProductController.php",
+    "category": "course-source",
+    "lines": 84,
+    "classes": [
+      "ProductController"
+    ],
+    "methods": [
+      "index",
+      "show",
+      "validateProductData",
+      "store",
+      "destroy",
+      "update"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/AuthenticatedSessionController.php",
+    "category": "course-source",
+    "lines": 47,
+    "classes": [
+      "AuthenticatedSessionController"
+    ],
+    "methods": [
+      "create",
+      "store",
+      "destroy"
+    ],
+    "views": [
+      "auth.login"
+    ],
+    "route_names": [
+      "dashboard.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/ConfirmablePasswordController.php",
+    "category": "course-source",
+    "lines": 40,
+    "classes": [
+      "ConfirmablePasswordController"
+    ],
+    "methods": [
+      "show",
+      "store"
+    ],
+    "views": [
+      "auth.confirm-password"
+    ],
+    "route_names": [
+      "dashboard"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
+    "category": "course-source",
+    "lines": 24,
+    "classes": [
+      "EmailVerificationNotificationController"
+    ],
+    "methods": [
+      "store"
+    ],
+    "route_names": [
+      "dashboard"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
+    "category": "course-source",
+    "lines": 21,
+    "classes": [
+      "EmailVerificationPromptController"
+    ],
+    "methods": [
+      "__invoke"
+    ],
+    "views": [
+      "auth.verify-email"
+    ],
+    "route_names": [
+      "dashboard"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/NewPasswordController.php",
+    "category": "course-source",
+    "lines": 63,
+    "classes": [
+      "NewPasswordController"
+    ],
+    "methods": [
+      "create",
+      "store"
+    ],
+    "views": [
+      "auth.reset-password"
+    ],
+    "route_names": [
+      "login"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/PasswordController.php",
+    "category": "course-source",
+    "lines": 29,
+    "classes": [
+      "PasswordController"
+    ],
+    "methods": [
+      "update"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/PasswordResetLinkController.php",
+    "category": "course-source",
+    "lines": 45,
+    "classes": [
+      "PasswordResetLinkController"
+    ],
+    "methods": [
+      "create",
+      "store"
+    ],
+    "views": [
+      "auth.forgot-password"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/RegisteredUserController.php",
+    "category": "course-source",
+    "lines": 51,
+    "classes": [
+      "RegisteredUserController"
+    ],
+    "methods": [
+      "create",
+      "store"
+    ],
+    "views": [
+      "auth.register"
+    ],
+    "route_names": [
+      "dashboard.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Auth/VerifyEmailController.php",
+    "category": "course-source",
+    "lines": 27,
+    "classes": [
+      "VerifyEmailController"
+    ],
+    "methods": [
+      "__invoke"
+    ],
+    "route_names": [
+      "dashboard"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Controller.php",
+    "category": "course-source",
+    "lines": 8,
+    "classes": [
+      "Controller"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/AdminsController.php",
+    "category": "course-source",
+    "lines": 97,
+    "classes": [
+      "AdminsController"
+    ],
+    "methods": [
+      "index",
+      "roles",
+      "create",
+      "validated",
+      "store",
+      "edit",
+      "update",
+      "destroy"
+    ],
+    "views": [
+      "dashboard.pages.admins.index",
+      "dashboard.pages.admins.create",
+      "dashboard.pages.admins.edit"
+    ],
+    "route_names": [
+      "dashboard.admins.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/CategoriesController.php",
+    "category": "course-source",
+    "lines": 100,
+    "classes": [
+      "CategoriesController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "update",
+      "show",
+      "destroy",
+      "products"
+    ],
+    "views": [
+      "dashboard.pages.categories.index",
+      "dashboard.pages.categories.create",
+      "dashboard.pages.categories.edit",
+      "dashboard.pages.categories.show",
+      "dashboard.pages.categories.products"
+    ],
+    "gates": [
+      "category.view",
+      "category.create",
+      "category.update",
+      "category.delete",
+      "category.products"
+    ],
+    "route_names": [
+      "dashboard.categories.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/DashboardController.php",
+    "category": "course-source",
+    "lines": 15,
+    "classes": [
+      "DashboardController"
+    ],
+    "methods": [
+      "index"
+    ],
+    "views": [
+      "dashboard.pages.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/Hr/HrBonusesController.php",
+    "category": "course-source",
+    "lines": 104,
+    "classes": [
+      "HrBonusesController"
+    ],
+    "methods": [
+      "index",
+      "employeeOptions",
+      "create",
+      "validated",
+      "store",
+      "show",
+      "edit",
+      "update",
+      "destroy"
+    ],
+    "views": [
+      "dashboard.pages.hr.bonuses.index",
+      "dashboard.pages.hr.bonuses.create",
+      "dashboard.pages.hr.bonuses.show",
+      "dashboard.pages.hr.bonuses.edit"
+    ],
+    "route_names": [
+      "dashboard.hr.bonuses.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/Hr/HrDeducationController.php",
+    "category": "course-source",
+    "lines": 70,
+    "classes": [
+      "HrDeducationController"
+    ],
+    "methods": [
+      "index",
+      "employeeOptions",
+      "validated",
+      "create",
+      "store",
+      "edit",
+      "update",
+      "destroy",
+      "show"
+    ],
+    "views": [
+      "dashboard.pages.hr.deducations.index",
+      "dashboard.pages.hr.deducations.create",
+      "dashboard.pages.hr.deducations.edit",
+      "dashboard.pages.hr.deducations.show"
+    ],
+    "route_names": [
+      "dashboard.hr.deducations.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/Hr/HrPayrollsController.php",
+    "category": "course-source",
+    "lines": 87,
+    "classes": [
+      "HrPayrollsController"
+    ],
+    "methods": [
+      "index",
+      "employeeOptions",
+      "create",
+      "validated",
+      "edit",
+      "splitPeriod",
+      "store"
+    ],
+    "views": [
+      "dashboard.pages.hr.payrolls.index",
+      "dashboard.pages.hr.payrolls.create",
+      "dashboard.pages.hr.payrolls.edit"
+    ],
+    "route_names": [
+      "dashboard.hr.payrolls.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrController.php",
+    "category": "course-source",
+    "lines": 22,
+    "classes": [
+      "HrController"
+    ],
+    "methods": [
+      "index"
+    ],
+    "views": [
+      "dashboard.pages.hr.index"
+    ],
+    "gates": [
+      "hr.view"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrDepartmentsController.php",
+    "category": "course-source",
+    "lines": 60,
+    "classes": [
+      "HrDepartmentsController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "validated",
+      "show",
+      "store",
+      "edit",
+      "update",
+      "destroy"
+    ],
+    "views": [
+      "dashboard.pages.hr.departments.index",
+      "dashboard.pages.hr.departments.create",
+      "dashboard.pages.hr.departments.show",
+      "dashboard.pages.hr.departments.edit"
+    ],
+    "route_names": [
+      "dashboard.hr.departments.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrEmployeesController.php",
+    "category": "course-source",
+    "lines": 88,
+    "classes": [
+      "HrEmployeesController"
+    ],
+    "methods": [
+      "index",
+      "departmentOptions",
+      "create",
+      "store",
+      "edit",
+      "show",
+      "update",
+      "destroy"
+    ],
+    "views": [
+      "dashboard.pages.hr.employees.index",
+      "dashboard.pages.hr.employees.create",
+      "dashboard.pages.hr.employees.edit",
+      "dashboard.pages.hr.employees.show"
+    ],
+    "route_names": [
+      "dashboard.hr.employees.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrLeaveRequestController.php",
+    "category": "course-source",
+    "lines": 92,
+    "classes": [
+      "HrLeaveRequestController"
+    ],
+    "methods": [
+      "index",
+      "employeeOptions",
+      "create",
+      "validated",
+      "store",
+      "edit",
+      "update",
+      "destroy",
+      "approve",
+      "reject",
+      "show"
+    ],
+    "views": [
+      "dashboard.pages.hr.leaves.index",
+      "dashboard.pages.hr.leaves.create",
+      "dashboard.pages.hr.leaves.edit",
+      "dashboard.pages.hr.leaves.show"
+    ],
+    "route_names": [
+      "dashboard.hr.leaves.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/ProductsController.php",
+    "category": "course-source",
+    "lines": 91,
+    "classes": [
+      "ProductsController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "update",
+      "destroy"
+    ],
+    "views": [
+      "dashboard.pages.products.index",
+      "dashboard.pages.products.create",
+      "dashboard.pages.products.edit"
+    ],
+    "gates": [
+      "product.view",
+      "product.create",
+      "product.update",
+      "product.delete"
+    ],
+    "route_names": [
+      "dashboard.products.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/StoreController.php",
+    "category": "course-source",
+    "lines": 78,
+    "classes": [
+      "StoreController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "update",
+      "destroy"
+    ],
+    "views": [
+      "dashboard.pages.stores.index",
+      "dashboard.pages.stores.create",
+      "dashboard.pages.stores.edit"
+    ],
+    "route_names": [
+      "dashboard.stores.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/TwoFactorAuthenticatableController.php",
+    "category": "course-source",
+    "lines": 19,
+    "classes": [
+      "TwoFactorAuthenticatableController"
+    ],
+    "methods": [
+      "index"
+    ],
+    "views": [
+      "dashboard.pages.two-factor-auth"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/Front/HomeController.php",
+    "category": "course-source",
+    "lines": 29,
+    "classes": [
+      "HomeController"
+    ],
+    "methods": [
+      "index"
+    ],
+    "views": [
+      "front.pages.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/ProfileController.php",
+    "category": "course-source",
+    "lines": 60,
+    "classes": [
+      "ProfileController"
+    ],
+    "methods": [
+      "edit",
+      "update",
+      "destroy"
+    ],
+    "views": [
+      "profile.edit"
+    ],
+    "route_names": [
+      "profile.edit"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/RolePermession/RoleController.php",
+    "category": "course-source",
+    "lines": 139,
+    "classes": [
+      "RoleController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "update",
+      "destroy",
+      "validated",
+      "groupAbilities"
+    ],
+    "views": [
+      "dashboard.pages.roles.index",
+      "dashboard.pages.roles.create",
+      "dashboard.pages.roles.edit"
+    ],
+    "gates": [
+      "roles.view",
+      "roles.create",
+      "roles.update",
+      "roles.delete"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/RolePermession/UserRoleController.php",
+    "category": "course-source",
+    "lines": 73,
+    "classes": [
+      "UserRoleController"
+    ],
+    "methods": [
+      "index",
+      "update",
+      "userModel"
+    ],
+    "views": [
+      "dashboard.pages.roles.users"
+    ],
+    "gates": [
+      "roles.update"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/User/DashboardController.php",
+    "category": "course-source",
+    "lines": 18,
+    "classes": [
+      "DashboardController"
+    ],
+    "methods": [
+      "index"
+    ],
+    "views": [
+      "user.pages.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/User/ProductController.php",
+    "category": "course-source",
+    "lines": 75,
+    "classes": [
+      "ProductController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "destroy"
+    ],
+    "views": [
+      "user.pages.product.index",
+      "user.pages.product.create",
+      "user.pages.product.edit"
+    ],
+    "route_names": [
+      "user.products.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/User/StoreController.php",
+    "category": "course-source",
+    "lines": 71,
+    "classes": [
+      "StoreController"
+    ],
+    "methods": [
+      "create",
+      "edit",
+      "store",
+      "update"
+    ],
+    "views": [
+      "user.pages.store.create",
+      "user.pages.store.edit"
+    ],
+    "route_names": [
+      "user.store.edit"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/User/TeamController.php",
+    "category": "course-source",
+    "lines": 72,
+    "classes": [
+      "TeamController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "show",
+      "update"
+    ],
+    "views": [
+      "user.pages.team.index",
+      "user.pages.team.create",
+      "user.pages.team.edit",
+      "user.pages.team.show"
+    ],
+    "route_names": [
+      "user.teams.index"
+    ]
+  },
+  {
+    "path": "app/Http/Controllers/User/TwoFactorAuthenticationController.php",
+    "category": "course-source",
+    "lines": 19,
+    "classes": [
+      "TwoFactorAuthenticationController"
+    ],
+    "methods": [
+      "index"
+    ],
+    "views": [
+      "user.pages.two-factor-auth"
+    ]
+  },
+  {
+    "path": "app/Http/Middleware/UserHasStore.php",
+    "category": "course-source",
+    "lines": 27,
+    "classes": [
+      "UserHasStore"
+    ],
+    "methods": [
+      "handle"
+    ],
+    "route_names": [
+      "user.store.create"
+    ]
+  },
+  {
+    "path": "app/Http/Requests/Auth/LoginRequest.php",
+    "category": "course-source",
+    "lines": 86,
+    "classes": [
+      "LoginRequest"
+    ],
+    "methods": [
+      "authorize",
+      "rules",
+      "authenticate",
+      "ensureIsNotRateLimited",
+      "throttleKey"
+    ]
+  },
+  {
+    "path": "app/Http/Requests/ProfileUpdateRequest.php",
+    "category": "course-source",
+    "lines": 31,
+    "classes": [
+      "ProfileUpdateRequest"
+    ],
+    "methods": [
+      "rules"
+    ]
+  },
+  {
+    "path": "app/Models/Admin.php",
+    "category": "course-source",
+    "lines": 14,
+    "classes": [
+      "Admin"
+    ]
+  },
+  {
+    "path": "app/Models/Category.php",
+    "category": "course-source",
+    "lines": 27,
+    "classes": [
+      "Category"
+    ],
+    "methods": [
+      "getTranslatableAttributes",
+      "products"
+    ],
+    "relations": [
+      "hasMany"
+    ]
+  },
+  {
+    "path": "app/Models/HrBonus.php",
+    "category": "course-source",
+    "lines": 22,
+    "classes": [
+      "HrBonus"
+    ],
+    "methods": [
+      "employee"
+    ],
+    "relations": [
+      "belongsTo"
+    ]
+  },
+  {
+    "path": "app/Models/HrDeducation.php",
+    "category": "course-source",
+    "lines": 24,
+    "classes": [
+      "HrDeducation"
+    ],
+    "methods": [
+      "employee"
+    ],
+    "relations": [
+      "belongsTo"
+    ]
+  },
+  {
+    "path": "app/Models/HrDepartment.php",
+    "category": "course-source",
+    "lines": 19,
+    "classes": [
+      "HrDepartment"
+    ],
+    "methods": [
+      "employees"
+    ],
+    "relations": [
+      "hasMany"
+    ]
+  },
+  {
+    "path": "app/Models/HrEmployee.php",
+    "category": "course-source",
+    "lines": 35,
+    "classes": [
+      "HrEmployee"
+    ],
+    "methods": [
+      "department",
+      "bonuses",
+      "deductions"
+    ],
+    "relations": [
+      "belongsTo",
+      "hasMany"
+    ]
+  },
+  {
+    "path": "app/Models/HrLeaveRequest.php",
+    "category": "course-source",
+    "lines": 32,
+    "classes": [
+      "HrLeaveRequest"
+    ],
+    "methods": [
+      "employee",
+      "calculateDays"
+    ],
+    "relations": [
+      "belongsTo"
+    ]
+  },
+  {
+    "path": "app/Models/HrPayroll.php",
+    "category": "course-source",
+    "lines": 69,
+    "classes": [
+      "HrPayroll"
+    ],
+    "methods": [
+      "employee",
+      "period",
+      "isPaid",
+      "totalsFor"
+    ],
+    "relations": [
+      "belongsTo"
+    ]
+  },
+  {
+    "path": "app/Models/Product.php",
+    "category": "course-source",
+    "lines": 35,
+    "classes": [
+      "Product"
+    ],
+    "methods": [
+      "getTranslatableAttributes",
+      "category",
+      "store"
+    ],
+    "relations": [
+      "belongsTo"
+    ]
+  },
+  {
+    "path": "app/Models/Store.php",
+    "category": "course-source",
+    "lines": 26,
+    "classes": [
+      "Store"
+    ],
+    "methods": [
+      "products",
+      "users"
+    ],
+    "relations": [
+      "hasMany"
+    ]
+  },
+  {
+    "path": "app/Models/User.php",
+    "category": "course-source",
+    "lines": 59,
+    "classes": [
+      "User"
+    ],
+    "methods": [
+      "casts",
+      "store",
+      "hasStore"
+    ],
+    "relations": [
+      "belongsTo"
+    ]
+  },
+  {
+    "path": "app/Providers/AppServiceProvider.php",
+    "category": "course-source",
+    "lines": 24,
+    "classes": [
+      "AppServiceProvider"
+    ],
+    "methods": [
+      "register",
+      "boot"
+    ]
+  },
+  {
+    "path": "app/Providers/FortifyServiceProvider.php",
+    "category": "course-source",
+    "lines": 79,
+    "classes": [
+      "FortifyServiceProvider"
+    ],
+    "methods": [
+      "register",
+      "boot"
+    ]
+  },
+  {
+    "path": "app/View/Components/AppLayout.php",
+    "category": "course-source",
+    "lines": 17,
+    "classes": [
+      "AppLayout"
+    ],
+    "methods": [
+      "render"
+    ],
+    "views": [
+      "layouts.app"
+    ]
+  },
+  {
+    "path": "app/View/Components/GuestLayout.php",
+    "category": "course-source",
+    "lines": 17,
+    "classes": [
+      "GuestLayout"
+    ],
+    "methods": [
+      "render"
+    ],
+    "views": [
+      "layouts.guest"
+    ]
+  },
+  {
+    "path": "app/View/Components/Nav.php",
+    "category": "course-source",
+    "lines": 37,
+    "classes": [
+      "Nav"
+    ],
+    "methods": [
+      "__construct",
+      "render"
+    ],
+    "views": [
+      "components.nav"
+    ]
+  },
+  {
+    "path": "app/View/Components/UserNav.php",
+    "category": "course-source",
+    "lines": 27,
+    "classes": [
+      "UserNav"
+    ],
+    "methods": [
+      "__construct",
+      "render"
+    ],
+    "views": [
+      "components.user-nav"
+    ]
+  },
+  {
+    "path": "bootstrap/app.php",
+    "category": "course-source",
+    "lines": 24
+  },
+  {
+    "path": "bootstrap/providers.php",
+    "category": "course-source",
+    "lines": 6
+  },
+  {
+    "path": "composer.json",
+    "category": "course-source",
+    "lines": 97
+  },
+  {
+    "path": "config/app.php",
+    "category": "course-source",
+    "lines": 126
+  },
+  {
+    "path": "config/auth.php",
+    "category": "course-source",
+    "lines": 131
+  },
+  {
+    "path": "config/cache.php",
+    "category": "course-source",
+    "lines": 117
+  },
+  {
+    "path": "config/database.php",
+    "category": "course-source",
+    "lines": 184
+  },
+  {
+    "path": "config/filesystems.php",
+    "category": "course-source",
+    "lines": 80
+  },
+  {
+    "path": "config/fortify.php",
+    "category": "course-source",
+    "lines": 181
+  },
+  {
+    "path": "config/logging.php",
+    "category": "course-source",
+    "lines": 132
+  },
+  {
+    "path": "config/mail.php",
+    "category": "course-source",
+    "lines": 118
+  },
+  {
+    "path": "config/multira.php",
+    "category": "course-source",
+    "lines": 170
+  },
+  {
+    "path": "config/nav.php",
+    "category": "course-source",
+    "lines": 55
+  },
+  {
+    "path": "config/queue.php",
+    "category": "course-source",
+    "lines": 129
+  },
+  {
+    "path": "config/role-permession.php",
+    "category": "course-source",
+    "lines": 106
+  },
+  {
+    "path": "config/sanctum.php",
+    "category": "course-source",
+    "lines": 87
+  },
+  {
+    "path": "config/services.php",
+    "category": "course-source",
+    "lines": 38
+  },
+  {
+    "path": "config/session.php",
+    "category": "course-source",
+    "lines": 217
+  },
+  {
+    "path": "config/user-nav.php",
+    "category": "course-source",
+    "lines": 33
+  },
+  {
+    "path": "database/factories/UserFactory.php",
+    "category": "course-source",
+    "lines": 45,
+    "classes": [
+      "UserFactory"
+    ],
+    "methods": [
+      "definition",
+      "unverified"
+    ]
+  },
+  {
+    "path": "database/migrations/0001_01_01_000000_create_users_table.php",
+    "category": "course-source",
+    "lines": 52,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/0001_01_01_000001_create_cache_table.php",
+    "category": "course-source",
+    "lines": 35,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/0001_01_01_000002_create_jobs_table.php",
+    "category": "course-source",
+    "lines": 57,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2025_01_01_000001_create_mrp_roles_table.php",
+    "category": "course-source",
+    "lines": 28,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2025_01_01_000002_create_mrp_role_abilities_table.php",
+    "category": "course-source",
+    "lines": 31,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2025_01_01_000003_create_mrp_role_user_table.php",
+    "category": "course-source",
+    "lines": 38,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_07_01_182114_create_categories_table.php",
+    "category": "course-source",
+    "lines": 30,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_08_16_170906_create_stores_table.php",
+    "category": "course-source",
+    "lines": 30,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_08_16_171244_create_products_table.php",
+    "category": "course-source",
+    "lines": 36,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_08_16_181330_add_store_id_to_users_table.php",
+    "category": "course-source",
+    "lines": 29,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_08_16_182237_create_admins_table.php",
+    "category": "course-source",
+    "lines": 45,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_08_28_174708_add_two_factor_columns_to_users_table.php",
+    "category": "course-source",
+    "lines": 42,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_08_28_174709_create_passkeys_table.php",
+    "category": "course-source",
+    "lines": 35,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_09_07_180151_create_hr_departments_table.php",
+    "category": "course-source",
+    "lines": 30,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_09_12_173350_create_hr_employees_table.php",
+    "category": "course-source",
+    "lines": 37,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_09_12_182815_create_hr_leave_requests_table.php",
+    "category": "course-source",
+    "lines": 36,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_09_14_182218_create_hr_bonuses_table.php",
+    "category": "course-source",
+    "lines": 33,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_09_21_172004_create_hr_deducations_table.php",
+    "category": "course-source",
+    "lines": 33,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_09_21_181211_create_hr_payrolls_table.php",
+    "category": "course-source",
+    "lines": 38,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/migrations/2026_10_31_183409_create_personal_access_tokens_table.php",
+    "category": "course-source",
+    "lines": 33,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "database/seeders/AdminSeeder.php",
+    "category": "course-source",
+    "lines": 25,
+    "classes": [
+      "AdminSeeder"
+    ],
+    "methods": [
+      "run"
+    ]
+  },
+  {
+    "path": "database/seeders/CategorySeeder.php",
+    "category": "course-source",
+    "lines": 32,
+    "classes": [
+      "CategorySeeder"
+    ],
+    "methods": [
+      "run"
+    ]
+  },
+  {
+    "path": "database/seeders/DatabaseSeeder.php",
+    "category": "course-source",
+    "lines": 28,
+    "classes": [
+      "DatabaseSeeder"
+    ],
+    "methods": [
+      "run"
+    ]
+  },
+  {
+    "path": "database/seeders/ProductSeeder.php",
+    "category": "course-source",
+    "lines": 46,
+    "classes": [
+      "ProductSeeder"
+    ],
+    "methods": [
+      "run"
+    ]
+  },
+  {
+    "path": "database/seeders/StoreSeeder.php",
+    "category": "course-source",
+    "lines": 27,
+    "classes": [
+      "StoreSeeder"
+    ],
+    "methods": [
+      "run"
+    ]
+  },
+  {
+    "path": "database/seeders/UserSeeder.php",
+    "category": "course-source",
+    "lines": 28,
+    "classes": [
+      "UserSeeder"
+    ],
+    "methods": [
+      "run"
+    ]
+  },
+  {
+    "path": "lang/ar/website.php",
+    "category": "course-source",
+    "lines": 10
+  },
+  {
+    "path": "lang/en/website.php",
+    "category": "course-source",
+    "lines": 10
+  },
+  {
+    "path": "lang/en.json",
+    "category": "course-source",
+    "lines": 9
+  },
+  {
+    "path": "package.json",
+    "category": "course-source",
+    "lines": 21
+  },
+  {
+    "path": "phpunit.xml",
+    "category": "course-source",
+    "lines": 36,
+    "form_fields": [
+      "Unit",
+      "Feature",
+      "APP_ENV",
+      "APP_MAINTENANCE_DRIVER",
+      "BCRYPT_ROUNDS",
+      "BROADCAST_CONNECTION",
+      "CACHE_STORE",
+      "DB_CONNECTION",
+      "DB_DATABASE",
+      "DB_URL",
+      "MAIL_MAILER",
+      "QUEUE_CONNECTION",
+      "SESSION_DRIVER",
+      "PULSE_ENABLED",
+      "TELESCOPE_ENABLED",
+      "NIGHTWATCH_ENABLED"
+    ]
+  },
+  {
+    "path": "postcss.config.js",
+    "category": "course-source",
+    "lines": 6
+  },
+  {
+    "path": "README.md",
+    "category": "course-source",
+    "lines": 59
+  },
+  {
+    "path": "resources/css/app.css",
+    "category": "course-source",
+    "lines": 3
+  },
+  {
+    "path": "resources/js/app.js",
+    "category": "course-source",
+    "lines": 7
+  },
+  {
+    "path": "resources/js/bootstrap.js",
+    "category": "course-source",
+    "lines": 4
+  },
+  {
+    "path": "resources/js/vendor/melbedran-role-permession/index.js",
+    "category": "course-source",
+    "lines": 3
+  },
+  {
+    "path": "resources/js/vendor/melbedran-role-permession/plugin.js",
+    "category": "course-source",
+    "lines": 35,
+    "methods": [
+      "createRolePermessionPlugin"
+    ]
+  },
+  {
+    "path": "resources/js/vendor/melbedran-role-permession/usePermissions.js",
+    "category": "course-source",
+    "lines": 25,
+    "methods": [
+      "usePermissions"
+    ]
+  },
+  {
+    "path": "resources/views/auth/confirm-password.blade.php",
+    "category": "course-source",
+    "lines": 27,
+    "route_names": [
+      "password.confirm"
+    ],
+    "form_fields": [
+      "password"
+    ]
+  },
+  {
+    "path": "resources/views/auth/forgot-password.blade.php",
+    "category": "course-source",
+    "lines": 25,
+    "route_names": [
+      "password.email"
+    ],
+    "form_fields": [
+      "email"
+    ]
+  },
+  {
+    "path": "resources/views/auth/login.blade.php",
+    "category": "course-source",
+    "lines": 51,
+    "route_names": [
+      "login",
+      "password.request"
+    ],
+    "form_fields": [
+      "email",
+      "password",
+      "remember"
+    ]
+  },
+  {
+    "path": "resources/views/auth/register.blade.php",
+    "category": "course-source",
+    "lines": 52,
+    "route_names": [
+      "register",
+      "login"
+    ],
+    "form_fields": [
+      "name",
+      "email",
+      "password",
+      "password_confirmation"
+    ]
+  },
+  {
+    "path": "resources/views/auth/reset-password.blade.php",
+    "category": "course-source",
+    "lines": 39,
+    "route_names": [
+      "password.store",
+      "token"
+    ],
+    "form_fields": [
+      "token",
+      "email",
+      "password",
+      "password_confirmation"
+    ]
+  },
+  {
+    "path": "resources/views/auth/two-factor-challenge.blade.php",
+    "category": "course-source",
+    "lines": 88,
+    "route_names": [
+      "two-factor.login"
+    ],
+    "form_fields": [
+      "code",
+      "recovery_code"
+    ]
+  },
+  {
+    "path": "resources/views/auth/verify-email.blade.php",
+    "category": "course-source",
+    "lines": 31,
+    "route_names": [
+      "verification.send",
+      "logout"
+    ]
+  },
+  {
+    "path": "resources/views/components/application-logo.blade.php",
+    "category": "course-source",
+    "lines": 3
+  },
+  {
+    "path": "resources/views/components/auth-session-status.blade.php",
+    "category": "course-source",
+    "lines": 7
+  },
+  {
+    "path": "resources/views/components/danger-button.blade.php",
+    "category": "course-source",
+    "lines": 3
+  },
+  {
+    "path": "resources/views/components/dropdown-link.blade.php",
+    "category": "course-source",
+    "lines": 1
+  },
+  {
+    "path": "resources/views/components/dropdown.blade.php",
+    "category": "course-source",
+    "lines": 35
+  },
+  {
+    "path": "resources/views/components/flash-message.blade.php",
+    "category": "course-source",
+    "lines": 5
+  },
+  {
+    "path": "resources/views/components/form/input.blade.php",
+    "category": "course-source",
+    "lines": 19
+  },
+  {
+    "path": "resources/views/components/form/select.blade.php",
+    "category": "course-source",
+    "lines": 27,
+    "form_fields": [
+      "{{ $name }}"
+    ]
+  },
+  {
+    "path": "resources/views/components/input-error.blade.php",
+    "category": "course-source",
+    "lines": 9
+  },
+  {
+    "path": "resources/views/components/input-label.blade.php",
+    "category": "course-source",
+    "lines": 5
+  },
+  {
+    "path": "resources/views/components/modal.blade.php",
+    "category": "course-source",
+    "lines": 78
+  },
+  {
+    "path": "resources/views/components/nav-link.blade.php",
+    "category": "course-source",
+    "lines": 11
+  },
+  {
+    "path": "resources/views/components/nav.blade.php",
+    "category": "course-source",
+    "lines": 14
+  },
+  {
+    "path": "resources/views/components/primary-button.blade.php",
+    "category": "course-source",
+    "lines": 3
+  },
+  {
+    "path": "resources/views/components/responsive-nav-link.blade.php",
+    "category": "course-source",
+    "lines": 11
+  },
+  {
+    "path": "resources/views/components/secondary-button.blade.php",
+    "category": "course-source",
+    "lines": 3
+  },
+  {
+    "path": "resources/views/components/text-input.blade.php",
+    "category": "course-source",
+    "lines": 3
+  },
+  {
+    "path": "resources/views/components/user-nav.blade.php",
+    "category": "course-source",
+    "lines": 14
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.admins._form"
+    ],
+    "route_names": [
+      "dashboard.admins.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.admins._form"
+    ],
+    "route_names": [
+      "dashboard.products.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/index.blade.php",
+    "category": "course-source",
+    "lines": 81,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.admins.create",
+      "dashboard.admins.show",
+      "dashboard.admins.edit",
+      "dashboard.admins.destroy"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/show.blade.php",
+    "category": "course-source",
+    "lines": 41,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/_form.blade.php",
+    "category": "course-source",
+    "lines": 57,
+    "form_fields": [
+      "name",
+      "email",
+      "password",
+      "password_confirmation",
+      "status",
+      "super_admin",
+      "roles[]"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.categories._form"
+    ],
+    "route_names": [
+      "dashboard.categories.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.categories._form"
+    ],
+    "route_names": [
+      "dashboard.categories.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/index.blade.php",
+    "category": "course-source",
+    "lines": 180,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "gates": [
+      "category.create",
+      "category.show",
+      "category.update",
+      "category.products",
+      "category.delete"
+    ],
+    "route_names": [
+      "dashboard.categories.create",
+      "dashboard.categories.show",
+      "dashboard.categories.edit",
+      "dashboard.categories.products",
+      "dashboard.categories.destroy",
+      "dashboard.categories.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/products.blade.php",
+    "category": "course-source",
+    "lines": 101,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.products.create",
+      "dashboard.products.show",
+      "dashboard.products.edit",
+      "dashboard.products.destroy"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/show.blade.php",
+    "category": "course-source",
+    "lines": 41,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/_form.blade.php",
+    "category": "course-source",
+    "lines": 60,
+    "form_fields": [
+      "name",
+      "description",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.bonuses._form"
+    ],
+    "route_names": [
+      "dashboard.hr.bonuses.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.bonuses._form"
+    ],
+    "route_names": [
+      "dashboard.hr.bonuses.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/index.blade.php",
+    "category": "course-source",
+    "lines": 187,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr._menu"
+    ],
+    "route_names": [
+      "dashboard.hr.bonuses.create",
+      "dashboard.hr.bonuses.show",
+      "dashboard.hr.bonuses.edit",
+      "dashboard.hr.bonuses.destroy",
+      "dashboard.hr.departments.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/show.blade.php",
+    "category": "course-source",
+    "lines": 63,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.hr.bonuses.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/_form.blade.php",
+    "category": "course-source",
+    "lines": 46,
+    "form_fields": [
+      "employee_id",
+      "title",
+      "type",
+      "amount",
+      "date",
+      "note"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.deducations._form"
+    ],
+    "route_names": [
+      "dashboard.hr.deducations.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.deducations._form"
+    ],
+    "route_names": [
+      "dashboard.hr.deducations.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/index.blade.php",
+    "category": "course-source",
+    "lines": 185,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr._menu"
+    ],
+    "route_names": [
+      "dashboard.hr.deducations.create",
+      "dashboard.hr.deducations.show",
+      "dashboard.hr.deducations.edit",
+      "dashboard.hr.deducations.destroy",
+      "dashboard.hr.departments.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/show.blade.php",
+    "category": "course-source",
+    "lines": 63,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.hr.bonuses.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/_form.blade.php",
+    "category": "course-source",
+    "lines": 48,
+    "form_fields": [
+      "employee_id",
+      "title",
+      "type",
+      "amount",
+      "date",
+      "note"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.departments._form"
+    ],
+    "route_names": [
+      "dashboard.hr.departments.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.departments._form"
+    ],
+    "route_names": [
+      "dashboard.hr.departments.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/index.blade.php",
+    "category": "course-source",
+    "lines": 167,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr._menu"
+    ],
+    "route_names": [
+      "dashboard.hr.departments.create",
+      "dashboard.hr.departments.show",
+      "dashboard.hr.departments.edit",
+      "dashboard.hr.departments.destroy",
+      "dashboard.hr.departments.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/show.blade.php",
+    "category": "course-source",
+    "lines": 42,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.hr.departments.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/_form.blade.php",
+    "category": "course-source",
+    "lines": 31,
+    "form_fields": [
+      "name",
+      "description",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.employees._form"
+    ],
+    "route_names": [
+      "dashboard.hr.employees.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.employees._form"
+    ],
+    "route_names": [
+      "dashboard.hr.employees.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/index.blade.php",
+    "category": "course-source",
+    "lines": 175,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr._menu"
+    ],
+    "route_names": [
+      "dashboard.hr.employees.create",
+      "dashboard.hr.employees.show",
+      "dashboard.hr.employees.edit",
+      "dashboard.hr.employees.destroy",
+      "dashboard.hr.departments.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/show.blade.php",
+    "category": "course-source",
+    "lines": 75,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.hr.employees.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/_form.blade.php",
+    "category": "course-source",
+    "lines": 78,
+    "form_fields": [
+      "hire_date",
+      "name",
+      "email",
+      "phone",
+      "job_title",
+      "department_id",
+      "salary",
+      "address",
+      "notes",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/index.blade.php",
+    "category": "course-source",
+    "lines": 68,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr._menu"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.leaves._form"
+    ],
+    "route_names": [
+      "dashboard.hr.leaves.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.leaves._form"
+    ],
+    "route_names": [
+      "dashboard.hr.leaves.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/index.blade.php",
+    "category": "course-source",
+    "lines": 199,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr._menu"
+    ],
+    "route_names": [
+      "dashboard.hr.leaves.create",
+      "dashboard.hr.leaves.show",
+      "dashboard.hr.leaves.edit",
+      "dashboard.hr.leaves.approve",
+      "dashboard.hr.leaves.reject",
+      "dashboard.hr.leaves.destroy",
+      "dashboard.hr.departments.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/show.blade.php",
+    "category": "course-source",
+    "lines": 93,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.hr.leaves.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/_form.blade.php",
+    "category": "course-source",
+    "lines": 60,
+    "methods": [
+      "syncEndDateMin"
+    ],
+    "form_fields": [
+      "employee_id",
+      "type",
+      "start_date",
+      "end_date",
+      "reason"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.payrolls._form"
+    ],
+    "route_names": [
+      "dashboard.hr.payrolls.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr.payrolls._form"
+    ],
+    "route_names": [
+      "dashboard.hr.payrolls.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/index.blade.php",
+    "category": "course-source",
+    "lines": 181,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.hr._menu"
+    ],
+    "route_names": [
+      "dashboard.hr.payrolls.create",
+      "dashboard.hr.payrolls.show",
+      "dashboard.hr.payrolls.edit",
+      "dashboard.hr.payrolls.destroy",
+      "dashboard.hr.departments.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/show.blade.php",
+    "category": "course-source",
+    "lines": 63,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.hr.bonuses.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/_form.blade.php",
+    "category": "course-source",
+    "lines": 34,
+    "form_fields": [
+      "employee_id",
+      "period",
+      "note"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/_menu.blade.php",
+    "category": "course-source",
+    "lines": 13,
+    "route_names": [
+      "dashboard.hr.index",
+      "dashboard.hr.departments.index",
+      "dashboard.hr.employees.index",
+      "dashboard.hr.leaves.index",
+      "dashboard.hr.bonuses.index",
+      "dashboard.hr.deducations.index",
+      "dashboard.hr.payrolls.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/index.blade.php",
+    "category": "course-source",
+    "lines": 173,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.products._form"
+    ],
+    "route_names": [
+      "dashboard.products.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.products._form"
+    ],
+    "route_names": [
+      "dashboard.products.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/index.blade.php",
+    "category": "course-source",
+    "lines": 199,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "gates": [
+      "product.create",
+      "product.update",
+      "product.delete"
+    ],
+    "route_names": [
+      "dashboard.products.create",
+      "dashboard.products.show",
+      "dashboard.products.edit",
+      "dashboard.products.destroy",
+      "dashboard.products.index"
+    ],
+    "form_fields": [
+      "name",
+      "status",
+      "category_id",
+      "store_id"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/show.blade.php",
+    "category": "course-source",
+    "lines": 41,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/_form.blade.php",
+    "category": "course-source",
+    "lines": 50,
+    "form_fields": [
+      "name",
+      "description",
+      "status",
+      "category_id",
+      "store_id",
+      "price"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/create.blade.php",
+    "category": "course-source",
+    "lines": 25,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.roles._styles",
+      "dashboard.pages.roles._form"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/edit.blade.php",
+    "category": "course-source",
+    "lines": 26,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.roles._styles",
+      "dashboard.pages.roles._form"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/index.blade.php",
+    "category": "course-source",
+    "lines": 65,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.roles._styles"
+    ],
+    "gates": [
+      "roles.update",
+      "roles.create",
+      "roles.delete"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/users.blade.php",
+    "category": "course-source",
+    "lines": 78,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.roles._styles"
+    ],
+    "form_fields": [
+      "q",
+      "roles[]"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/_form.blade.php",
+    "category": "course-source",
+    "lines": 50,
+    "form_fields": [
+      "name",
+      "abilities[{{ $code }}]"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/_styles.blade.php",
+    "category": "course-source",
+    "lines": 84
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.stores._form"
+    ],
+    "route_names": [
+      "dashboard.stores.store"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index",
+      "dashboard.pages.stores._form"
+    ],
+    "route_names": [
+      "dashboard.stores.update"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/index.blade.php",
+    "category": "course-source",
+    "lines": 165,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "dashboard.stores.create",
+      "dashboard.stores.show",
+      "dashboard.stores.edit",
+      "dashboard.stores.destroy",
+      "dashboard.stores.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/show.blade.php",
+    "category": "course-source",
+    "lines": 41,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/_form.blade.php",
+    "category": "course-source",
+    "lines": 31,
+    "form_fields": [
+      "name",
+      "description",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard/pages/two-factor-auth.blade.php",
+    "category": "course-source",
+    "lines": 58,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ],
+    "route_names": [
+      "two-factor.enable",
+      "two-factor.disable"
+    ]
+  },
+  {
+    "path": "resources/views/dashboard.blade.php",
+    "category": "course-source",
+    "lines": 17,
+    "form_fields": [
+      "header"
+    ]
+  },
+  {
+    "path": "resources/views/front/auth/confirm-password.blade.php",
+    "category": "course-source",
+    "lines": 27,
+    "route_names": [
+      "password.confirm"
+    ],
+    "form_fields": [
+      "password"
+    ]
+  },
+  {
+    "path": "resources/views/front/auth/forgot-password.blade.php",
+    "category": "course-source",
+    "lines": 25,
+    "route_names": [
+      "password.email"
+    ],
+    "form_fields": [
+      "email"
+    ]
+  },
+  {
+    "path": "resources/views/front/auth/login.blade.php",
+    "category": "course-source",
+    "lines": 49,
+    "route_names": [
+      "login",
+      "password.request"
+    ],
+    "form_fields": [
+      "email",
+      "password",
+      "remember"
+    ]
+  },
+  {
+    "path": "resources/views/front/auth/register.blade.php",
+    "category": "course-source",
+    "lines": 52,
+    "route_names": [
+      "register",
+      "login"
+    ],
+    "form_fields": [
+      "name",
+      "email",
+      "password",
+      "password_confirmation"
+    ]
+  },
+  {
+    "path": "resources/views/front/auth/reset-password.blade.php",
+    "category": "course-source",
+    "lines": 39,
+    "route_names": [
+      "password.store",
+      "token"
+    ],
+    "form_fields": [
+      "token",
+      "email",
+      "password",
+      "password_confirmation"
+    ]
+  },
+  {
+    "path": "resources/views/front/auth/two-factor-challenge.blade.php",
+    "category": "course-source",
+    "lines": 88,
+    "route_names": [
+      "two-factor.login"
+    ],
+    "form_fields": [
+      "code",
+      "recovery_code"
+    ]
+  },
+  {
+    "path": "resources/views/front/auth/verify-email.blade.php",
+    "category": "course-source",
+    "lines": 31,
+    "route_names": [
+      "verification.send",
+      "logout"
+    ]
+  },
+  {
+    "path": "resources/views/front/pages/index.blade.php",
+    "category": "course-source",
+    "lines": 46,
+    "blade_parents_and_partials": [
+      "layouts.website.front",
+      "front.products.products-card"
+    ]
+  },
+  {
+    "path": "resources/views/front/products/products-card.blade.php",
+    "category": "course-source",
+    "lines": 21
+  },
+  {
+    "path": "resources/views/layouts/app.blade.php",
+    "category": "course-source",
+    "lines": 36,
+    "blade_parents_and_partials": [
+      "layouts.navigation"
+    ],
+    "form_fields": [
+      "viewport",
+      "csrf-token"
+    ]
+  },
+  {
+    "path": "resources/views/layouts/dashboard/index.blade.php",
+    "category": "course-source",
+    "lines": 246,
+    "route_names": [
+      "logout"
+    ],
+    "form_fields": [
+      "viewport"
+    ]
+  },
+  {
+    "path": "resources/views/layouts/dashboard/user.blade.php",
+    "category": "course-source",
+    "lines": 244,
+    "route_names": [
+      "home",
+      "logout"
+    ],
+    "form_fields": [
+      "viewport"
+    ]
+  },
+  {
+    "path": "resources/views/layouts/guest.blade.php",
+    "category": "course-source",
+    "lines": 30,
+    "form_fields": [
+      "viewport",
+      "csrf-token"
+    ]
+  },
+  {
+    "path": "resources/views/layouts/navigation.blade.php",
+    "category": "course-source",
+    "lines": 100,
+    "route_names": [
+      "dashboard",
+      "profile.edit",
+      "logout"
+    ],
+    "form_fields": [
+      "trigger",
+      "content"
+    ]
+  },
+  {
+    "path": "resources/views/layouts/website/front.blade.php",
+    "category": "course-source",
+    "lines": 161,
+    "methods": [
+      "save",
+      "find",
+      "card",
+      "draw",
+      "drawCart",
+      "toast",
+      "route",
+      "say"
+    ],
+    "route_names": [
+      "user.dashboard",
+      "login",
+      "register"
+    ],
+    "form_fields": [
+      "viewport"
+    ]
+  },
+  {
+    "path": "resources/views/profile/edit.blade.php",
+    "category": "course-source",
+    "lines": 29,
+    "blade_parents_and_partials": [
+      "profile.partials.update-profile-information-form",
+      "profile.partials.update-password-form",
+      "profile.partials.delete-user-form"
+    ],
+    "form_fields": [
+      "header"
+    ]
+  },
+  {
+    "path": "resources/views/profile/partials/delete-user-form.blade.php",
+    "category": "course-source",
+    "lines": 55,
+    "route_names": [
+      "profile.destroy"
+    ],
+    "form_fields": [
+      "confirm-user-deletion",
+      "password"
+    ]
+  },
+  {
+    "path": "resources/views/profile/partials/update-password-form.blade.php",
+    "category": "course-source",
+    "lines": 48,
+    "route_names": [
+      "password.update"
+    ],
+    "form_fields": [
+      "current_password",
+      "password",
+      "password_confirmation"
+    ]
+  },
+  {
+    "path": "resources/views/profile/partials/update-profile-information-form.blade.php",
+    "category": "course-source",
+    "lines": 64,
+    "route_names": [
+      "verification.send",
+      "profile.update"
+    ],
+    "form_fields": [
+      "name",
+      "email"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/index.blade.php",
+    "category": "course-source",
+    "lines": 173,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/product/create.blade.php",
+    "category": "course-source",
+    "lines": 31,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user",
+      "user.pages.product._form"
+    ],
+    "route_names": [
+      "user.products.store"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/product/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user",
+      "user.pages.product._form"
+    ],
+    "route_names": [
+      "user.products.update"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/product/index.blade.php",
+    "category": "course-source",
+    "lines": 175,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user"
+    ],
+    "route_names": [
+      "user.products.create",
+      "user.products.show",
+      "user.products.edit",
+      "user.products.destroy",
+      "user.products.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/product/show.blade.php",
+    "category": "course-source",
+    "lines": 41,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.index"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/product/_form.blade.php",
+    "category": "course-source",
+    "lines": 44,
+    "form_fields": [
+      "name",
+      "description",
+      "status",
+      "category_id",
+      "price"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/store/create.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user",
+      "user.pages.store._form"
+    ],
+    "route_names": [
+      "user.dashboard",
+      "user.store.store"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/store/edit.blade.php",
+    "category": "course-source",
+    "lines": 34,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user",
+      "user.pages.store._form"
+    ],
+    "route_names": [
+      "user.dashboard",
+      "user.store.update"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/store/_form.blade.php",
+    "category": "course-source",
+    "lines": 26,
+    "form_fields": [
+      "name",
+      "description",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/team/create.blade.php",
+    "category": "course-source",
+    "lines": 32,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user",
+      "user.pages.team._form"
+    ],
+    "route_names": [
+      "user.teams.store"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/team/edit.blade.php",
+    "category": "course-source",
+    "lines": 33,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user",
+      "user.pages.team._form"
+    ],
+    "route_names": [
+      "user.teams.update"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/team/index.blade.php",
+    "category": "course-source",
+    "lines": 165,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user"
+    ],
+    "route_names": [
+      "user.teams.create",
+      "user.teams.show",
+      "user.teams.edit",
+      "user.teams.destroy",
+      "user.products.index"
+    ],
+    "form_fields": [
+      "name",
+      "status"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/team/show.blade.php",
+    "category": "course-source",
+    "lines": 40,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/team/_form.blade.php",
+    "category": "course-source",
+    "lines": 22,
+    "form_fields": [
+      "name",
+      "email",
+      "password",
+      "password_confirmation"
+    ]
+  },
+  {
+    "path": "resources/views/user/pages/two-factor-auth.blade.php",
+    "category": "course-source",
+    "lines": 58,
+    "blade_parents_and_partials": [
+      "layouts.dashboard.user"
+    ],
+    "route_names": [
+      "two-factor.enable",
+      "two-factor.disable"
+    ]
+  },
+  {
+    "path": "resources/views/vendor/role-permession/components/can.blade.php",
+    "category": "course-source",
+    "lines": 25
+  },
+  {
+    "path": "resources/views/vendor/role-permession/layouts/ui.blade.php",
+    "category": "course-source",
+    "lines": 188,
+    "form_fields": [
+      "viewport",
+      "csrf-token"
+    ]
+  },
+  {
+    "path": "resources/views/vendor/role-permession/users/index.blade.php",
+    "category": "course-source",
+    "lines": 75,
+    "blade_parents_and_partials": [
+      "role-permession::layouts.ui"
+    ],
+    "form_fields": [
+      "q",
+      "roles[]"
+    ]
+  },
+  {
+    "path": "resources/views/welcome.blade.php",
+    "category": "course-source",
+    "lines": 277,
+    "route_names": [
+      "login",
+      "register"
+    ],
+    "form_fields": [
+      "viewport"
+    ]
+  },
+  {
+    "path": "routes/api.php",
+    "category": "course-source",
+    "lines": 13
+  },
+  {
+    "path": "routes/auth.php",
+    "category": "course-source",
+    "lines": 59,
+    "route_names": [
+      "register",
+      "login",
+      "password.request",
+      "password.email",
+      "password.reset",
+      "password.store",
+      "verification.notice",
+      "verification.verify",
+      "verification.send",
+      "password.confirm",
+      "password.update",
+      "logout"
+    ]
+  },
+  {
+    "path": "routes/console.php",
+    "category": "course-source",
+    "lines": 8
+  },
+  {
+    "path": "routes/dashboard.php",
+    "category": "course-source",
+    "lines": 74,
+    "route_names": [
+      "index",
+      "categories.index",
+      "categories.create",
+      "categories.store",
+      "categories.edit",
+      "categories.show",
+      "categories.update",
+      "categories.destroy",
+      "categories.products",
+      "admin.2fa",
+      "hr.",
+      "leaves.approve",
+      "leaves.reject"
+    ]
+  },
+  {
+    "path": "routes/role-permession.php",
+    "category": "course-source",
+    "lines": 24,
+    "route_names": [
+      "users.index",
+      "users.update",
+      "roles.index",
+      "roles.create",
+      "roles.store",
+      "roles.edit",
+      "roles.update",
+      "roles.destroy"
+    ]
+  },
+  {
+    "path": "routes/user.php",
+    "category": "course-source",
+    "lines": 45,
+    "route_names": [
+      "dashboard",
+      "2fa",
+      "store.create",
+      "store.store",
+      "store.edit",
+      "store.update",
+      "teams.index",
+      "teams.create",
+      "teams.store",
+      "teams.edit",
+      "teams.update",
+      "teams.destroy",
+      "teams.show"
+    ]
+  },
+  {
+    "path": "routes/web.php",
+    "category": "course-source",
+    "lines": 27,
+    "route_names": [
+      "home"
+    ]
+  },
+  {
+    "path": "tailwind.config.js",
+    "category": "course-source",
+    "lines": 21
+  },
+  {
+    "path": "tests/Feature/Auth/AuthenticationTest.php",
+    "category": "course-source",
+    "lines": 54,
+    "classes": [
+      "AuthenticationTest"
+    ],
+    "methods": [
+      "test_login_screen_can_be_rendered",
+      "test_users_can_authenticate_using_the_login_screen",
+      "test_users_can_not_authenticate_with_invalid_password",
+      "test_users_can_logout"
+    ],
+    "route_names": [
+      "dashboard"
+    ]
+  },
+  {
+    "path": "tests/Feature/Auth/EmailVerificationTest.php",
+    "category": "course-source",
+    "lines": 58,
+    "classes": [
+      "EmailVerificationTest"
+    ],
+    "methods": [
+      "test_email_verification_screen_can_be_rendered",
+      "test_email_can_be_verified",
+      "test_email_is_not_verified_with_invalid_hash"
+    ],
+    "route_names": [
+      "dashboard"
+    ]
+  },
+  {
+    "path": "tests/Feature/Auth/PasswordConfirmationTest.php",
+    "category": "course-source",
+    "lines": 44,
+    "classes": [
+      "PasswordConfirmationTest"
+    ],
+    "methods": [
+      "test_confirm_password_screen_can_be_rendered",
+      "test_password_can_be_confirmed",
+      "test_password_is_not_confirmed_with_invalid_password"
+    ]
+  },
+  {
+    "path": "tests/Feature/Auth/PasswordResetTest.php",
+    "category": "course-source",
+    "lines": 73,
+    "classes": [
+      "PasswordResetTest"
+    ],
+    "methods": [
+      "test_reset_password_link_screen_can_be_rendered",
+      "test_reset_password_link_can_be_requested",
+      "test_reset_password_screen_can_be_rendered",
+      "test_password_can_be_reset_with_valid_token"
+    ],
+    "route_names": [
+      "login"
+    ]
+  },
+  {
+    "path": "tests/Feature/Auth/PasswordUpdateTest.php",
+    "category": "course-source",
+    "lines": 51,
+    "classes": [
+      "PasswordUpdateTest"
+    ],
+    "methods": [
+      "test_password_can_be_updated",
+      "test_correct_password_must_be_provided_to_update_password"
+    ]
+  },
+  {
+    "path": "tests/Feature/Auth/RegistrationTest.php",
+    "category": "course-source",
+    "lines": 31,
+    "classes": [
+      "RegistrationTest"
+    ],
+    "methods": [
+      "test_registration_screen_can_be_rendered",
+      "test_new_users_can_register"
+    ],
+    "route_names": [
+      "dashboard"
+    ]
+  },
+  {
+    "path": "tests/Feature/ExampleTest.php",
+    "category": "course-source",
+    "lines": 19,
+    "classes": [
+      "ExampleTest"
+    ],
+    "methods": [
+      "test_the_application_returns_a_successful_response"
+    ]
+  },
+  {
+    "path": "tests/Feature/ProfileTest.php",
+    "category": "course-source",
+    "lines": 99,
+    "classes": [
+      "ProfileTest"
+    ],
+    "methods": [
+      "test_profile_page_is_displayed",
+      "test_profile_information_can_be_updated",
+      "test_email_verification_status_is_unchanged_when_the_email_address_is_unchanged",
+      "test_user_can_delete_their_account",
+      "test_correct_password_must_be_provided_to_delete_account"
+    ]
+  },
+  {
+    "path": "tests/TestCase.php",
+    "category": "course-source",
+    "lines": 10,
+    "classes": [
+      "TestCase"
+    ]
+  },
+  {
+    "path": "tests/Unit/ExampleTest.php",
+    "category": "course-source",
+    "lines": 16,
+    "classes": [
+      "ExampleTest"
+    ],
+    "methods": [
+      "test_that_true_is_true"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/composer.json",
+    "category": "teacher-package",
+    "lines": 69
+  },
+  {
+    "path": "vendor/melbedran/multira/config/multira.php",
+    "category": "teacher-package",
+    "lines": 168
+  },
+  {
+    "path": "vendor/melbedran/multira/phpunit.xml",
+    "category": "teacher-package",
+    "lines": 16,
+    "form_fields": [
+      "Multira",
+      "APP_KEY",
+      "APP_ENV"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/README.md",
+    "category": "teacher-package",
+    "lines": 243,
+    "classes": [
+      "Post"
+    ],
+    "methods": [
+      "getTranslatableAttributes"
+    ],
+    "route_names": [
+      "home",
+      "about",
+      "posts.store"
+    ],
+    "form_fields": [
+      "title",
+      "body"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/resources/views/switcher.blade.php",
+    "category": "teacher-package",
+    "lines": 10
+  },
+  {
+    "path": "vendor/melbedran/multira/resources/views/translations.blade.php",
+    "category": "teacher-package",
+    "lines": 93,
+    "route_names": [
+      "multira.translations.update",
+      "multira.translations.destroy"
+    ],
+    "form_fields": [
+      "{{ $inputName }}",
+      "locale"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/routes/web.php",
+    "category": "teacher-package",
+    "lines": 16,
+    "route_names": [
+      "multira.locale.switch",
+      "multira.translations.update",
+      "multira.translations.destroy"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Console/InstallCommand.php",
+    "category": "teacher-package",
+    "lines": 74,
+    "classes": [
+      "InstallCommand",
+      "Post"
+    ],
+    "methods": [
+      "handle",
+      "getTranslatableAttributes"
+    ],
+    "route_names": [
+      "home",
+      "about"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Exceptions/UnsupportedLocaleException.php",
+    "category": "teacher-package",
+    "lines": 9,
+    "classes": [
+      "UnsupportedLocaleException"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Facades/Multira.php",
+    "category": "teacher-package",
+    "lines": 49,
+    "classes": [
+      "Multira"
+    ],
+    "methods": [
+      "getFacadeAccessor"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/helpers.php",
+    "category": "teacher-package",
+    "lines": 17,
+    "methods": [
+      "multira",
+      "localized_url"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Http/Controllers/LocaleController.php",
+    "category": "teacher-package",
+    "lines": 27,
+    "classes": [
+      "LocaleController"
+    ],
+    "methods": [
+      "switch"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Http/Controllers/TranslationController.php",
+    "category": "teacher-package",
+    "lines": 171,
+    "classes": [
+      "TranslationController"
+    ],
+    "methods": [
+      "update",
+      "destroy",
+      "redirectWithTranslations",
+      "backWithError",
+      "resolveAllFieldTranslations",
+      "makeModelInstance"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleCookieRedirect.php",
+    "category": "teacher-package",
+    "lines": 45,
+    "classes": [
+      "LocaleCookieRedirect"
+    ],
+    "methods": [
+      "handle"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleSessionRedirect.php",
+    "category": "teacher-package",
+    "lines": 41,
+    "classes": [
+      "LocaleSessionRedirect"
+    ],
+    "methods": [
+      "handle"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleViewPath.php",
+    "category": "teacher-package",
+    "lines": 23,
+    "classes": [
+      "LocaleViewPath"
+    ],
+    "methods": [
+      "handle"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/MultiraRedirectFilter.php",
+    "category": "teacher-package",
+    "lines": 34,
+    "classes": [
+      "MultiraRedirectFilter"
+    ],
+    "methods": [
+      "handle"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/MultiraRoutes.php",
+    "category": "teacher-package",
+    "lines": 22,
+    "classes": [
+      "MultiraRoutes"
+    ],
+    "methods": [
+      "handle"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Multira.php",
+    "category": "teacher-package",
+    "lines": 480,
+    "classes": [
+      "Multira"
+    ],
+    "methods": [
+      "__construct",
+      "setLocale",
+      "routes",
+      "getCurrentLocale",
+      "getDefaultLocale",
+      "getSupportedLocales",
+      "setSupportedLocales",
+      "getLocalesOrder",
+      "getSupportedLanguagesKeys",
+      "checkLocaleInSupportedLocales",
+      "getCurrentLocaleName",
+      "getCurrentLocaleNative",
+      "getCurrentLocaleNativeReading",
+      "getCurrentLocaleDirection",
+      "getCurrentLocaleScript",
+      "getCurrentLocaleRegional",
+      "hideDefaultLocaleInURL",
+      "isHiddenDefault",
+      "localizeURL",
+      "getLocalizedURL",
+      "getNonLocalizedURL",
+      "getLocalesMapping",
+      "getLocaleFromMapping",
+      "getInversedLocaleFromMapping",
+      "transRoute",
+      "setRouteName",
+      "getTargetLocales",
+      "getSourceLocale",
+      "sessionKey",
+      "cookieName",
+      "cookieMinutes",
+      "shouldIgnoreUrl",
+      "shouldIgnoreMethod",
+      "localeMeta",
+      "negotiateLocale",
+      "sessionLocale",
+      "applyLocale",
+      "stripLocaleFromPath",
+      "parseUrl",
+      "assembleUrl",
+      "pathMatches",
+      "request"
+    ],
+    "route_names": [
+      "home"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/MultiraServiceProvider.php",
+    "category": "teacher-package",
+    "lines": 108,
+    "classes": [
+      "MultiraServiceProvider"
+    ],
+    "methods": [
+      "register",
+      "boot",
+      "registerMiddleware",
+      "registerViews",
+      "registerRoutes",
+      "registerPublishing",
+      "registerCommands"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Support/JsonTranslationStore.php",
+    "category": "teacher-package",
+    "lines": 152,
+    "classes": [
+      "JsonTranslationStore"
+    ],
+    "methods": [
+      "get",
+      "put",
+      "forget",
+      "rename",
+      "all",
+      "forText",
+      "forgetCache",
+      "cleanKey",
+      "read",
+      "write",
+      "path",
+      "cacheKey",
+      "targetLocales"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Support/LocaleCatalog.php",
+    "category": "teacher-package",
+    "lines": 77,
+    "classes": [
+      "LocaleCatalog"
+    ],
+    "methods": [
+      "all",
+      "get"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Traits/Translatable.php",
+    "category": "teacher-package",
+    "lines": 191,
+    "classes": [
+      "Translatable"
+    ],
+    "methods": [
+      "bootTranslatable",
+      "getTranslatableAttributes",
+      "getTranslation",
+      "hasTranslationFor",
+      "isVisibleForLocale",
+      "getTranslationStatus",
+      "getLocalizedValue",
+      "scopeVisibleForLocale",
+      "getTranslationFromJson",
+      "addTranslationToJson",
+      "removeTranslationFromJson",
+      "renameTranslationKey",
+      "deleteTranslationsFromJson",
+      "translationsForText",
+      "resolveTranslationsForField",
+      "resolveAllTranslations",
+      "multiraStore",
+      "multiraSourceLocale",
+      "multiraTargetLocales"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/View/Components/Switcher.php",
+    "category": "teacher-package",
+    "lines": 25,
+    "classes": [
+      "Switcher"
+    ],
+    "methods": [
+      "__construct",
+      "render"
+    ],
+    "views": [
+      "multira::switcher"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/src/View/Components/Translations.php",
+    "category": "teacher-package",
+    "lines": 68,
+    "classes": [
+      "Translations"
+    ],
+    "methods": [
+      "__construct",
+      "render",
+      "resolveTranslations",
+      "defaultLabel"
+    ],
+    "views": [
+      "multira::translations"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/JsonTranslationStoreTest.php",
+    "category": "teacher-package",
+    "lines": 67,
+    "classes": [
+      "JsonTranslationStoreTest"
+    ],
+    "methods": [
+      "setUp",
+      "tearDown",
+      "test_it_stores_and_reads_a_translation",
+      "test_it_renames_a_translation_key",
+      "test_it_deletes_a_translation",
+      "test_it_cleans_html_from_keys",
+      "langPath"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/MultiraTest.php",
+    "category": "teacher-package",
+    "lines": 103,
+    "classes": [
+      "MultiraTest"
+    ],
+    "methods": [
+      "test_it_detects_locale_from_the_first_url_segment",
+      "test_it_returns_supported_locales_from_the_catalog",
+      "test_it_builds_a_localized_url",
+      "test_it_hides_the_default_locale_when_configured",
+      "test_it_strips_the_locale_from_a_url",
+      "test_it_rejects_unsupported_locales",
+      "test_it_reports_rtl_for_arabic",
+      "test_check_locale_helper_matches_mcamara",
+      "setRequestUrl"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/TestCase.php",
+    "category": "teacher-package",
+    "lines": 34,
+    "classes": [
+      "TestCase"
+    ],
+    "methods": [
+      "getPackageProviders",
+      "getPackageAliases",
+      "defineEnvironment"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/TranslatableTest.php",
+    "category": "teacher-package",
+    "lines": 77,
+    "classes": [
+      "TranslatableTest",
+      "FakePost"
+    ],
+    "methods": [
+      "setUp",
+      "tearDown",
+      "test_it_returns_the_database_value_for_the_source_locale",
+      "test_it_reads_json_translations_and_falls_back_to_source",
+      "test_it_reports_translation_status",
+      "langPath",
+      "getTranslatableAttributes"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/composer.json",
+    "category": "teacher-package",
+    "lines": 53
+  },
+  {
+    "path": "vendor/melbedran/role-permession/config/role-permession.php",
+    "category": "teacher-package",
+    "lines": 66
+  },
+  {
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000001_create_mrp_roles_table.php",
+    "category": "teacher-package",
+    "lines": 28,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000002_create_mrp_role_abilities_table.php",
+    "category": "teacher-package",
+    "lines": 31,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000003_create_mrp_role_user_table.php",
+    "category": "teacher-package",
+    "lines": 38,
+    "classes": [
+      "extends"
+    ],
+    "methods": [
+      "up",
+      "down"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/README.md",
+    "category": "teacher-package",
+    "lines": 193,
+    "classes": [
+      "User"
+    ],
+    "gates": [
+      "users.view"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/js/index.js",
+    "category": "teacher-package",
+    "lines": 3
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/js/plugin.js",
+    "category": "teacher-package",
+    "lines": 35,
+    "methods": [
+      "createRolePermessionPlugin"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/js/usePermissions.js",
+    "category": "teacher-package",
+    "lines": 25,
+    "methods": [
+      "usePermissions"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/components/can.blade.php",
+    "category": "teacher-package",
+    "lines": 25
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/layouts/ui.blade.php",
+    "category": "teacher-package",
+    "lines": 188,
+    "form_fields": [
+      "viewport",
+      "csrf-token"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/create.blade.php",
+    "category": "teacher-package",
+    "lines": 24,
+    "blade_parents_and_partials": [
+      "role-permession::layouts.ui",
+      "role-permession::roles._form"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/edit.blade.php",
+    "category": "teacher-package",
+    "lines": 25,
+    "blade_parents_and_partials": [
+      "role-permession::layouts.ui",
+      "role-permession::roles._form"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/index.blade.php",
+    "category": "teacher-package",
+    "lines": 57,
+    "blade_parents_and_partials": [
+      "role-permession::layouts.ui"
+    ],
+    "gates": [
+      "roles.create",
+      "roles.update",
+      "roles.delete"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/_form.blade.php",
+    "category": "teacher-package",
+    "lines": 50,
+    "form_fields": [
+      "name",
+      "abilities[{{ $code }}]"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/users/index.blade.php",
+    "category": "teacher-package",
+    "lines": 75,
+    "blade_parents_and_partials": [
+      "role-permession::layouts.ui"
+    ],
+    "form_fields": [
+      "q",
+      "roles[]"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/routes/web.php",
+    "category": "teacher-package",
+    "lines": 24,
+    "route_names": [
+      "users.index",
+      "users.update",
+      "roles.index",
+      "roles.create",
+      "roles.store",
+      "roles.edit",
+      "roles.update",
+      "roles.destroy"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Concerns/HasRoles.php",
+    "category": "teacher-package",
+    "lines": 80,
+    "classes": [
+      "HasRoles"
+    ],
+    "methods": [
+      "roles",
+      "hasAbility",
+      "hasAnyAbility",
+      "hasAllAbilities",
+      "allowedAbilities",
+      "isRolePermessionSuperAdmin"
+    ],
+    "relations": [
+      "morphToMany"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Console/InstallCommand.php",
+    "category": "teacher-package",
+    "lines": 87,
+    "classes": [
+      "InstallCommand"
+    ],
+    "methods": [
+      "handle",
+      "publishMarker"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Console/UninstallCommand.php",
+    "category": "teacher-package",
+    "lines": 137,
+    "classes": [
+      "UninstallCommand"
+    ],
+    "methods": [
+      "handle",
+      "deleteIfExists",
+      "deleteDirectoryIfExists",
+      "deletePublishedMigrations",
+      "dropPackageTables"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Facades/RolePermession.php",
+    "category": "teacher-package",
+    "lines": 25,
+    "classes": [
+      "RolePermession"
+    ],
+    "methods": [
+      "getFacadeAccessor"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Http/Controllers/RoleController.php",
+    "category": "teacher-package",
+    "lines": 139,
+    "classes": [
+      "RoleController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "update",
+      "destroy",
+      "validated",
+      "groupAbilities"
+    ],
+    "views": [
+      "role-permession::roles.index",
+      "role-permession::roles.create",
+      "role-permession::roles.edit"
+    ],
+    "gates": [
+      "roles.view",
+      "roles.create",
+      "roles.update",
+      "roles.delete"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Http/Controllers/UserRoleController.php",
+    "category": "teacher-package",
+    "lines": 73,
+    "classes": [
+      "UserRoleController"
+    ],
+    "methods": [
+      "index",
+      "update",
+      "userModel"
+    ],
+    "views": [
+      "role-permession::users.index"
+    ],
+    "gates": [
+      "roles.update"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Models/Role.php",
+    "category": "teacher-package",
+    "lines": 84,
+    "classes": [
+      "Role"
+    ],
+    "methods": [
+      "getTable",
+      "createWithAbilities",
+      "updateWithAbilities",
+      "abilities",
+      "users",
+      "abilityModel"
+    ],
+    "relations": [
+      "hasMany",
+      "morphedByMany"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Models/RoleAbility.php",
+    "category": "teacher-package",
+    "lines": 30,
+    "classes": [
+      "RoleAbility"
+    ],
+    "methods": [
+      "getTable",
+      "role"
+    ],
+    "relations": [
+      "belongsTo"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/RolePermessionServiceProvider.php",
+    "category": "teacher-package",
+    "lines": 137,
+    "classes": [
+      "RolePermessionServiceProvider"
+    ],
+    "methods": [
+      "register",
+      "boot",
+      "syncLegacyAbilitiesConfig",
+      "registerBladeDirectives"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Support/AbilityManager.php",
+    "category": "teacher-package",
+    "lines": 140,
+    "classes": [
+      "AbilityManager"
+    ],
+    "methods": [
+      "catalog",
+      "codes",
+      "userAllows",
+      "resolveForUser",
+      "inertiaAuth",
+      "filterNav",
+      "registerGates"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/controllers/RoleController.php",
+    "category": "teacher-package",
+    "lines": 139,
+    "classes": [
+      "RoleController"
+    ],
+    "methods": [
+      "index",
+      "create",
+      "store",
+      "edit",
+      "update",
+      "destroy",
+      "validated",
+      "groupAbilities"
+    ],
+    "views": [
+      "role-permession::roles.index",
+      "role-permession::roles.create",
+      "role-permession::roles.edit"
+    ],
+    "gates": [
+      "roles.view",
+      "roles.create",
+      "roles.update",
+      "roles.delete"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/controllers/UserRoleController.php",
+    "category": "teacher-package",
+    "lines": 73,
+    "classes": [
+      "UserRoleController"
+    ],
+    "methods": [
+      "index",
+      "update",
+      "userModel"
+    ],
+    "views": [
+      "role-permession::users.index"
+    ],
+    "gates": [
+      "roles.update"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/routes/role-permession.php",
+    "category": "teacher-package",
+    "lines": 24,
+    "route_names": [
+      "users.index",
+      "users.update",
+      "roles.index",
+      "roles.create",
+      "roles.store",
+      "roles.edit",
+      "roles.update",
+      "roles.destroy"
+    ]
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/UserHasRoles.stub",
+    "category": "teacher-package",
+    "lines": 13,
+    "classes": [
+      "User"
+    ]
+  },
+  {
+    "path": "vite.config.js",
+    "category": "course-source",
+    "lines": 11
+  }
+]

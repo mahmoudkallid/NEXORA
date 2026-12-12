@@ -1,0 +1,1326 @@
+[
+  {
+    "path": ".editorconfig",
+    "matches_archive": true
+  },
+  {
+    "path": ".env.example",
+    "matches_archive": true
+  },
+  {
+    "path": ".gitattributes",
+    "matches_archive": true
+  },
+  {
+    "path": ".gitignore",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Actions/Fortify/CreateNewUser.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Actions/Fortify/PasswordValidationRules.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Actions/Fortify/ResetUserPassword.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Actions/Fortify/UpdateUserPassword.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Actions/Fortify/UpdateUserProfileInformation.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Api/V1/ProductController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/AuthenticatedSessionController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/ConfirmablePasswordController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/NewPasswordController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/PasswordController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/PasswordResetLinkController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/RegisteredUserController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Auth/VerifyEmailController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Controller.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/AdminsController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/CategoriesController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/DashboardController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/Hr/HrBonusesController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/Hr/HrDeducationController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/Hr/HrPayrollsController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrDepartmentsController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrEmployeesController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/HrLeaveRequestController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/ProductsController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/StoreController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Dashboard/TwoFactorAuthenticatableController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/Front/HomeController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/ProfileController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/RolePermession/RoleController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/RolePermession/UserRoleController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/User/DashboardController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/User/ProductController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/User/StoreController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/User/TeamController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Controllers/User/TwoFactorAuthenticationController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Middleware/UserHasStore.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Requests/Auth/LoginRequest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Http/Requests/ProfileUpdateRequest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/Admin.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/Category.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/HrBonus.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/HrDeducation.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/HrDepartment.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/HrEmployee.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/HrLeaveRequest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/HrPayroll.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/Product.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/Store.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Models/User.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Providers/AppServiceProvider.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/Providers/FortifyServiceProvider.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/View/Components/AppLayout.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/View/Components/GuestLayout.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/View/Components/Nav.php",
+    "matches_archive": true
+  },
+  {
+    "path": "app/View/Components/UserNav.php",
+    "matches_archive": true
+  },
+  {
+    "path": "artisan",
+    "matches_archive": true
+  },
+  {
+    "path": "bootstrap/app.php",
+    "matches_archive": true
+  },
+  {
+    "path": "bootstrap/providers.php",
+    "matches_archive": true
+  },
+  {
+    "path": "composer.json",
+    "matches_archive": true
+  },
+  {
+    "path": "config/app.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/auth.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/cache.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/database.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/filesystems.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/fortify.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/logging.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/mail.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/multira.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/nav.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/queue.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/role-permession.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/sanctum.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/services.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/session.php",
+    "matches_archive": true
+  },
+  {
+    "path": "config/user-nav.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/.gitignore",
+    "matches_archive": true
+  },
+  {
+    "path": "database/factories/UserFactory.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/0001_01_01_000000_create_users_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/0001_01_01_000001_create_cache_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/0001_01_01_000002_create_jobs_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2025_01_01_000001_create_mrp_roles_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2025_01_01_000002_create_mrp_role_abilities_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2025_01_01_000003_create_mrp_role_user_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_07_01_182114_create_categories_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_08_16_170906_create_stores_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_08_16_171244_create_products_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_08_16_181330_add_store_id_to_users_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_08_16_182237_create_admins_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_08_28_174708_add_two_factor_columns_to_users_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_08_28_174709_create_passkeys_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_09_07_180151_create_hr_departments_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_09_12_173350_create_hr_employees_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_09_12_182815_create_hr_leave_requests_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_09_14_182218_create_hr_bonuses_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_09_21_172004_create_hr_deducations_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_09_21_181211_create_hr_payrolls_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/migrations/2026_10_31_183409_create_personal_access_tokens_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/seeders/AdminSeeder.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/seeders/CategorySeeder.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/seeders/DatabaseSeeder.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/seeders/ProductSeeder.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/seeders/StoreSeeder.php",
+    "matches_archive": true
+  },
+  {
+    "path": "database/seeders/UserSeeder.php",
+    "matches_archive": true
+  },
+  {
+    "path": "lang/ar/website.php",
+    "matches_archive": true
+  },
+  {
+    "path": "lang/en/website.php",
+    "matches_archive": true
+  },
+  {
+    "path": "lang/en.json",
+    "matches_archive": true
+  },
+  {
+    "path": "package.json",
+    "matches_archive": true
+  },
+  {
+    "path": "phpunit.xml",
+    "matches_archive": true
+  },
+  {
+    "path": "postcss.config.js",
+    "matches_archive": true
+  },
+  {
+    "path": "README.md",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/css/app.css",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/js/app.js",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/js/bootstrap.js",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/js/vendor/melbedran-role-permession/index.js",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/js/vendor/melbedran-role-permession/plugin.js",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/js/vendor/melbedran-role-permession/usePermissions.js",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/auth/confirm-password.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/auth/forgot-password.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/auth/login.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/auth/register.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/auth/reset-password.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/auth/two-factor-challenge.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/auth/verify-email.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/application-logo.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/auth-session-status.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/danger-button.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/dropdown-link.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/dropdown.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/flash-message.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/form/input.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/form/select.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/input-error.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/input-label.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/modal.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/nav-link.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/nav.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/primary-button.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/responsive-nav-link.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/secondary-button.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/text-input.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/components/user-nav.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/admins/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/products.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/categories/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/bonuses/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/deducations/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/departments/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/employees/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/leaves/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/payrolls/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/hr/_menu.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/products/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/users.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/roles/_styles.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/stores/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard/pages/two-factor-auth.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/dashboard.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/auth/confirm-password.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/auth/forgot-password.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/auth/login.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/auth/register.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/auth/reset-password.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/auth/two-factor-challenge.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/auth/verify-email.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/pages/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/front/products/products-card.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/layouts/app.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/layouts/dashboard/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/layouts/dashboard/user.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/layouts/guest.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/layouts/navigation.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/layouts/website/front.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/profile/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/profile/partials/delete-user-form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/profile/partials/update-password-form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/profile/partials/update-profile-information-form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/product/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/product/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/product/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/product/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/product/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/store/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/store/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/store/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/team/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/team/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/team/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/team/show.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/team/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/user/pages/two-factor-auth.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/vendor/role-permession/components/can.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/vendor/role-permession/layouts/ui.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/vendor/role-permession/users/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "resources/views/welcome.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "routes/api.php",
+    "matches_archive": true
+  },
+  {
+    "path": "routes/auth.php",
+    "matches_archive": true
+  },
+  {
+    "path": "routes/console.php",
+    "matches_archive": true
+  },
+  {
+    "path": "routes/dashboard.php",
+    "matches_archive": true
+  },
+  {
+    "path": "routes/role-permession.php",
+    "matches_archive": true
+  },
+  {
+    "path": "routes/user.php",
+    "matches_archive": true
+  },
+  {
+    "path": "routes/web.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tailwind.config.js",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/Auth/AuthenticationTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/Auth/EmailVerificationTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/Auth/PasswordConfirmationTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/Auth/PasswordResetTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/Auth/PasswordUpdateTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/Auth/RegistrationTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/ExampleTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Feature/ProfileTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/TestCase.php",
+    "matches_archive": true
+  },
+  {
+    "path": "tests/Unit/ExampleTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/.gitignore",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/composer.json",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/config/multira.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/LICENSE",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/phpunit.xml",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/README.md",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/resources/views/switcher.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/resources/views/translations.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/routes/web.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Console/InstallCommand.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Exceptions/UnsupportedLocaleException.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Facades/Multira.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/helpers.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Http/Controllers/LocaleController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Http/Controllers/TranslationController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleCookieRedirect.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleSessionRedirect.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleViewPath.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/MultiraRedirectFilter.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Middleware/MultiraRoutes.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Multira.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/MultiraServiceProvider.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Support/JsonTranslationStore.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Support/LocaleCatalog.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/Traits/Translatable.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/View/Components/Switcher.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/src/View/Components/Translations.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/JsonTranslationStoreTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/MultiraTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/TestCase.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/multira/tests/TranslatableTest.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/.gitignore",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/composer.json",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/config/role-permession.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000001_create_mrp_roles_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000002_create_mrp_role_abilities_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000003_create_mrp_role_user_table.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/LICENSE",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/README.md",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/js/index.js",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/js/plugin.js",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/js/usePermissions.js",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/components/can.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/layouts/ui.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/create.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/edit.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/roles/_form.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/resources/views/users/index.blade.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/routes/web.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Concerns/HasRoles.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Console/InstallCommand.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Console/UninstallCommand.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Facades/RolePermession.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Http/Controllers/RoleController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Http/Controllers/UserRoleController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Models/Role.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Models/RoleAbility.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/RolePermessionServiceProvider.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/src/Support/AbilityManager.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/controllers/RoleController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/controllers/UserRoleController.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/routes/role-permession.php",
+    "matches_archive": true
+  },
+  {
+    "path": "vendor/melbedran/role-permession/stubs/UserHasRoles.stub",
+    "matches_archive": true
+  },
+  {
+    "path": "vite.config.js",
+    "matches_archive": true
+  }
+]

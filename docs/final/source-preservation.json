@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-28",
+  "original_files": 198,
+  "original_changes": [],
+  "original_css": 21,
+  "css_changes": [],
+  "course_composer_lock_identical": true,
+  "original_3d_file_identical": true,
+  "original_3d_sha256": "6fcc204f55426abe4b215d1cf2df503e3ffb06a108b78cec435f222c1a498d14",
+  "map_rendering_policy": "Read the original document verbatim; inject a separate JSON/DOM adapter. No scene geometry, materials, CSS or animation edits."
+}

@@ -1,0 +1,38 @@
+{
+  "Date": "2026-12-10",
+  "Removed": [
+    {
+      "Relative": ".cache",
+      "Bytes": 84231760,
+      "Files": 1001
+    },
+    {
+      "Relative": ".VSCodeCounter",
+      "Bytes": 308145,
+      "Files": 9
+    },
+    {
+      "Relative": ".phpunit.result.cache",
+      "Bytes": 40893,
+      "Files": 1
+    }
+  ],
+  "FreedBytes": 84580798,
+  "Integrity": "All protected files unchanged",
+  "Scope": "Generated scratch, disposable browser fixtures/backups, editor line-count reports, PHPUnit result cache only",
+  "Preserved": [
+    "Laravel code and settings",
+    "Private user media and local translation models",
+    "Application and translation runtime libraries",
+    "Teacher reference source",
+    "Tests, tools and durable documentation",
+    "MySQL data outside this checkout"
+  ],
+  "ProtectedFilesVerified": 32066,
+  "ChangedOrMissing": 0,
+  "LaravelBoot": "OK",
+  "OfflineTranslation": "OK: Welcome to the store.",
+  "FinalBytes": 1057791984,
+  "FinalFiles": 33109,
+  "DeletedTargetsAbsent": true
+}

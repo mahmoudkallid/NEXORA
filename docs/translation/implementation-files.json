@@ -1,0 +1,22 @@
+[
+  "app/Actions/GenerateTranslation.php",
+  "app/Console/Commands/CheckTranslation.php",
+  "app/Http/Controllers/Front/LocaleController.php",
+  "app/Http/Controllers/Front/TranslationController.php",
+  "app/Http/Middleware/PortalLocale.php",
+  "app/Models/ContentTranslation.php",
+  "app/Models/Concerns/TranslatesContent.php",
+  "app/Models/Mall.php",
+  "app/Models/Store.php",
+  "app/Models/Product.php",
+  "app/Models/Floor.php",
+  "app/Models/ShoppingCart.php",
+  "app/Http/Controllers/Front/CheckoutController.php",
+  "bootstrap/app.php",
+  "routes/web.php",
+  "routes/translations.php",
+  "config/translation.php",
+  "database/migrations/2026_11_27_000020_create_content_translations.php",
+  "tests/Feature/TranslationTest.php",
+  "tools/translation-db-check.php"
+]

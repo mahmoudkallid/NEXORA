@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-25",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch",
+  "external_fonts_blocked_in_functional_checks": true,
+  "checks": [
+    "SQL product list ignores old prototype data and another mall product",
+    "existing product form saves exact price, a validated image and four option quantities to SQL",
+    "uploaded image is private and another store product cannot be read",
+    "real product writes require CSRF",
+    "open stale product form cannot overwrite newer inventory",
+    "metadata edit preserves stable color IDs and custom per-option quantities",
+    "stock grid saves each color and size and updates the total from their sum",
+    "new size combinations start at zero while existing quantities remain intact",
+    "removing an occupied color is rejected without losing stock",
+    "zeroed option may be retired with the remaining quantities preserved",
+    "product pause state is saved on the server",
+    "simple product without options has one editable stock quantity and a default image",
+    "product list, product editor and option stock form fit desktop and mobile",
+    "delete hides the product and keeps a soft-deleted SQL record",
+    "read only vendor permissions hide edit controls and reject direct stock writes",
+    "missing view permission excludes product data from HTML bootstrap and HTTP",
+    "products persist after logout and login while legacy prototype bytes remain unchanged",
+    "uploads stay in disposable storage and no uncaught JavaScript errors occurred"
+  ],
+  "exceptions": []
+}

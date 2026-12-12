@@ -1,0 +1,170 @@
+/* Animated Login Form by the supplied template: exact ring geometry, hover reaction,
+   timing and direction retained. Only palette, form fields, and selector scoping differ.
+   Scoped to the vendor entry: the original dashboard is unaffected. */
+.entry {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 20px 12px 44px;
+  background: #241720;
+  color: #fff;
+  overflow: hidden;
+}
+.entry .square {
+  position: relative;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+}
+.entry .square i {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #fff0df;
+  transition: 0.5s;
+  pointer-events: none;
+}
+.entry .square i:nth-child(1) {
+  border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+  animation: animate 6s linear infinite;
+}
+.entry .square i:nth-child(2) {
+  border-radius: 41% 44% 56% 59%/38% 62% 63% 37%;
+  animation: animate 4s linear infinite;
+}
+.entry .square i:nth-child(3) {
+  border-radius: 41% 44% 56% 59%/38% 62% 63% 37%;
+  animation: animate2 10s linear infinite;
+}
+.entry .square:hover i,
+.entry .square:focus-within i {
+  border: 6px solid var(--clr);
+  filter: drop-shadow(0 0 20px var(--clr));
+}
+@keyframes animate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+@keyframes animate2 {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+.entry .login {
+  position: absolute;
+  width: 300px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 1;
+}
+.entry .login h2 {
+  font-size: 2em;
+  color: #fff;
+  text-align: center;
+}
+.entry .login .inputBx {
+  position: relative;
+  width: 100%;
+}
+.entry .login .inputBx input,
+.entry .login .inputBx select {
+  position: relative;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  border: 2px solid #fff0df;
+  border-radius: 40px;
+  font-size: 1.2em;
+  color: #fff;
+  box-shadow: none;
+  outline: none;
+  min-height: 52px;
+}
+.entry .login .inputBx select {
+  appearance: none;
+  text-align: center;
+  cursor: pointer;
+  font-size: 1em;
+}
+.entry .login .inputBx select:invalid { color: rgba(255,255,255,0.75); }
+.entry .login .inputBx select option { color: #331b24; background: #fff8ee; }
+.entry .login .inputBx input[type="submit"] {
+  width: 100%;
+  background: #9f1833;
+  background: linear-gradient(45deg,#ad213d,#e5bd77);
+  border: none;
+  cursor: pointer;
+  font-weight: 800;
+  color: #fff;
+}
+.entry .login .inputBx input::placeholder {
+  color: rgba(255,255,255,0.75);
+}
+/* Only the new password visibility control; original ring geometry, timing and colors stay intact. */
+.entry .login .inputBx input[name="password"] { padding-inline-end: 49px; }
+.entry .login .inputBx .password-toggle {
+  position: absolute; inset-inline-end: 11px; top: 50%; transform: translateY(-50%);
+  width: 34px; height: 34px; padding: 6px; display: grid; place-items: center;
+  color: #fff0df; background: transparent; border: 0; border-radius: 50%; cursor: pointer;
+  z-index: 2;
+}
+.entry .login .inputBx .password-toggle svg {
+  width: 22px; height: 22px; fill: none; stroke: currentColor;
+  stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+}
+.entry .login .inputBx .password-toggle .slash { display: none; }
+.entry .login .inputBx .password-toggle[aria-pressed="true"] .slash { display: block; }
+.entry .login .inputBx .password-toggle:hover { color: #e5bd77; }
+.entry .login .inputBx .password-toggle:focus-visible { outline: 2px solid #e5bd77; outline-offset: 2px; }
+.entry .login .links {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  gap: 10px;
+}
+.entry .login .links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: .88rem;
+  white-space: nowrap;
+}
+.entry .login .links a:hover { color: #e5bd77; }
+.entry .login .links a:focus-visible,
+.entry .login .inputBx input:focus-visible,
+.entry .login .inputBx select:focus-visible {
+  outline: 2px solid #e5bd77;
+  outline-offset: 4px;
+}
+.entry .entry-demo-note { color: #d9beaa; text-align: center; font-size: .78rem; margin: 12px 8px 0; max-width: 92vw; }
+.entry .entry-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (max-width: 535px) {
+  .entry .square { width: min(500px, calc(100vw - 32px)); height: auto; aspect-ratio: 1; }
+  .entry .login { width: min(300px, calc(100vw - 105px)); gap: 12px; }
+  .entry .login h2 { font-size: clamp(1.3rem, 6vw, 2em); }
+  .entry .login .inputBx input,
+  .entry .login .inputBx select { padding: 10px 13px; min-height: 43px; font-size: 0.95rem; }
+  .entry .login .links { padding: 0 3px; }
+  .entry .login .links a { font-size: .71rem; }
+  .entry .login .inputBx input[name="password"] { padding-inline-end: 41px; }
+}
+@media (max-width: 355px) {
+  .entry .login { width: min(260px, calc(100vw - 88px)); gap: 8px; }
+  .entry .login .inputBx input, .entry .login .inputBx select { min-height: 39px; padding-block: 7px; font-size: .86rem; }
+  .entry .login h2 { font-size: 1.25rem; }
+  .entry .login .links a { font-size: .66rem; }
+}
+/* The template animations are preserved for normal motion. Respect OS accessibility setting. */
+@media (prefers-reduced-motion: reduce) {
+  .entry .square i { animation: none !important; transition: none !important; filter: none !important; }
+}

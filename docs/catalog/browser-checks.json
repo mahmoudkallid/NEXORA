@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-25",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch",
+  "checks": [
+    "homepage publishes only active SQL products and ignores invalid legacy demo records",
+    "homepage store control opens the real collection in its own mall",
+    "zero quantity product stays visible with a disabled add button",
+    "mall directory and modal use scoped SQL identity without inventing 3D coordinates",
+    "duplicate store names across malls and unassigned legacy floors do not select another store",
+    "existing header search reaches server-filtered real product results",
+    "search category controls submit a real server filter and retain the search term",
+    "existing category controls open the matching SQL category",
+    "product detail respects exact decimal price and each color/size quantity before adding a local draft",
+    "quick preview, favorites and local draft survive navigation using real product IDs",
+    "customer cart shares real catalog data while checkout cannot create a misleading local order",
+    "all unrelated legacy browser records remain byte-for-byte unchanged",
+    "pausing a product immediately closes both its page and its uploaded public image",
+    "pausing a parent store removes its products across public entry points",
+    "home, mall, store, product and search work at desktop and mobile widths without horizontal overflow",
+    "no uncaught JavaScript exceptions in public catalog journeys"
+  ],
+  "exceptions": []
+}

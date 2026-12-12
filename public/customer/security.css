@@ -1,0 +1,10 @@
+/* Only the new security section uses these rules; approved templates remain untouched. */
+.security-panel { max-width: 700px; margin-inline: auto; }
+.security-panel .field { margin-block: 18px; max-width: 440px; }
+.security-panel p { line-height: 1.9; }
+#twoFactorQr { background: white; padding: 16px; width: max-content; max-width: 100%; margin: 20px auto; }
+#twoFactorQr svg { display: block; width: 192px; max-width: 100%; height: auto; }
+#recoveryCodes { margin-block: 24px; }
+#recoveryList { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; padding: 20px; overflow-wrap: anywhere; }
+#recoveryList code { font-size: 16px; }
+.security-panel [hidden] { display: none; }

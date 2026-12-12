@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-01",
+  "originalSelectedBytes": 2963595,
+  "desktopSelectedBytes": 712300,
+  "smallScreenSelectedBytes": 301650,
+  "originalsPreserved": true,
+  "geometry": [
+    {
+      "optimized": [
+        {
+          "selector": ".hero",
+          "width": 1350,
+          "height": 461.078125,
+          "left": 0,
+          "top": 147,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual",
+          "width": 785.0677490234375,
+          "height": 384.8000183105469,
+          "left": -28.033905029296875,
+          "top": 139.60000610351562,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual img",
+          "width": 780.7799072265625,
+          "height": 404.0400085449219,
+          "left": 3.8475303649902344,
+          "top": 129.98001098632812,
+          "fit": "cover"
+        },
+        {
+          "selector": ".weather-toggle",
+          "width": 120,
+          "height": 48,
+          "left": 278.875,
+          "top": 38,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo",
+          "width": 627.5,
+          "height": 364.8125,
+          "left": 47.765625,
+          "top": 1583.259765625,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo img",
+          "width": 613.5,
+          "height": 350.8125,
+          "left": 54.765625,
+          "top": 1590.259765625,
+          "fit": "cover"
+        }
+      ],
+      "baseline": [
+        {
+          "selector": ".hero",
+          "width": 1350,
+          "height": 461.078125,
+          "left": 0,
+          "top": 147,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual",
+          "width": 785.0677490234375,
+          "height": 384.8000183105469,
+          "left": -28.033905029296875,
+          "top": 139.60000610351562,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual img",
+          "width": 780.7799072265625,
+          "height": 404.0400085449219,
+          "left": 3.8475303649902344,
+          "top": 129.98001098632812,
+          "fit": "cover"
+        },
+        {
+          "selector": ".weather-toggle",
+          "width": 120,
+          "height": 48,
+          "left": 278.875,
+          "top": 38,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo",
+          "width": 627.5,
+          "height": 364.8125,
+          "left": 47.765625,
+          "top": 1583.259765625,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo img",
+          "width": 613.5,
+          "height": 350.8125,
+          "left": 54.765625,
+          "top": 1590.259765625,
+          "fit": "cover"
+        }
+      ],
+      "chosen": [
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/mall-hero-1280.webp",
+          "width": 791,
+          "height": 279
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/mall-discovery-feature-960.webp",
+          "width": 682,
+          "height": 682
+        }
+      ],
+      "overflow": false,
+      "fonts": "loaded",
+      "width": 1365,
+      "name": "home",
+      "diffs": [],
+      "errors": []
+    },
+    {
+      "optimized": [
+        {
+          "selector": ".nx-mall-visit-image",
+          "width": 588.671875,
+          "height": 476.578125,
+          "left": 710.328125,
+          "top": 3934.328125,
+          "fit": "fill"
+        },
+        {
+          "selector": ".nx-mall-visit-image img",
+          "width": 588.671875,
+          "height": 476.578125,
+          "left": 710.328125,
+          "top": 3934.328125,
+          "fit": "cover"
+        }
+      ],
+      "baseline": [
+        {
+          "selector": ".nx-mall-visit-image",
+          "width": 588.671875,
+          "height": 476.578125,
+          "left": 710.328125,
+          "top": 3934.328125,
+          "fit": "fill"
+        },
+        {
+          "selector": ".nx-mall-visit-image img",
+          "width": 588.671875,
+          "height": 476.578125,
+          "left": 710.328125,
+          "top": 3934.328125,
+          "fit": "cover"
+        }
+      ],
+      "chosen": [
+        {
+          "url": "http://127.0.0.1:8000/assets/mall-discovery-feature.jpg",
+          "width": 682,
+          "height": 682
+        }
+      ],
+      "overflow": false,
+      "fonts": "loaded",
+      "width": 1365,
+      "name": "mall",
+      "diffs": [],
+      "errors": []
+    },
+    {
+      "optimized": [
+        {
+          "selector": ".hero",
+          "width": 375,
+          "height": 573,
+          "left": 0,
+          "top": 190,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual",
+          "width": 375,
+          "height": 220,
+          "left": 0,
+          "top": 190,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual img",
+          "width": 375,
+          "height": 216,
+          "left": 0,
+          "top": 190,
+          "fit": "cover"
+        },
+        {
+          "selector": ".weather-toggle",
+          "width": 79.19998168945312,
+          "height": 34.19999694824219,
+          "left": 268.6656188964844,
+          "top": 90.4000015258789,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo",
+          "width": 311,
+          "height": 214.46875,
+          "left": 32,
+          "top": 3040.041015625,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo img",
+          "width": 297,
+          "height": 200.46875,
+          "left": 39,
+          "top": 3047.041015625,
+          "fit": "cover"
+        }
+      ],
+      "baseline": [
+        {
+          "selector": ".hero",
+          "width": 375,
+          "height": 573,
+          "left": 0,
+          "top": 190,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual",
+          "width": 375,
+          "height": 220,
+          "left": 0,
+          "top": 190,
+          "fit": "fill"
+        },
+        {
+          "selector": ".hero-visual img",
+          "width": 375,
+          "height": 216,
+          "left": 0,
+          "top": 190,
+          "fit": "cover"
+        },
+        {
+          "selector": ".weather-toggle",
+          "width": 79.19998168945312,
+          "height": 34.19999694824219,
+          "left": 268.6656188964844,
+          "top": 90.4000015258789,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo",
+          "width": 311,
+          "height": 214.46875,
+          "left": 32,
+          "top": 3040.041015625,
+          "fit": "fill"
+        },
+        {
+          "selector": ".mall-photo img",
+          "width": 297,
+          "height": 200.46875,
+          "left": 39,
+          "top": 3047.041015625,
+          "fit": "cover"
+        }
+      ],
+      "chosen": [
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/optimized/mall-hero-1280.webp",
+          "width": 390,
+          "height": 137
+        },
+        {
+          "url": "http://127.0.0.1:8000/assets/mall-discovery-feature.jpg",
+          "width": 390,
+          "height": 390
+        }
+      ],
+      "overflow": false,
+      "fonts": "loaded",
+      "width": 390,
+      "name": "home",
+      "diffs": [],
+      "errors": []
+    },
+    {
+      "optimized": [
+        {
+          "selector": ".nx-mall-visit-image",
+          "width": 333,
+          "height": 240,
+          "left": 21,
+          "top": 5269.5,
+          "fit": "fill"
+        },
+        {
+          "selector": ".nx-mall-visit-image img",
+          "width": 333,
+          "height": 240,
+          "left": 21,
+          "top": 5269.5,
+          "fit": "cover"
+        }
+      ],
+      "baseline": [
+        {
+          "selector": ".nx-mall-visit-image",
+          "width": 333,
+          "height": 240,
+          "left": 21,
+          "top": 5269.5,
+          "fit": "fill"
+        },
+        {
+          "selector": ".nx-mall-visit-image img",
+          "width": 333,
+          "height": 240,
+          "left": 21,
+          "top": 5269.5,
+          "fit": "cover"
+        }
+      ],
+      "chosen": [
+        {
+          "url": "http://127.0.0.1:8000/assets/mall-discovery-feature.jpg",
+          "width": 390,
+          "height": 390
+        }
+      ],
+      "overflow": false,
+      "fonts": "loaded",
+      "width": 390,
+      "name": "mall",
+      "diffs": [],
+      "errors": []
+    }
+  ],
+  "headingPlayback": [
+    {
+      "width": 1365,
+      "visible": 2,
+      "offscreen": 0,
+      "resumed": 19,
+      "hero": "http://127.0.0.1:8000/assets/optimized/mall-hero-1280.webp",
+      "cloud": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+      "fonts": "loaded"
+    },
+    {
+      "width": 390,
+      "visible": 85,
+      "offscreen": 0,
+      "resumed": 87,
+      "hero": "http://127.0.0.1:8000/assets/optimized/mall-hero-640.webp",
+      "cloud": "http://127.0.0.1:8000/assets/optimized/weather-cloud-template-640.webp",
+      "fonts": "loaded"
+    }
+  ],
+  "browserAudit": [
+    {
+      "page": "home",
+      "cache": "cold",
+      "ttfb": 199,
+      "dom": 622,
+      "load": 623,
+      "ready": "complete",
+      "categoriesLoaded": 11,
+      "categoriesTotal": 11,
+      "bytes": 3870372,
+      "external": [],
+      "longTaskTotal": 817
+    },
+    {
+      "page": "home",
+      "cache": "warm",
+      "ttfb": 117,
+      "dom": 4949,
+      "load": 5732,
+      "ready": "complete",
+      "categoriesLoaded": 11,
+      "categoriesTotal": 11,
+      "bytes": 283682,
+      "external": [],
+      "longTaskTotal": 74
+    },
+    {
+      "page": "mall",
+      "cache": "cold",
+      "ttfb": 109,
+      "dom": 262,
+      "load": 997,
+      "ready": "complete",
+      "categoriesLoaded": 22,
+      "categoriesTotal": 22,
+      "bytes": 3151976,
+      "external": [],
+      "longTaskTotal": 0
+    },
+    {
+      "page": "mall",
+      "cache": "warm",
+      "ttfb": 79,
+      "dom": 186,
+      "load": 1353,
+      "ready": "complete",
+      "categoriesLoaded": 22,
+      "categoriesTotal": 22,
+      "bytes": 440599,
+      "external": [],
+      "longTaskTotal": 0
+    }
+  ],
+  "limits": [
+    "Byte reductions are not equivalent to a fixed percentage speed increase.",
+    "Responsive image selection depends on viewport, pixel density and images already cached.",
+    "The first fixed-time audit was incomplete under variable server load and is excluded. Follow-up waits for page requests and category images to finish.",
+    "GPU startup remains variable; timings are not a concurrency benchmark."
+  ]
+}

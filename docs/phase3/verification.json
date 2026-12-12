@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-24",
+  "laravel_tests": {
+    "tests": 33,
+    "assertions": 496,
+    "failures": 0,
+    "errors": 0
+  },
+  "route_cache_checked": true,
+  "source_frontend_files_unchanged": 198,
+  "original_public_files_unchanged": 128,
+  "original_pages_moved_to_blade": 7,
+  "original_scripts_adapted": 4,
+  "all_original_css_unchanged": true,
+  "all_original_animation_scripts_unchanged": true,
+  "composer_lock_matches_course": true,
+  "visual_parity": {
+    "report": "../visual-parity/comparison.json",
+    "compared_cases": 10,
+    "measured_differences": 0,
+    "scope": "Selected geometry and computed styles at 1365px and 390px, not pixel equality."
+  },
+  "favorite_heart": "Inline SVG added to script.js at user request; original glyph space retained."
+}

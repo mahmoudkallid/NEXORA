@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-25",
+  "laravel_tests": 125,
+  "laravel_assertions": 1431,
+  "public_catalog_tests": 9,
+  "browser_journeys": 16,
+  "browser_exceptions": [],
+  "geometry_comparisons": 16,
+  "geometry_failures": 0,
+  "notes": "Geometry uses equal SQL fixtures, matching text and fonts; this is not pixel equality. Visible browser images are awaited before screenshots."
+}

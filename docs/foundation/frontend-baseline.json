@@ -1,0 +1,562 @@
+{
+  "source": "C:\\Users\\MAHMOUD\\Desktop\\ملفاتي\\فرونت\\NEXORA-PHASE8-OWNER-NEON-LAMP-LOGIN-INTEGRATED\\NEXORA-PHASE4-AUTH-MOVING-BORDER-ONLY-FIX\\NEXORA-PHASE3-IMAGES-FULLY-VISIBLE-FIXED\\NEXORA-PHASE3\\nexora-frontend",
+  "homepage_sha256": "9eb9ba2d50536c4937c9cfda0c325665ac6a61aa7437bd2179b8af987b2a76c2",
+  "public_files": [
+    {
+      "path": "admin/admin.css",
+      "sha256": "34b1d1d00042785e42a0b54c50d7b85612cf37607858fd797e878fd8f749a612"
+    },
+    {
+      "path": "admin/index.html",
+      "sha256": "9ee091d12e835a22f44cd0baa21a575ae9b74102fb0690e5bb65856571c7feb2"
+    },
+    {
+      "path": "admin/metrics.js",
+      "sha256": "ef49ee525f3173d9452019d1a94f3fe3cf846a1443c60dc045aefdad13c869c8"
+    },
+    {
+      "path": "admin/operations.js",
+      "sha256": "5ed2b92a674034f022e23a48f1b4386b66e668aa364bef91041e0753278332e7"
+    },
+    {
+      "path": "admin/panda-login.css",
+      "sha256": "5be8b33d8b7a8d8abe6eee617665f1920335ab34f2d9b8e054f7089be25f3997"
+    },
+    {
+      "path": "admin/panda-login.js",
+      "sha256": "09c99ebc8e9fb6310baf6e8b22e8f668e5df5bb2e70de69a166ba0746382b001"
+    },
+    {
+      "path": "admin/registry.js",
+      "sha256": "e65a4c289577d87ee51caeef1e6c52cac4baface3afcd3a933039fd2fd98b099"
+    },
+    {
+      "path": "admin/reports.js",
+      "sha256": "0104a5e44508ce57830437ed84fd71662bfb80bd21643a94489f98044b1cc806"
+    },
+    {
+      "path": "admin/shell.js",
+      "sha256": "dd3bb0dab9279b1233f4cde76339d89c6c401b4a69718ea6fd39fcb312594b82"
+    },
+    {
+      "path": "assets/about-nexora-mall-art.jpg",
+      "sha256": "8a3918d4ca6acb134ba51d10cf9abf187119026d8a082368294b0f1972e3fe34"
+    },
+    {
+      "path": "assets/category-beauty-foreground.png",
+      "sha256": "ab8f64297c02b1936098b41636c8870157aea19ed01486030d131c20d49b1992"
+    },
+    {
+      "path": "assets/category-beauty.jpg",
+      "sha256": "d90c5f138a6b0dd4c2d08bba7b839924e1101a2a2b6e7a61d499ae97ca7ffa5a"
+    },
+    {
+      "path": "assets/category-electronics-foreground.png",
+      "sha256": "8362255ba16a87eca66bb9b98f1452265358b637f8912b3943ec2e3d888cb476"
+    },
+    {
+      "path": "assets/category-electronics.jpg",
+      "sha256": "2934f75c3be291e2e33774f1b8166aba1a362f53cb9d0f73dc7cd628f8790a30"
+    },
+    {
+      "path": "assets/category-fashion-foreground.png",
+      "sha256": "42814f33fd22a0bb966baeca43179a3c07b62c54442f649581d5db2dc4ca998a"
+    },
+    {
+      "path": "assets/category-fashion.jpg",
+      "sha256": "bd40937c3d62513c57663f2077abc1b58d89e8e2f3df32dacce83635b8b9bb90"
+    },
+    {
+      "path": "assets/category-food-foreground.png",
+      "sha256": "753d99f85111e84378cebcebb0ad9bef70b105a8a58503dbfc01e1883abe540e"
+    },
+    {
+      "path": "assets/category-food.jpg",
+      "sha256": "3e0d78a9f238478bbe61591753cb0f37124d9e8b00c6b138cfa5f40408734931"
+    },
+    {
+      "path": "assets/category-home-foreground.png",
+      "sha256": "c8610454d1d2b5bf7f47d1699de4fa60936aaaecc4985c5bc0eab9438f00fb2e"
+    },
+    {
+      "path": "assets/category-home.jpg",
+      "sha256": "70cb1a576f3b1f24e7accb00b42e834a4f9a82be33ad937a6c2ce5d02d316f52"
+    },
+    {
+      "path": "assets/category-kids-foreground.png",
+      "sha256": "39f27a85f0f922ec1d057338081654b292aa78719ca65b9959bce42e5ea2ebee"
+    },
+    {
+      "path": "assets/category-kids.jpg",
+      "sha256": "dda204abd43ab5c84682753f62d983818361c0357bdc8fa2648341f31560d06f"
+    },
+    {
+      "path": "assets/how-to-shop-nexora-art.jpg",
+      "sha256": "8ce78deea8f4f1666e0acd0315944dda7cf9b6701512e172c1d69cb189d59b22"
+    },
+    {
+      "path": "assets/mall-discovery-feature.jpg",
+      "sha256": "b346f4c1a91c3af62df3f370fa9e00aed3fac654dc62c2ec244a36a99d393748"
+    },
+    {
+      "path": "assets/mall-discovery.jpg",
+      "sha256": "759666fd59898f902e79bee7073c062bb5e91a4722f66146c097b0034b190f4b"
+    },
+    {
+      "path": "assets/mall-hero.jpg",
+      "sha256": "56e8baff062dd983c0457a24e330f3ec0dd6982a01d822c6e632b6eb86edd355"
+    },
+    {
+      "path": "assets/mall-map/index.html",
+      "sha256": "6fcc204f55426abe4b215d1cf2df503e3ffb06a108b78cec435f222c1a498d14"
+    },
+    {
+      "path": "assets/mall-statistics-atrium.jpg",
+      "sha256": "e45577da67cc0cc2f4af61e3411cb75c97bbc3955de7f8a258aea1efb98635b1"
+    },
+    {
+      "path": "assets/mall_alhamra.png",
+      "sha256": "f0596dc0ef912677c8fa95b10ca113c08d0a89912299fcb38c60ec0ac1fa4062"
+    },
+    {
+      "path": "assets/nexora-3d.html",
+      "sha256": "51e38eec7680ba33dbfbf0c7b9669e4de17e97dd2aeadd9c6115a5b53c85705c"
+    },
+    {
+      "path": "assets/nexora-cursor.png",
+      "sha256": "28cb7106cab77999d58a3216a5f83417cfe6c9e4281100cb91e60c9a8a1af6ef"
+    },
+    {
+      "path": "assets/store-beauty.jpg",
+      "sha256": "7530d4f4273d0946b78e09c5fcd187ab331b9a588c3aad64012feb827f4993ba"
+    },
+    {
+      "path": "assets/store-fashion.jpg",
+      "sha256": "2a5e037920176f2f12fac179bcafe09708de7a12988ab35fd7a686e5a57b75ee"
+    },
+    {
+      "path": "assets/store-home.jpg",
+      "sha256": "dcb0ed2afdc51f9b644fc7bf9bda45e5877f851c544c50a849db88db7e83fcdf"
+    },
+    {
+      "path": "assets/store-tech.jpg",
+      "sha256": "22bff8804f2157641819a4879b925f4007b6dc258b2bc9f528f30fd3a24282b9"
+    },
+    {
+      "path": "assets/weather-cloud-soft.png",
+      "sha256": "8fb7fda30a95728c59a88f8efb5a67429d175a5bd9fc9960d180201be724108d"
+    },
+    {
+      "path": "assets/weather-cloud-template.png",
+      "sha256": "8fb7fda30a95728c59a88f8efb5a67429d175a5bd9fc9960d180201be724108d"
+    },
+    {
+      "path": "assets/weather-cloud.png",
+      "sha256": "8030ddca897fc8457e645e78b5b8c38c3915b8a97488ba03e99f6d30bea4244f"
+    },
+    {
+      "path": "contact-experience/index.html",
+      "sha256": "76cd56173725b306beb181e9250e612db98f5025ed0b9507c37d90f22f546e1f"
+    },
+    {
+      "path": "customer/account.html",
+      "sha256": "e8a5c145dab5e0f4c22090884b245ba9dd1beb40cbb2a119ec0c71e60e7b2d25"
+    },
+    {
+      "path": "customer/account.js",
+      "sha256": "e53e7c7f49568cd4522828e1995232f52c2088be3a4f9737ee078cd22c6c76f8"
+    },
+    {
+      "path": "customer/auth-bridge.js",
+      "sha256": "15f83c85fc15333053b6cd36ecd113c65f29d0d34db60bb0b6524091aa951462"
+    },
+    {
+      "path": "customer/auth-template.css",
+      "sha256": "b41fe84f29b78ecf4271a104660094072151ae6c7fbf91fe20061e31d5a5dcc9"
+    },
+    {
+      "path": "customer/auth-template.js",
+      "sha256": "e469579e85aa359d4670c5dfe9d1e2b8e21e050e1ac3dcb313159f27db187165"
+    },
+    {
+      "path": "customer/auth.html",
+      "sha256": "53b5cf2b55a1f34faa8940b8baa79d53b31ad12ce4249eb26ecf67beeb683a3f"
+    },
+    {
+      "path": "customer/cart.html",
+      "sha256": "7d2f03997cd46a3296ff7c563a6e4e44d97a38ba8434d307f06d42992dd6d59e"
+    },
+    {
+      "path": "customer/checkout.html",
+      "sha256": "885bc7f36761ae9697b594f43702e2d32233b1757433d3b65851e3c0707fc4fb"
+    },
+    {
+      "path": "customer/customer.css",
+      "sha256": "8d9ccecc1799477962fd6842a1e498382f34b926b294f9a9143d6c17f4c86b3c"
+    },
+    {
+      "path": "customer/home-count.js",
+      "sha256": "bce34f13baba1a10ebf02353996592c8fa7314cc0cf8da0738c7a6d69742588d"
+    },
+    {
+      "path": "customer/model.js",
+      "sha256": "5dac45aa371901a3b2748e122844c040fb1994eaeedaa72678d227c5279edbda"
+    },
+    {
+      "path": "customer/orders.html",
+      "sha256": "560a2fe4a7750981a02c35c4a87e2f465778b6a130c7470e82ec10679d9b4db8"
+    },
+    {
+      "path": "customer/orders.js",
+      "sha256": "73bd3ea02901d5ad24542726d963ae8ff2043f9da897f49daed18255a2f48acc"
+    },
+    {
+      "path": "customer/shop.js",
+      "sha256": "b03605631d246a3cf354e2b2a93cbd53d9be54fb8554e3eaca51e723c0d9f605"
+    },
+    {
+      "path": "customer/success.html",
+      "sha256": "6de3e5b11c361a8ccc934fc2fe1e6836f36f51851a159a58347b404d8bf379e5"
+    },
+    {
+      "path": "customer/tracking.html",
+      "sha256": "d19c3d5304342a6a750c89f9c4e69e04091b2cb80a9473ed4e0cf4d815dffe70"
+    },
+    {
+      "path": "customer/view.js",
+      "sha256": "01564e1e3d053db6fb771f6d923a747892cf8e2e7ae1391c0f708e8166d96f34"
+    },
+    {
+      "path": "fulfillment/camera.js",
+      "sha256": "bff02c7c119128cf5deef40e25a5bb7245aa81c9a344aa319f1d5aab2e29842d"
+    },
+    {
+      "path": "fulfillment/index.html",
+      "sha256": "ae8f82f5986f4fccb18cc6ffba244b9e1123925b6a9333f2cef941c698ef3a34"
+    },
+    {
+      "path": "fulfillment/login-bg9.jpg",
+      "sha256": "c6a11f326efd49b62eb454f7329dfe79dacfcc8c44bf377783caede6c80c7698"
+    },
+    {
+      "path": "fulfillment/login-template.css",
+      "sha256": "7e74cae96b371ba1a2d753eab8a8d0dbc8bf1fd4a8642294494b410c0f00782a"
+    },
+    {
+      "path": "fulfillment/portal.css",
+      "sha256": "6e13d94c23f906e678586d1eb4cd9313d0a31c463fead95174c674a21b15d0ab"
+    },
+    {
+      "path": "fulfillment/portal.js",
+      "sha256": "2ff1b0ece3c8bde49af3ecafe79d16d5583f12f0b716f73044cc7a36b24d678d"
+    },
+    {
+      "path": "fulfillment/store.js",
+      "sha256": "0af14d3b2cfd86694829700caff83554afea53ddc7cf7f036b842e5584d97d7e"
+    },
+    {
+      "path": "how-it-works.js",
+      "sha256": "69474670346ad8762f8d09a4831a611ed91e2dd0455eca3d49a437a06c0aa4a3"
+    },
+    {
+      "path": "language-switch-animation.js",
+      "sha256": "397f1c0dfae38316163fdadcd1018a577b172c3c37e76e119a4168daaf355439"
+    },
+    {
+      "path": "mall/glowing-store-cards.css",
+      "sha256": "d7a6849276abf20b46687b4aeb4d9d37939635161f12d7de187b64bd9246aba7"
+    },
+    {
+      "path": "mall/glowing-template/bottle.png",
+      "sha256": "aaae6332727c0628c4dcb086e1ab06fc971fccf9fef4e36e72908344ea420d13"
+    },
+    {
+      "path": "mall/glowing-template/index.html",
+      "sha256": "345f95f78b677435a7d3c1da7487017d2e2a99c4ae3d16f9eadb0f66b84a2662"
+    },
+    {
+      "path": "mall/glowing-template/logo.png",
+      "sha256": "c8301f2511019e1ade3c1e12539d844b4fbdce82514be24010a896358e6d0e38"
+    },
+    {
+      "path": "mall/glowing-template/style.css",
+      "sha256": "75d68c9ae34f29d692723f6524c89f12f12c3cd79586490fd0935b4f6c4cd3cb"
+    },
+    {
+      "path": "mall/index.html",
+      "sha256": "c8ea1cd43aecc3ae88503c2c1c2000228fb144db575a69606ea4d963074c32cf"
+    },
+    {
+      "path": "mall/mall-data.js",
+      "sha256": "23bc8d9302717b7383a2f398f16218f4ecd8a4030723105dd28f0fc4bf6e91b5"
+    },
+    {
+      "path": "mall/mall-effects.css",
+      "sha256": "224a76143dbc90cab7322f48e49eedc5d3de119a6a90b0683abd96aa397ba1c9"
+    },
+    {
+      "path": "mall/mall-effects.js",
+      "sha256": "955f783e5777ec96105a922402bb0f5026a034dbf28f0de51f0a951fa0006d94"
+    },
+    {
+      "path": "mall/mall-polish.css",
+      "sha256": "ef16d525afce88f4249a39d53bd748b3dee8ecfdb35f5657693ba432c2cc4182"
+    },
+    {
+      "path": "mall/mall-polish.js",
+      "sha256": "f3da64e4d6bfa27eeb078a36ee9d8255c8d98ca4361e07f518de67d6f485506c"
+    },
+    {
+      "path": "mall/mall.css",
+      "sha256": "1a7e39055041b88c1e35db5d60c025c9b06595b349f48451c2c2fbc8feff25fa"
+    },
+    {
+      "path": "mall/mall.js",
+      "sha256": "a5b4b9a7442d1331ebcc2fe1acfa78bd7d8e9e9e8760d8fb41b1ca4e8ff793e0"
+    },
+    {
+      "path": "mall/offers-original-parallax.css",
+      "sha256": "66632839deb8ee1ad6c091015ccd07f9ace2a8cc1548181b4a3fd8e8d0888c30"
+    },
+    {
+      "path": "mall/offers-original-parallax.js",
+      "sha256": "fe24e2c27d9867ad757c4b05b7d360f20feba820d3626433cc01bda56a0193ca"
+    },
+    {
+      "path": "mall/parallax-shoes/blue.png",
+      "sha256": "7faa653d4e1d32fcfa19722e48d2c242052609c11e7185b6f458846e32d62071"
+    },
+    {
+      "path": "mall/parallax-shoes/green.png",
+      "sha256": "1109ce2922dd4e2ce7ee19951659d0d26239fb082bb83c6da7de56e8dc94fae6"
+    },
+    {
+      "path": "mall/parallax-shoes/red.png",
+      "sha256": "a56edb598fcd8eb35c3fe0dd9bade308c1e026016ef3b840db0f36c9686c3f39"
+    },
+    {
+      "path": "mall/parallax-template-original/index.html",
+      "sha256": "a575c76e8ce3845e612b9bc5566047f19b4671b387f3006f23b2c4d261c701df"
+    },
+    {
+      "path": "mall/parallax-template-original/script.js",
+      "sha256": "54fb101dacae85b489cbe57075d81d20626473ef96903fa9768551f88e0c97b8"
+    },
+    {
+      "path": "mall/parallax-template-original/style.css",
+      "sha256": "f40ad22ba15d3cf51c5d88a5aade004488bf15929c70621667af078891d33a0c"
+    },
+    {
+      "path": "mall/product.html",
+      "sha256": "d9bbeab125716ce45f6c4483b241470737129c99f29d24c56ffc3bdaea0f41ca"
+    },
+    {
+      "path": "mall/store.html",
+      "sha256": "488177a7b1e574c8270a4b3fde2ebf7683fbfcef226223e2cbe9701bbbecea9a"
+    },
+    {
+      "path": "mall-showcase-animation.js",
+      "sha256": "0144a33e680e5fa2d7e111413e09e0ea58ecd9d885e3b283badbd15e75e95746"
+    },
+    {
+      "path": "mall-statistics.js",
+      "sha256": "630bb9ce15f6c7e409a97d47e51fd59ebc68f3b04e5521471ed3034578af330b"
+    },
+    {
+      "path": "navbar-animation.js",
+      "sha256": "d12c020164e47ca968210913e9591224713d91147d670ea079a124c358d9ebbb"
+    },
+    {
+      "path": "nexora-cart-animation.js",
+      "sha256": "a6d421412b92df5d3157c1bdd4efedc7a946cdedc55f4d4f60b2825ef180ced8"
+    },
+    {
+      "path": "nexora-polish.css",
+      "sha256": "f44d7c3a658b1b6c2ba921865f0ac92b9cbb32e2eaa872ba1577c414f8a4f13f"
+    },
+    {
+      "path": "owner/analytics.js",
+      "sha256": "a54a82684f7cf2a9d403aca79a34813a7142921ff103b6ecc71dcc6cf955c714"
+    },
+    {
+      "path": "owner/app.js",
+      "sha256": "dc3726484407da1d26e5b69a0df1422218d21fe0afed1f441acbf59a73646aa6"
+    },
+    {
+      "path": "owner/data.js",
+      "sha256": "4f2219188e29c4eb37d26b9ffd634b612b5512221edb9524ff9b7538d572a0b1"
+    },
+    {
+      "path": "owner/index.html",
+      "sha256": "e8a46ddd71f4be5dfd00895ba068f48a563df168b9bf4fbdb6fc7bf34c141d95"
+    },
+    {
+      "path": "owner/neon-lamp.css",
+      "sha256": "88313a3a8d9f4b0479b4b20b634d331fd21d47c247e74cb9f10ce97c37dec5a7"
+    },
+    {
+      "path": "owner/neon-lamp.js",
+      "sha256": "b61df0bcd737f2e9310944fb409487863dc2cc8e52cb2fa86208877d6b62a50e"
+    },
+    {
+      "path": "owner/neon-login.html",
+      "sha256": "dd9b6f5873bf873fa6d2fd88123bf820ed0c6e07066ea78328fc8ed3f557ee91"
+    },
+    {
+      "path": "owner/owner.css",
+      "sha256": "3f8a36540985dcc495bf970f2fa8379431c417e4f8049f3070fa029601d11b2d"
+    },
+    {
+      "path": "owner/views.js",
+      "sha256": "da4190d1be2bf2c969cf01226ae714a7f1268fd5ca70b13e4c93c6ac4d386bf5"
+    },
+    {
+      "path": "script.js",
+      "sha256": "9d9f4ed68b4b3c46d201c466a8d8628d3b81894044758b750760cc9fa4801122"
+    },
+    {
+      "path": "START-HERE.html",
+      "sha256": "44349b66e069eb7c902b2e4b1bb65cc7fb7a5dd2fe42d8838d7589f8c205f468"
+    },
+    {
+      "path": "store-experience/assets/bag-back.webp",
+      "sha256": "5a36cac3e28a9dc617f6ffa46d3d5388f55916f31cbe5eec605707b14ac5c2bd"
+    },
+    {
+      "path": "store-experience/assets/bag-burgundy.webp",
+      "sha256": "bd0ce18ec4d528f3ac1cb55234f4052220b700adebd0dc8c1053e04a88dcaf37"
+    },
+    {
+      "path": "store-experience/assets/blazer-back.webp",
+      "sha256": "66bb983d09ff5ad61d920f82bb46c1cb4ae739ec132c1ae4531142722be840b0"
+    },
+    {
+      "path": "store-experience/assets/blazer-cream.webp",
+      "sha256": "eccdc5348ee21f756501fc2ca92dc0d1a30c0d8bcbe369f2ea3b8f23f6c094e0"
+    },
+    {
+      "path": "store-experience/assets/blazer-wine.webp",
+      "sha256": "8668ddc0cf5a773491ade6526517573bde3dc07b882802f8e6309a726d61532e"
+    },
+    {
+      "path": "store-experience/assets/coat-camel.webp",
+      "sha256": "2331c9dac0c3c6012148cf897d0f7245f5da83b751c6555cb135360845c25576"
+    },
+    {
+      "path": "store-experience/assets/dress-olive.webp",
+      "sha256": "c8af3e304adc9f0249fee222edbc0fb1986e779607392029100cbce78f04a14d"
+    },
+    {
+      "path": "store-experience/assets/favicon.svg",
+      "sha256": "b69a0bf4f6c22d9843d4c25e62f823a2535feccac58bd08f87d121a50b66d778"
+    },
+    {
+      "path": "store-experience/assets/knit-ivory.webp",
+      "sha256": "edec99c91431bc239e353cecb0d297ee802c56f374e8b5c4c51e294134144cd8"
+    },
+    {
+      "path": "store-experience/assets/loafers.webp",
+      "sha256": "7e8c53718b6a03d12ef72679e0356e58d4eee9b64672d2fa0dda9c351a89c8e9"
+    },
+    {
+      "path": "store-experience/assets/royal-editorial.webp",
+      "sha256": "5442b7406e7835b831e1f5424a2cd1ba334d2e02962b52499681424063a019f1"
+    },
+    {
+      "path": "store-experience/assets/scarf.webp",
+      "sha256": "3be45c235e420ead7260fcb048a74a75a78c9f6696b091a5b8a773a1071e012f"
+    },
+    {
+      "path": "store-experience/assets/skirt-satin.webp",
+      "sha256": "52854f2d7ef3cd8bd8952ee2ddd39e9f30fe57f346ffc4dd5c9944c0ccab0805"
+    },
+    {
+      "path": "store-experience/css/experience-v2.css",
+      "sha256": "17ffa6ed060caf4e35337157cfca841a42a39704a66d5041f72e6d32b843701f"
+    },
+    {
+      "path": "store-experience/css/experience.css",
+      "sha256": "bacf93e4c3ccf478efcbfd1b7bc1c582549639611537ab6c1a28e011295e9e0f"
+    },
+    {
+      "path": "store-experience/data/catalog.js",
+      "sha256": "1a365a88eb6ae21db8841c3bfd8ab36f5f40308425d0edac05a16f33a5fc3f5b"
+    },
+    {
+      "path": "store-experience/js/experience-v2.js",
+      "sha256": "3b91a86c3fd24571e38640705ac2d7298e24249d49aa5662a72921c3b70a32f7"
+    },
+    {
+      "path": "store-experience/js/mall-bridge.js",
+      "sha256": "505833a87776fef23f3257dfef1dcec633adc0dc6507891eba7f65092633e27c"
+    },
+    {
+      "path": "store-experience/js/motion.js",
+      "sha256": "7f6cccca0b8a8678d4a4e6405e312f8315ce8cc06059495ff2d50b2e6303cea3"
+    },
+    {
+      "path": "store-experience/js/product.js",
+      "sha256": "48e57ce1cdfb00766f3afa7c80f5c7f8b6254b85f8c9befa096fba95a3d7f9c0"
+    },
+    {
+      "path": "store-experience/js/state.js",
+      "sha256": "f0073a5044baa2e1979b69ff7727428683995f58f3da90570b85c33300c74bf9"
+    },
+    {
+      "path": "store-experience/js/store.js",
+      "sha256": "5d1666c350974f0ff56b87b83f10119ae499a48304f33963d01d7c5d21751a17"
+    },
+    {
+      "path": "store-experience/js/ui.js",
+      "sha256": "a43ba5b98ae61bb08f5a5aa93087085e5e2f717d7028a5cfd526f507b0be6272"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "c0a0f15089f5ed24b8b9d25556919cb79a9633deadf2313436699c0648dc9619"
+    },
+    {
+      "path": "thunder-text-animation.js",
+      "sha256": "85035a1fb12b2a5c7b0957ab896d12cc4fc080afd3ed6f46470ec066866365e0"
+    },
+    {
+      "path": "vendor/adapter.js",
+      "sha256": "cc44230274ba2944c5edf7463d4109ef378e2ffaeae02ad8afbd101d04887a33"
+    },
+    {
+      "path": "vendor/analytics.js",
+      "sha256": "3ce60d84679ed6908c1683f83174f9e68ba7dcf8000bab3ef397f4694d7e678c"
+    },
+    {
+      "path": "vendor/animated-login.css",
+      "sha256": "f032af9b665e482def96589e3ce6fa07136aaf6a346f4586fe909aa31a31530e"
+    },
+    {
+      "path": "vendor/app.js",
+      "sha256": "1efd5bf76eec0700845852b15960ce4dc8e86dedd6fc51e0d65a9dfdf39a44ef"
+    },
+    {
+      "path": "vendor/index.html",
+      "sha256": "ed42ce78ab0e8ab117d513a3841954e75ae5c4ed6f9b141e3a9ddf25e66f7d2c"
+    },
+    {
+      "path": "vendor/ledger.js",
+      "sha256": "5cc423bf8f4182f417f8e7a45bd0bc9e3bfdf205ed837920e52f323b496faf83"
+    },
+    {
+      "path": "vendor/manage.js",
+      "sha256": "019bf358fd027dcb26d366c974ed8bc605e4a064450bf30b8dd49db0934a6a88"
+    },
+    {
+      "path": "vendor/qr.js",
+      "sha256": "aafa2c0b81808e6ef0ff9727d4ec55a81f55f4cd80955fec73735c663a6373b9"
+    },
+    {
+      "path": "vendor/vendor.css",
+      "sha256": "c3c554ff3adab34e57a89ee9c1db7bc2ac5b736e9b8314680e854df12ca1633f"
+    },
+    {
+      "path": "venom-button.js",
+      "sha256": "6045d78893d9fe52fa7ff31699ad8695651ddca032a3def4d049d87759131a67"
+    }
+  ]
+}

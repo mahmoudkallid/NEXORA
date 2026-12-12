@@ -1,0 +1,186 @@
+﻿{
+    "Date":  "2026-12-10",
+    "Root":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora",
+    "BeforeBytes":  2514538484,
+    "BeforeFiles":  45922,
+    "Candidates":  [
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\card-image-fit\\chrome-1796036035087",
+                           "Bytes":  12397113,
+                           "Files":  318
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\catalog-audit\\chrome-1796043923114",
+                           "Bytes":  30918272,
+                           "Files":  305
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\catalog-audit\\final-chrome-1796044535247",
+                           "Bytes":  29378206,
+                           "Files":  311
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\collection-inbox-checks\\1796067532201\\chrome",
+                           "Bytes":  19353217,
+                           "Files":  195
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\collection-inbox-checks\\1796067532201\\chrome-mobile-1796067638498",
+                           "Bytes":  64380848,
+                           "Files":  357
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\customer-qr-size\\chrome-1796060428917",
+                           "Bytes":  16609411,
+                           "Files":  184
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\frontend-parity\\chrome-1796056610470",
+                           "Bytes":  12274794,
+                           "Files":  307
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\frontend-parity\\chrome-1796068572976",
+                           "Bytes":  68335232,
+                           "Files":  352
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\frontend-parity\\chrome-1796142960979",
+                           "Bytes":  12272713,
+                           "Files":  307
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\fulfillment-optional\\chrome-1796057860771",
+                           "Bytes":  19211959,
+                           "Files":  182
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\internal-map-removal\\chrome-1796046118922",
+                           "Bytes":  75916196,
+                           "Files":  435
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\live-offer-photo\\chrome-1796135144337",
+                           "Bytes":  17998683,
+                           "Files":  214
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\offers-counter\\chrome-1796059941613",
+                           "Bytes":  26401087,
+                           "Files":  273
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-after-code-1796137447664",
+                           "Bytes":  68913483,
+                           "Files":  423
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-after-fast-1796138462638",
+                           "Bytes":  69004741,
+                           "Files":  425
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-before-1796135758375",
+                           "Bytes":  66839476,
+                           "Files":  410
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-cpu-1796138834710",
+                           "Bytes":  71167156,
+                           "Files":  407
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-cpu-cold-1796139592257",
+                           "Bytes":  22892303,
+                           "Files":  382
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-cpu-cold-fixed-1796139834543",
+                           "Bytes":  22925831,
+                           "Files":  384
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-final-1796139247424",
+                           "Bytes":  68961134,
+                           "Files":  425
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-final-usability-1796139387198",
+                           "Bytes":  72153738,
+                           "Files":  423
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-gl-profile-1796139060478",
+                           "Bytes":  71113323,
+                           "Files":  408
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-image-comparison-1796142691038",
+                           "Bytes":  63747882,
+                           "Files":  450
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-images-after-1796141434454",
+                           "Bytes":  29984349,
+                           "Files":  430
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-images-before-1796141137022",
+                           "Bytes":  24488536,
+                           "Files":  420
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-images-final-1796141474777",
+                           "Bytes":  69095596,
+                           "Files":  440
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-offline-usability-1796138599896",
+                           "Bytes":  73797480,
+                           "Files":  454
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-round2-settled-1796142454460",
+                           "Bytes":  21366505,
+                           "Files":  416
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-thunder-final-1796142475224",
+                           "Bytes":  21357344,
+                           "Files":  363
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-thunder-observed-1796142794729",
+                           "Bytes":  19483750,
+                           "Files":  399
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-thunder-ready-1796142674887",
+                           "Bytes":  21754699,
+                           "Files":  398
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\performance\\chrome-verified-final-1796139851838",
+                           "Bytes":  72216730,
+                           "Files":  423
+                       },
+                       {
+                           "Path":  "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\.cache\\translation-dialog-spacing\\chrome-1796134223175",
+                           "Bytes":  15465693,
+                           "Files":  186
+                       }
+                   ],
+    "Scope":  "Inactive test Chrome profiles under project .cache only",
+    "Status":  "deleted",
+    "AfterBytes":  1142371006,
+    "AfterFiles":  34117,
+    "FreedBytes":  1372167478,
+    "ProtectedFilesVerified":  32061,
+    "ProtectedFilesChanged":  0,
+    "Validation":  [
+                       "Laravel boots; existing routes and homepage view available",
+                       "Local offline translation inference works",
+                       "Sharp and optimized image decoding work",
+                       "Protected source, private media, models, dependencies and reference files unchanged"
+                   ]
+}

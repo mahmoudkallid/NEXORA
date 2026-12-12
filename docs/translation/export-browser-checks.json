@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-27",
+  "contexts": 3,
+  "checks": [
+    "English owner CSV translates headers and status labels while preserving SQL mall names",
+    "English financial CSV retains amounts, SQL names and spreadsheet formula protection",
+    "no uncaught JavaScript errors in supplementary English export checks"
+  ],
+  "exceptions": []
+}

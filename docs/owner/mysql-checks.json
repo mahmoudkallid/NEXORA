@@ -1,0 +1,11 @@
+{
+    "database": "nexora",
+    "host": "127.0.0.1",
+    "table_count": 16,
+    "migrations": 9,
+    "admins": 0,
+    "owners": 0,
+    "users": 2,
+    "schema_changes_this_step": false,
+    "shared_default_accounts_created": false
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-28",
+  "stage": 4,
+  "status": "complete",
+  "agreed_main_stages_complete": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "main_stages_remaining": 0,
+  "laravel": {
+    "tests": 293,
+    "assertions": 3000,
+    "failures": 0,
+    "errors": 0,
+    "report": "full-phpunit.xml",
+    "final_focused_tests": 29,
+    "final_focused_assertions": 495,
+    "final_focused_report": "final-focused-phpunit.xml"
+  },
+  "browser": {
+    "checks": 38,
+    "contexts_across_runs": 14,
+    "journey_checks": 33,
+    "journey_contexts": 12,
+    "map_checks": 5,
+    "map_contexts": 2,
+    "original_webgl_rendered": true,
+    "uncaught_exceptions": [],
+    "reports": [
+      "browser-checks.json",
+      "map-browser-checks.json"
+    ],
+    "physical_phone_camera_verified": false
+  },
+  "geometry": {
+    "cases": 14,
+    "widths": [
+      1365,
+      390
+    ],
+    "measured_differences": 0,
+    "report": "../visual-parity/final-comparison.json",
+    "equal_content_and_loaded_fonts": true,
+    "pixel_equality_claimed": false
+  },
+  "routes": {
+    "date": "2026-11-28",
+    "routes": 174,
+    "named_routes": 174,
+    "route_cache_loaded": true,
+    "configuration_cached": true,
+    "errors": []
+  },
+  "cache_checks": [
+    {
+      "Command": "config:cache",
+      "Passed": true
+    },
+    {
+      "Command": "route:cache",
+      "Passed": true
+    },
+    {
+      "Command": "view:cache",
+      "Passed": true
+    }
+  ],
+  "syntax_files": 28,
+  "pint_files": 18,
+  "preservation": {
+    "date": "2026-11-28",
+    "original_files": 198,
+    "original_changes": [],
+    "original_css": 21,
+    "css_changes": [],
+    "course_composer_lock_identical": true,
+    "original_3d_file_identical": true,
+    "original_3d_sha256": "6fcc204f55426abe4b215d1cf2df503e3ffb06a108b78cec435f222c1a498d14",
+    "map_rendering_policy": "Read the original document verbatim; inject a separate JSON/DOM adapter. No scene geometry, materials, CSS or animation edits."
+  },
+  "mysql": {
+    "previous_tables": 37,
+    "original_rows_and_columns_preserved": true,
+    "authorized_added_columns": {
+      "stores": [
+        "map_slot"
+      ]
+    },
+    "authorized_migration": "2026_11_28_000021_add_map_slot_to_stores",
+    "fixture_writes_to_mysql": false,
+    "report": "local-db-preservation.json"
+  },
+  "ui_dictionary": {
+    "source_segments": 2201,
+    "reviewed_phrases": 807,
+    "published_phrases": 2340,
+    "missing": [],
+    "manual_overrides_take_priority": true
+  },
+  "ai_disk": {
+    "model_bytes": 246236785,
+    "runtime_and_scripts_bytes": 391684041,
+    "total_bytes": 637920826,
+    "total_MiB": 608.37,
+    "total_decimal_MB": 637.92,
+    "private_models_sha256_verified": true,
+    "runtime_retained": true,
+    "api_key_required": false,
+    "per_request_cloud_charge": false
+  },
+  "qa_scratch_cleaned": true,
+  "removed_qa_scratch": [
+    ".cache/final-browser",
+    ".cache/frontend-parity",
+    ".cache/final-audit"
+  ],
+  "handover": [
+    "STATUS.md",
+    "RUNBOOK.md",
+    "DEMO.md",
+    "ARCHITECTURE.md",
+    "REQUIREMENTS.md"
+  ],
+  "operational_limits": [
+    "External email delivery requires operator SMTP; local log messages and recovery tokens were tested.",
+    "The five map sites are fixed; assignments preserve the original scene and do not generate new geometry.",
+    "The original map libraries require Internet/CDN access and WebGL; no all-device frame-rate guarantee is claimed.",
+    "Camera hardware on a physical phone was not tested; authenticated manual QR entry was verified.",
+    "COD/manual cash settlements only; persisted polling notifications are not external push/SMS.",
+    "AI suggestions need review; no production-scale load or whole-site pixel-equality claim."
+  ]
+}

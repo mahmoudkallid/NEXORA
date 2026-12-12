@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-26",
+  "database": "disposable SQLite",
+  "checks": [
+    "long references keep wallet amounts readable at 1365px",
+    "long references keep wallet amounts readable at 390px",
+    "full order and payout references remain available in details and the printed PDF"
+  ],
+  "exceptions": []
+}

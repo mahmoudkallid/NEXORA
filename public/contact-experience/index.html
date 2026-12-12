@@ -1,0 +1,2706 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المكتب التفاعلي ثلاثي الأبعاد | مهندس برمجيات ومطور ذكاء اصطناعي</title>
+
+  <!-- الخطوط العربية واللاتينية (Cairo + Tajawal + JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Tajawal', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              accent: '#f59e0b',
+              emerald: '#10b981'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Three.js r128 + OrbitControls + GSAP 3 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background-color: #070b14;
+      color: #f8fafc;
+    }
+
+    #webgl-container {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 1;
+    }
+
+    /* الطبقة العلوية لنقاط التفاعل ثلاثية الأبعاد المسقطة في فضاء 2D */
+    #hotspots-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 10;
+      overflow: hidden;
+    }
+
+    .hotspot-pill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      transform: translate(-50%, -100%);
+      pointer-events: auto;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px 6px 12px;
+      border-radius: 9999px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.55), 0 0 15px rgba(14, 165, 233, 0.22);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #f8fafc;
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+      will-change: transform, opacity;
+    }
+
+    body.day-mode .hotspot-pill {
+      background: rgba(255, 255, 255, 0.88);
+      color: #0f172a;
+      border-color: rgba(2, 132, 199, 0.35);
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18);
+    }
+
+    .hotspot-pill:hover,
+    .hotspot-pill.is-active {
+      background: linear-gradient(135deg, #0284c7 0%, #4f46e5 100%) !important;
+      color: #ffffff !important;
+      border-color: #bae6fd !important;
+      box-shadow: 0 12px 28px -4px rgba(14, 165, 233, 0.65) !important;
+      z-index: 30;
+    }
+
+    .hotspot-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      position: relative;
+    }
+    .hotspot-dot::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1.5px solid currentColor;
+      opacity: 0.6;
+      animation: pingSlow 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+
+    @keyframes pingSlow {
+      0% { transform: scale(0.9); opacity: 0.8; }
+      80%, 100% { transform: scale(2.1); opacity: 0; }
+    }
+
+    /* تخصيص شريط التمرير داخل اللوحة الجانبية */
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: rgba(15, 23, 42, 0.3);
+      border-radius: 999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: rgba(56, 189, 248, 0.45);
+      border-radius: 999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: rgba(56, 189, 248, 0.75);
+    }
+
+    /* انتقال سلس للوحة الجانبية */
+    #station-drawer {
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+    #station-drawer.drawer-closed {
+      transform: translateX(-110%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    #station-drawer.drawer-open {
+      transform: translateX(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* شاشة التحميل السينمائية */
+    #loader-overlay {
+      transition: opacity 0.7s ease, visibility 0.7s ease;
+    }
+    #loader-overlay.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body class="night-mode">
+
+  <!-- =======================================================================
+       1. شاشة التحميل وبناء الخامات البرمجية ثلاثية الأبعاد
+       ======================================================================= -->
+  <div id="loader-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-slate-950/95 backdrop-blur-2xl px-6 text-center">
+    <div class="relative mb-6 flex h-24 w-24 items-center justify-center rounded-3xl bg-gradient-to-br from-sky-500/20 via-indigo-500/20 to-amber-500/20 border border-sky-400/30 shadow-2xl shadow-sky-500/20">
+      <div class="h-14 w-14 rounded-2xl border-2 border-sky-400 border-t-transparent animate-spin"></div>
+      <span class="absolute font-mono text-xs font-bold text-sky-300">&lt;3D/&gt;</span>
+    </div>
+    <h1 class="text-2xl md:text-3xl font-black tracking-tight text-white mb-2">
+      جارٍ تجهيز المكتب التفاعلي ثلاثي الأبعاد...
+    </h1>
+    <p class="text-sm text-slate-400 max-w-md mb-6">
+      يتم الآن توليد الهندسة المعمارية للمكتب، خامات الخشب، شاشات الأكواد البرمجية، والمجسمات العصبية عبر Canvas 2D &amp; WebGL.
+    </p>
+    <div class="w-64 h-2 rounded-full bg-slate-800 overflow-hidden border border-slate-700">
+      <div id="loader-bar" class="h-full bg-gradient-to-r from-sky-400 via-indigo-500 to-amber-400 transition-all duration-300" style="width: 15%"></div>
+    </div>
+    <span id="loader-status" class="mt-2 font-mono text-xs text-sky-400">Generating Procedural Canvas Textures...</span>
+  </div>
+
+  <!-- =======================================================================
+       2. حاوية المشهد ثلاثي الأبعاد ونقاط التفاعل المسقطة (Hotspots)
+       ======================================================================= -->
+  <div id="webgl-container" aria-label="بيئة المكتب التفاعلي ثلاثي الأبعاد"></div>
+  <div id="hotspots-layer" aria-hidden="false"></div>
+
+  <!-- =======================================================================
+       3. شريط التنقل الزجاجي العلوي (Floating Glassmorphism Navbar)
+       ======================================================================= -->
+  <header class="fixed top-4 inset-x-4 z-30 pointer-events-none flex flex-col lg:flex-row items-center justify-between gap-3 max-w-7xl mx-auto">
+    <!-- بطاقة الهوية الشخصية + زر التخصيص -->
+    <div class="pointer-events-auto flex items-center gap-3.5 px-4 py-2.5 rounded-2xl bg-slate-900/80 dark:bg-slate-900/80 border border-white/15 shadow-2xl backdrop-blur-xl">
+      <div class="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 text-white font-black text-lg shadow-lg shadow-sky-500/30">
+        <span id="ui-avatar-letter">م</span>
+        <span class="absolute -bottom-0.5 -left-0.5 h-3 w-3 rounded-full bg-emerald-400 ring-2 ring-slate-900" title="متاح للمشاريع والاستشارات"></span>
+      </div>
+      <div class="text-right">
+        <div class="flex items-center gap-2">
+          <h2 id="ui-owner-name" class="text-sm md:text-base font-extrabold text-white leading-tight">
+            محمود السعدو | Mahmoud Al_Saado
+          </h2>
+          <button id="btn-open-customizer" type="button" class="text-[11px] px-2 py-0.5 rounded-lg bg-sky-500/20 hover:bg-sky-500/35 text-sky-300 border border-sky-400/30 transition" title="عدّل اسمك وتخصصك مباشرة">
+            ✎ تخصيص
+          </button>
+        </div>
+        <p id="ui-owner-role" class="text-xs text-slate-300 font-medium">
+          مهندس برمجيات متكامل ومطور ذكاء اصطناعي • Full-Stack &amp; AI Engineer
+        </p>
+      </div>
+    </div>
+
+    <!-- أزرار المحطات التفاعلية الخمس -->
+    <nav aria-label="محطات المكتب التفاعلي" class="pointer-events-auto flex flex-wrap items-center justify-center gap-1.5 px-2.5 py-2 rounded-2xl bg-slate-900/80 border border-white/15 shadow-2xl backdrop-blur-xl">
+      <button type="button" data-station-nav="overview" class="nav-station-btn is-active px-3 py-1.5 rounded-xl text-xs font-bold text-white bg-sky-500/25 border border-sky-400/50 transition flex items-center gap-1.5">
+        <span>🌐</span>
+        <span>نظرة شاملة</span>
+      </button>
+      <button type="button" data-station-nav="projects" class="nav-station-btn px-3 py-1.5 rounded-xl text-xs font-bold text-slate-200 hover:text-white hover:bg-white/10 border border-transparent transition flex items-center gap-1.5">
+        <span>💻</span>
+        <span>مشاريعي</span>
+      </button>
+      <button type="button" data-station-nav="skills" class="nav-station-btn px-3 py-1.5 rounded-xl text-xs font-bold text-slate-200 hover:text-white hover:bg-white/10 border border-transparent transition flex items-center gap-1.5">
+        <span>🧠</span>
+        <span>المهارات و AI</span>
+      </button>
+      <button type="button" data-station-nav="experience" class="nav-station-btn px-3 py-1.5 rounded-xl text-xs font-bold text-slate-200 hover:text-white hover:bg-white/10 border border-transparent transition flex items-center gap-1.5">
+        <span>📜</span>
+        <span>الخبرات والتعليم</span>
+      </button>
+      <button type="button" data-station-nav="about" class="nav-station-btn px-3 py-1.5 rounded-xl text-xs font-bold text-slate-200 hover:text-white hover:bg-white/10 border border-transparent transition flex items-center gap-1.5">
+        <span>☕</span>
+        <span>عني وفلسفتي</span>
+      </button>
+      <button type="button" data-station-nav="contact" class="nav-station-btn px-3 py-1.5 rounded-xl text-xs font-bold text-slate-200 hover:text-white hover:bg-white/10 border border-transparent transition flex items-center gap-1.5">
+        <span>⌨️</span>
+        <span>تواصل معي</span>
+      </button>
+    </nav>
+
+    <!-- أدوات الإضاءة (نهاري/ليلي) والصوت التفاعلي -->
+    <div class="pointer-events-auto flex items-center gap-2 px-3 py-2 rounded-2xl bg-slate-900/80 border border-white/15 shadow-2xl backdrop-blur-xl">
+      <button id="btn-toggle-lighting" type="button" class="flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-400/30 transition" title="تبديل إضاءة الغرفة بين النهار المشمس والليل السينمائي">
+        <span id="lighting-icon">🌙</span>
+        <span id="lighting-label">الوضع الليلي</span>
+      </button>
+
+      <button id="btn-toggle-sound" type="button" class="flex items-center justify-center w-9 h-8 rounded-xl bg-white/10 hover:bg-white/20 text-sky-300 border border-white/10 transition" title="تفعيل / كتم المؤثرات الصوتية التفاعلية">
+        <span id="sound-icon">🔊</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       4. شريط الإرشادات السفلي وحالة المحطة النشطة
+       ======================================================================= -->
+  <div class="fixed bottom-4 right-4 left-4 z-20 pointer-events-none flex flex-wrap items-center justify-between gap-3 max-w-7xl mx-auto">
+    <div class="pointer-events-auto flex items-center gap-3 px-4 py-2 rounded-2xl bg-slate-900/75 border border-white/15 backdrop-blur-xl text-xs text-slate-300 shadow-lg">
+      <span class="flex items-center gap-1.5"><strong class="text-sky-400">🖱️ سحب:</strong> تدوير الكاميرا 360°</span>
+      <span class="hidden sm:inline text-slate-600">|</span>
+      <span class="hidden sm:flex items-center gap-1.5"><strong class="text-amber-400">🔍 عجلة الماوس:</strong> تقريب/إبعاد</span>
+      <span class="hidden md:inline text-slate-600">|</span>
+      <span class="hidden md:flex items-center gap-1.5"><strong class="text-emerald-400">👆 نقر على أي غرض:</strong> انتقال سينمائي وتفاصيل القسم</span>
+    </div>
+
+    <div id="hover-status-pill" class="pointer-events-auto flex items-center gap-2.5 px-4 py-2 rounded-2xl bg-slate-900/80 border border-sky-400/30 backdrop-blur-xl text-xs font-bold text-sky-300 shadow-lg transition-all">
+      <span class="h-2.5 w-2.5 rounded-full bg-sky-400 animate-pulse"></span>
+      <span id="hover-status-text">مرّر المؤشر فوق أغراض المكتب لاستكشاف المحطات التفاعلية</span>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       5. اللوحة الجانبية المنزلقة لتفاصيل المحطة المختارة (Slide-Over Details Drawer)
+       ======================================================================= -->
+  <aside id="station-drawer" class="drawer-closed fixed top-20 bottom-16 left-4 z-40 w-[92vw] sm:w-[460px] md:w-[510px] rounded-3xl bg-slate-900/90 border border-white/15 shadow-2xl backdrop-blur-2xl flex flex-col overflow-hidden" aria-labelledby="drawer-title">
+    <!-- رأس اللوحة -->
+    <div class="flex items-center justify-between gap-3 px-6 py-4 border-b border-white/10 bg-slate-950/40">
+      <div class="flex items-center gap-3">
+        <div id="drawer-icon-badge" class="flex h-11 w-11 items-center justify-center rounded-2xl bg-sky-500/20 border border-sky-400/40 text-xl">
+          💻
+        </div>
+        <div>
+          <span id="drawer-eyebrow" class="text-[11px] font-mono uppercase tracking-wider text-sky-400 font-bold block">
+            STATION 01 // WORKSTATION
+          </span>
+          <h3 id="drawer-title" class="text-lg font-black text-white">
+            مشاريعي البرمجية والأنظمة الذكية
+          </h3>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="btn-drawer-overview" type="button" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-slate-200 transition" title="إرجاع الكاميرا للنظرة الشاملة">
+          نظرة عامة ↩
+        </button>
+        <button id="btn-drawer-close" type="button" class="flex h-8 w-8 items-center justify-center rounded-xl bg-rose-500/20 hover:bg-rose-500/40 text-rose-300 border border-rose-400/30 transition" title="إغلاق اللوحة">
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <!-- محتوى اللوحة الديناميكي -->
+    <div id="drawer-body" class="custom-scroll flex-1 overflow-y-auto p-6 space-y-5 text-right select-text">
+      <!-- يتم حقن المحتوى حسب المحطة المختارة -->
+    </div>
+
+    <!-- تذييل اللوحة للتنقل السريع بين المحطات -->
+    <div class="px-6 py-3.5 border-t border-white/10 bg-slate-950/60 flex items-center justify-between gap-2">
+      <button id="btn-prev-station" type="button" class="px-3.5 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-xs font-bold text-slate-200 transition flex items-center gap-1.5">
+        <span>→</span>
+        <span>المحطة السابقة</span>
+      </button>
+      <span id="drawer-step-indicator" class="font-mono text-xs text-slate-400">1 / 5</span>
+      <button id="btn-next-station" type="button" class="px-3.5 py-1.5 rounded-xl bg-sky-500/20 hover:bg-sky-500/35 border border-sky-400/40 text-xs font-bold text-sky-300 transition flex items-center gap-1.5">
+        <span>المحطة التالية</span>
+        <span>←</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- =======================================================================
+       6. نافذة تخصيص الهوية الفورية (Live Portfolio Identity Customizer Modal)
+       ======================================================================= -->
+  <div id="customizer-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-md p-4">
+    <div class="w-full max-w-lg rounded-3xl bg-slate-900 border border-white/15 shadow-2xl p-6 text-right">
+      <div class="flex items-center justify-between pb-4 border-b border-white/10">
+        <div>
+          <h3 class="text-lg font-black text-white">تخصيص بيانات المعرض ثلاثي الأبعاد</h3>
+          <p class="text-xs text-slate-400">تُحدّث هذه البيانات الواجهة العلوية، الشهادة الجدارية 3D، والتابلت على المكتب فوراً</p>
+        </div>
+        <button id="btn-close-customizer" type="button" class="h-8 w-8 rounded-xl bg-white/10 hover:bg-white/20 text-slate-300">✕</button>
+      </div>
+
+      <form id="customizer-form" class="mt-4 space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">الاسم الكامل (بالعربية والإنجليزية):</label>
+          <input id="input-owner-name" type="text" value="محمود السعدو | Mahmoud Al_Saado" class="w-full rounded-xl bg-slate-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:border-sky-400 focus:outline-none" required />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">المسمى الوظيفي / التخصص:</label>
+          <input id="input-owner-role" type="text" value="مهندس برمجيات متكامل ومطور ذكاء اصطناعي • Full-Stack & AI Engineer" class="w-full rounded-xl bg-slate-950 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:border-sky-400 focus:outline-none" required />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">نبذة مختصرة (تظهر في قسم عني وعلى التابلت):</label>
+          <textarea id="input-owner-bio" rows="3" class="w-full rounded-xl bg-slate-950 border border-white/15 px-3.5 py-2 text-sm text-white focus:border-sky-400 focus:outline-none">مهندس برمجيات شغوف ببناء المنصات السحابية المتكاملة باستخدام Laravel و Python، وتطوير نماذج تعلم الآلة والتجارب التفاعلية ثلاثية الأبعاد عبر WebGL و Three.js.</textarea>
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button type="button" id="btn-cancel-customizer" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-xs font-bold text-slate-300">إلغاء</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-xs font-bold text-white shadow-lg shadow-sky-500/30">
+            حفظ وتحديث المشهد 3D ✨
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- إشعار تفاعلي عائم (Toast Notification) -->
+  <div id="toast-notification" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 -translate-y-4 transition-all duration-300 px-5 py-2.5 rounded-2xl bg-emerald-500 text-slate-950 font-extrabold text-xs shadow-2xl flex items-center gap-2">
+    <span>✓</span>
+    <span id="toast-text">تم تنفيذ العملية بنجاح</span>
+  </div>
+
+  <!-- =======================================================================
+       7. المحرك البرمجي الكامل: الصوت، الخامات 2D، المشهد 3D، والتفاعل
+       ======================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ---------------------------------------------------------------------
+         أولاً: بيانات الهوية والمحطات الخمس التفاعلية
+         --------------------------------------------------------------------- */
+      const portfolioProfile = {
+        name: 'محمود السعدو | Mahmoud Al_Saado',
+        role: 'مهندس برمجيات متكامل ومطور ذكاء اصطناعي • Full-Stack & AI Engineer',
+        bio: 'مهندس برمجيات شغوف ببناء المنصات السحابية المتكاملة باستخدام Laravel و Python، وتطوير نماذج تعلم الآلة والتجارب التفاعلية ثلاثية الأبعاد عبر WebGL و Three.js.',
+        email: 'mahmoud.alsaado.dev@gmail.com',
+        location: 'الجمهورية العربية السورية / العمل عن بُعد عالمياً',
+        github: 'github.com/mohammad-alasaad',
+        linkedin: 'linkedin.com/in/mohammad-alasaad'
+      };
+
+      const STATIONS_ORDER = ['projects', 'skills', 'experience', 'about', 'contact'];
+
+      const STATIONS_CONFIG = {
+        projects: {
+          id: 'projects',
+          number: '01',
+          code: 'STATION 01 // DUAL-SCREEN WORKSTATION',
+          title: 'مشاريعي البرمجية والأنظمة الذكية',
+          shortLabel: '💻 مشاريعي البرمجية',
+          badgeIcon: '💻',
+          color: '#38bdf8',
+          hex: 0x38bdf8,
+          // إحداثيات الكاميرا السينمائية عند التركيز على المحطة
+          camPos: { x: -1.1, y: 4.55, z: 3.15 },
+          camTarget: { x: -0.95, y: 3.15, z: -0.65 },
+          hotspotOffset: { x: -0.9, y: 4.55, z: -0.65 }
+        },
+        skills: {
+          id: 'skills',
+          number: '02',
+          code: 'STATION 02 // AI & HOLO-NEURAL STACK',
+          title: 'المهارات الهندسية وتعلم الآلة',
+          shortLabel: '🧠 المهارات و AI',
+          badgeIcon: '🧠',
+          color: '#a855f7',
+          hex: 0xa855f7,
+          camPos: { x: -4.1, y: 4.35, z: 3.1 },
+          camTarget: { x: -3.55, y: 2.95, z: 0.25 },
+          hotspotOffset: { x: -3.55, y: 4.15, z: 0.25 }
+        },
+        experience: {
+          id: 'experience',
+          number: '03',
+          code: 'STATION 03 // EXECUTIVE PORTFOLIO & CV',
+          title: 'الخبرات العملية والمسيرة الأكاديمية',
+          shortLabel: '📜 الخبرات والتعليم',
+          badgeIcon: '📜',
+          color: '#10b981',
+          hex: 0x10b981,
+          camPos: { x: 2.55, y: 4.65, z: 3.35 },
+          camTarget: { x: 2.25, y: 2.55, z: 0.7 },
+          hotspotOffset: { x: 2.25, y: 3.25, z: 0.7 }
+        },
+        about: {
+          id: 'about',
+          number: '04',
+          code: 'STATION 04 // ARTISAN COFFEE & BOTANICALS',
+          title: 'عني وفلسفتي الهندسية',
+          shortLabel: '☕ عني وفلسفتي',
+          badgeIcon: '☕',
+          color: '#f59e0b',
+          hex: 0xf59e0b,
+          camPos: { x: 4.2, y: 4.4, z: 2.85 },
+          camTarget: { x: 3.45, y: 2.9, z: -0.45 },
+          hotspotOffset: { x: 3.45, y: 3.85, z: -0.45 }
+        },
+        contact: {
+          id: 'contact',
+          number: '05',
+          code: 'STATION 05 // RGB KEYBOARD & SMART COMMS',
+          title: 'تواصل معي وحجز الاستشارات',
+          shortLabel: '⌨️ تواصل معي',
+          badgeIcon: '⌨️',
+          color: '#ec4899',
+          hex: 0xec4899,
+          camPos: { x: -0.1, y: 4.15, z: 3.55 },
+          camTarget: { x: -0.15, y: 2.48, z: 1.05 },
+          hotspotOffset: { x: -0.15, y: 3.05, z: 1.15 }
+        }
+      };
+
+      const OVERVIEW_CAMERA = {
+        pos: { x: 0.3, y: 6.4, z: 8.6 },
+        target: { x: 0, y: 2.7, z: 0 }
+      };
+
+      /* ---------------------------------------------------------------------
+         ثانياً: مولّد المؤثرات الصوتية التفاعلية (Web Audio API Synthesizer)
+         بدون أي ملفات صوت خارجية
+         --------------------------------------------------------------------- */
+      class SoundFX {
+        constructor() {
+          this.ctx = null;
+          this.enabled = true;
+        }
+        init() {
+          if (!this.ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (AudioCtx) this.ctx = new AudioCtx();
+          }
+          if (this.ctx && this.ctx.state === 'suspended') {
+            this.ctx.resume();
+          }
+        }
+        playHover() {
+          if (!this.enabled) return;
+          try {
+            this.init();
+            if (!this.ctx) return;
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = 'sine';
+            const now = this.ctx.currentTime;
+            osc.frequency.setValueAtTime(520, now);
+            osc.frequency.exponentialRampToValueAtTime(780, now + 0.045);
+            gain.gain.setValueAtTime(0.035, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.055);
+          } catch (e) {}
+        }
+        playClick() {
+          if (!this.enabled) return;
+          try {
+            this.init();
+            if (!this.ctx) return;
+            const now = this.ctx.currentTime;
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(360, now);
+            osc.frequency.exponentialRampToValueAtTime(880, now + 0.11);
+            gain.gain.setValueAtTime(0.08, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.13);
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.14);
+          } catch (e) {}
+        }
+        playWhoosh() {
+          if (!this.enabled) return;
+          try {
+            this.init();
+            if (!this.ctx) return;
+            const now = this.ctx.currentTime;
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(220, now);
+            osc.frequency.exponentialRampToValueAtTime(440, now + 0.18);
+            osc.frequency.exponentialRampToValueAtTime(180, now + 0.35);
+            gain.gain.setValueAtTime(0.05, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.38);
+          } catch (e) {}
+        }
+        playSuccess() {
+          if (!this.enabled) return;
+          try {
+            this.init();
+            if (!this.ctx) return;
+            const notes = [523.25, 659.25, 783.99, 1046.5];
+            notes.forEach((freq, idx) => {
+              const now = this.ctx.currentTime + idx * 0.065;
+              const osc = this.ctx.createOscillator();
+              const gain = this.ctx.createGain();
+              osc.type = 'triangle';
+              osc.frequency.setValueAtTime(freq, now);
+              gain.gain.setValueAtTime(0.06, now);
+              gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+              osc.connect(gain);
+              gain.connect(this.ctx.destination);
+              osc.start(now);
+              osc.stop(now + 0.19);
+            });
+          } catch (e) {}
+        }
+      }
+
+      const sfx = new SoundFX();
+
+      /* ---------------------------------------------------------------------
+         ثالثاً: مصنع الخامات البرمجية عالية الدقة (Procedural Canvas 2D Textures)
+         يولد جميع الأسطح والشاشات والكتب والشهادات بدون أي صور خارجية
+         --------------------------------------------------------------------- */
+      const TextureFactory = {
+        // 1. خامة خشب الجوز الفاخر لسطح المكتب
+        createWalnutWood() {
+          const canvas = document.createElement('canvas');
+          canvas.width = 1024;
+          canvas.height = 512;
+          const ctx = canvas.getContext('2d');
+
+          const grad = ctx.createLinearGradient(0, 0, 1024, 512);
+          grad.addColorStop(0, '#3d2516');
+          grad.addColorStop(0.5, '#4a2e1b');
+          grad.addColorStop(1, '#331e11');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, 1024, 512);
+
+          // عروق الخشب الطبيعية
+          for (let i = 0; i < 180; i++) {
+            const y = Math.random() * 512;
+            const h = 1 + Math.random() * 3;
+            ctx.fillStyle = i % 2 === 0 ? 'rgba(25, 12, 5, 0.22)' : 'rgba(95, 60, 35, 0.14)';
+            ctx.beginPath();
+            ctx.moveTo(0, y);
+            ctx.bezierCurveTo(340, y + (Math.random() - 0.5) * 18, 680, y + (Math.random() - 0.5) * 18, 1024, y);
+            ctx.lineWidth = h;
+            ctx.strokeStyle = ctx.fillStyle;
+            ctx.stroke();
+          }
+
+          const tex = new THREE.CanvasTexture(canvas);
+          tex.wrapS = THREE.RepeatWrapping;
+          tex.wrapT = THREE.RepeatWrapping;
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 2. شاشة اللابتوب (VS Code IDE مع كود Laravel + Python Machine Learning)
+        createLaptopCodeScreen() {
+          const c = document.createElement('canvas');
+          c.width = 1024;
+          c.height = 640;
+          const ctx = c.getContext('2d');
+
+          // خلفية محرر الأكواد الداكنة
+          ctx.fillStyle = '#0f172a';
+          ctx.fillRect(0, 0, c.width, c.height);
+
+          // الشريط العلوي
+          ctx.fillStyle = '#1e293b';
+          ctx.fillRect(0, 0, c.width, 42);
+          ['#ef4444', '#f59e0b', '#10b981'].forEach((col, i) => {
+            ctx.fillStyle = col;
+            ctx.beginPath();
+            ctx.arc(24 + i * 22, 21, 7, 0, Math.PI * 2);
+            ctx.fill();
+          });
+          ctx.fillStyle = '#94a3b8';
+          ctx.font = 'bold 16px monospace';
+          ctx.fillText('NEXORA_AI_RecommendationController.php — VS Code', 110, 26);
+
+          // القائمة الجانبية للملفات
+          ctx.fillStyle = '#0b1120';
+          ctx.fillRect(0, 42, 210, c.height - 42);
+          ctx.fillStyle = '#38bdf8';
+          ctx.font = 'bold 15px monospace';
+          ctx.fillText('EXPLORER', 18, 74);
+
+          const files = [
+            '▼ app/Services/AI',
+            '  • NeuralPredictor.py',
+            '  • MallWayfinder.js',
+            '▼ app/Http/Controllers',
+            '  • MallController.php',
+            '  • OrderEngine.php',
+            '▼ resources/views',
+            '  • nexus-3d.blade.php',
+            '  • dashboard.vue',
+            '  • train_model.py'
+          ];
+          ctx.font = '14px monospace';
+          files.forEach((f, idx) => {
+            ctx.fillStyle = idx === 1 || idx === 4 ? '#38bdf8' : '#cbd5e1';
+            ctx.fillText(f, 16, 108 + idx * 32);
+          });
+
+          // منطقة كتابة الكود
+          const codeLines = [
+            { col: '#64748b', text: '01  // Laravel + Python Scikit-Learn Hybrid Service' },
+            { col: '#c084fc', text: '02  namespace App\\Services\\Intelligence;' },
+            { col: '#38bdf8', text: '03  use Illuminate\\Support\\Facades\\Cache;' },
+            { col: '#f472b6', text: '04  class SmartMallEngine {' },
+            { col: '#fbbf24', text: '05      public function predictVisitorFlow(array $telemetry) {' },
+            { col: '#a7f3d0', text: '06          $features = $this->normalizeMatrix($telemetry);' },
+            { col: '#38bdf8', text: '07          return PythonBridge::run("RandomForest", $features);' },
+            { col: '#fbbf24', text: '08      }' },
+            { col: '#f472b6', text: '09  }' },
+            { col: '#64748b', text: '10  # --- Python ML Inference Pipeline ---' },
+            { col: '#34d399', text: '11  from sklearn.ensemble import GradientBoostingClassifier' },
+            { col: '#60a5fa', text: '12  model = GradientBoostingClassifier(n_estimators=250)' },
+            { col: '#fde047', text: '13  accuracy = model.score(X_test, y_test) # 98.4% Accuracy' },
+            { col: '#f8fafc', text: '14  print(f"[AI READY] Model latency: 4.2ms | Acc: {accuracy}")' }
+          ];
+
+          ctx.font = 'bold 17px monospace';
+          codeLines.forEach((line, idx) => {
+            ctx.fillStyle = line.col;
+            ctx.fillText(line.text, 232, 86 + idx * 34);
+          });
+
+          // نافذة الطرفية (Terminal) بالأسفل
+          ctx.fillStyle = '#020617';
+          ctx.fillRect(210, 510, c.width - 210, 130);
+          ctx.strokeStyle = '#1e293b';
+          ctx.strokeRect(210, 510, c.width - 210, 130);
+          ctx.fillStyle = '#10b981';
+          ctx.font = '15px monospace';
+          ctx.fillText('➜  nexora-mall git:(main) ✓ php artisan ai:optimize --gpu', 232, 545);
+          ctx.fillStyle = '#38bdf8';
+          ctx.fillText('✔ Neural Weights Compiled (F1-Score: 0.984) | WebGL 60FPS Ready', 232, 578);
+          ctx.fillStyle = '#f59e0b';
+          ctx.fillText('✔ Server listening on https://nexora.dev:8443', 232, 610);
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 3. شاشة المونيتور العريضة (Ultrawide Monitor: NEXORA 3D Mall & E-Commerce AI Dashboard)
+        createUltrawideDashboard() {
+          const c = document.createElement('canvas');
+          c.width = 1600;
+          c.height = 680;
+          const ctx = c.getContext('2d');
+
+          // خلفية لوحة التحكم
+          const bg = ctx.createLinearGradient(0, 0, c.width, c.height);
+          bg.addColorStop(0, '#090d16');
+          bg.addColorStop(0.5, '#0f172a');
+          bg.addColorStop(1, '#1e1b4b');
+          ctx.fillStyle = bg;
+          ctx.fillRect(0, 0, c.width, c.height);
+
+          // شريط علوي
+          ctx.fillStyle = 'rgba(30, 41, 59, 0.85)';
+          ctx.fillRect(0, 0, c.width, 58);
+          ctx.fillStyle = '#38bdf8';
+          ctx.font = 'bold 22px sans-serif';
+          ctx.fillText('NEXORA 3D MALL OS • MULTI-VENDOR E-COMMERCE & AI ANALYTICS', 30, 37);
+
+          ctx.fillStyle = '#10b981';
+          ctx.font = 'bold 18px monospace';
+          ctx.fillText('● LIVE CLUSTER: 99.98% UPTIME', 1240, 36);
+
+          // 3 بطاقات إحصائية علوية
+          const cards = [
+            { title: 'ACTIVE VISITORS (3D MAP)', val: '14,890', sub: '+28.4% Today', col: '#38bdf8' },
+            { title: 'LARAVEL ORDERS / MIN', val: '1,420 tx', sub: 'Redis Queue: 1.8ms', col: '#10b981' },
+            { title: 'AI MODEL PRECISION', val: '98.4%', sub: 'Scikit-Learn Engine', col: '#a855f7' }
+          ];
+          cards.forEach((card, i) => {
+            const x = 30 + i * 330;
+            ctx.fillStyle = 'rgba(15, 23, 42, 0.9)';
+            ctx.strokeStyle = card.col;
+            ctx.lineWidth = 2;
+            ctx.fillRect(x, 82, 305, 130);
+            ctx.strokeRect(x, 82, 305, 130);
+
+            ctx.fillStyle = '#94a3b8';
+            ctx.font = 'bold 15px monospace';
+            ctx.fillText(card.title, x + 20, 114);
+
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 36px sans-serif';
+            ctx.fillText(card.val, x + 20, 162);
+
+            ctx.fillStyle = card.col;
+            ctx.font = 'bold 15px monospace';
+            ctx.fillText(card.sub, x + 20, 194);
+          });
+
+          // مخطط بياني لتحليل المبيعات وتوقعات الذكاء الاصطناعي
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.92)';
+          ctx.fillRect(30, 235, 965, 415);
+          ctx.strokeStyle = 'rgba(56, 189, 248, 0.35)';
+          ctx.strokeRect(30, 235, 965, 415);
+
+          ctx.fillStyle = '#e2e8f0';
+          ctx.font = 'bold 20px sans-serif';
+          ctx.fillText('Real-Time Revenue & Neural Network Demand Forecast', 58, 275);
+
+          // خطوط الشبكة للمخطط
+          ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+          ctx.lineWidth = 1;
+          for (let g = 0; g < 6; g++) {
+            const gy = 310 + g * 55;
+            ctx.beginPath();
+            ctx.moveTo(60, gy);
+            ctx.lineTo(960, gy);
+            ctx.stroke();
+          }
+
+          // منحنى الأداء (سماوي + ذهبي)
+          ctx.beginPath();
+          ctx.moveTo(60, 560);
+          const pts = [520, 470, 500, 410, 430, 350, 370, 310, 330, 290];
+          pts.forEach((py, idx) => {
+            ctx.lineTo(60 + (idx + 1) * 88, py);
+          });
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 5;
+          ctx.stroke();
+
+          // منحنى ثانٍ للتنبؤ العصبي
+          ctx.beginPath();
+          ctx.moveTo(60, 590);
+          const pts2 = [550, 510, 480, 460, 390, 410, 340, 360, 310, 270];
+          pts2.forEach((py, idx) => {
+            ctx.lineTo(60 + (idx + 1) * 88, py);
+          });
+          ctx.strokeStyle = '#f59e0b';
+          ctx.lineWidth = 4;
+          ctx.stroke();
+
+          // القسم الأيمن: معاينة ثلاثية الأبعاد لمجسم المركز التجاري
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.92)';
+          ctx.fillRect(1020, 82, 550, 568);
+          ctx.strokeStyle = 'rgba(168, 85, 247, 0.45)';
+          ctx.strokeRect(1020, 82, 550, 568);
+
+          ctx.fillStyle = '#f8fafc';
+          ctx.font = 'bold 20px sans-serif';
+          ctx.fillText('3D Spatial Digital Twin Engine', 1050, 125);
+
+          // رسم حلقات متداخلة تمثل الخريطة ثلاثية الأبعاد على الشاشة
+          const cx = 1295, cy = 365;
+          [170, 125, 80].forEach((r, idx) => {
+            ctx.beginPath();
+            ctx.ellipse(cx, cy + idx * 12, r, r * 0.55, 0, 0, Math.PI * 2);
+            ctx.strokeStyle = idx === 0 ? '#38bdf8' : idx === 1 ? '#a855f7' : '#10b981';
+            ctx.lineWidth = 4;
+            ctx.stroke();
+          });
+
+          ctx.fillStyle = '#cbd5e1';
+          ctx.font = '16px monospace';
+          ctx.fillText('• L1 Ground Atrium   [OK]', 1060, 555);
+          ctx.fillStyle = '#38bdf8';
+          ctx.fillText('• L2 Fashion Wing    [ACTIVE]', 1060, 588);
+          ctx.fillStyle = '#f59e0b';
+          ctx.fillText('• L3 Sky Cinema      [ROUTING]', 1060, 621);
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 4. أغلفة الكتب الهندسية والذكاء الاصطناعي (Machine Learning, Laravel, Clean Code)
+        createBookCover(title, subtitle, primaryColor, accentColor, badgeText) {
+          const c = document.createElement('canvas');
+          c.width = 512;
+          c.height = 720;
+          const ctx = c.getContext('2d');
+
+          ctx.fillStyle = primaryColor;
+          ctx.fillRect(0, 0, c.width, c.height);
+
+          // شريط علوي وزخرفة هندسية
+          ctx.fillStyle = accentColor;
+          ctx.fillRect(0, 0, c.width, 65);
+          ctx.fillRect(0, c.height - 28, c.width, 28);
+
+          ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+          ctx.lineWidth = 4;
+          ctx.strokeRect(24, 90, c.width - 48, c.height - 145);
+
+          ctx.fillStyle = '#0f172a';
+          ctx.font = 'bold 24px monospace';
+          ctx.fillText(badgeText, 36, 42);
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = 'bold 42px sans-serif';
+          const words = title.split(' ');
+          words.forEach((w, idx) => {
+            ctx.fillText(w, 48, 185 + idx * 54);
+          });
+
+          ctx.fillStyle = '#e2e8f0';
+          ctx.font = '24px monospace';
+          ctx.fillText(subtitle, 48, 420);
+
+          // رسم شبكة عصبونية رمزية على الغلاف
+          ctx.strokeStyle = accentColor;
+          ctx.lineWidth = 3;
+          for (let i = 0; i < 5; i++) {
+            ctx.beginPath();
+            ctx.arc(120 + i * 65, 540, 14, 0, Math.PI * 2);
+            ctx.stroke();
+            if (i < 4) {
+              ctx.beginPath();
+              ctx.moveTo(134 + i * 65, 540);
+              ctx.lineTo(171 + i * 65, 540);
+              ctx.stroke();
+            }
+          }
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 5. وثيقة السيرة الذاتية والتابلت التفاعلي (تتحدث ديناميكياً باسم صاحب المعرض)
+        createResumeDocument(profile) {
+          const c = document.createElement('canvas');
+          c.width = 768;
+          c.height = 1024;
+          const ctx = c.getContext('2d');
+
+          // خلفية ورقية رسمية فاخرة
+          ctx.fillStyle = '#f8fafc';
+          ctx.fillRect(0, 0, c.width, c.height);
+
+          // ترويسة السيرة الذاتية
+          ctx.fillStyle = '#0f172a';
+          ctx.fillRect(0, 0, c.width, 175);
+
+          ctx.fillStyle = '#38bdf8';
+          ctx.fillRect(0, 175, c.width, 10);
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = 'bold 34px Cairo, sans-serif';
+          ctx.fillText(profile.name, 42, 78);
+
+          ctx.fillStyle = '#38bdf8';
+          ctx.font = 'bold 21px monospace';
+          ctx.fillText('FULL-STACK SOFTWARE ENGINEER & AI SPECIALIST', 42, 125);
+
+          // أقسام الوثيقة
+          ctx.fillStyle = '#0f172a';
+          ctx.font = 'bold 26px sans-serif';
+          ctx.fillText('PROFESSIONAL SUMMARY & ARCHITECTURE', 42, 240);
+
+          ctx.fillStyle = '#334155';
+          ctx.font = '20px sans-serif';
+          ctx.fillText('• Senior Full-Stack Developer (Laravel, PHP 8, Vue/React)', 48, 290);
+          ctx.fillText('• AI & Machine Learning Engineer (Python, Scikit-Learn)', 48, 330);
+          ctx.fillText('• Interactive 3D WebGL & Three.js Spatial Systems', 48, 370);
+
+          // أشرطة المهارات المرسومة على الورقة
+          const skills = [
+            { name: 'Laravel & Backend Architecture', pct: 0.96, col: '#0284c7' },
+            { name: 'Python & Machine Learning', pct: 0.92, col: '#7c3aed' },
+            { name: 'Three.js / WebGL / GSAP 3D', pct: 0.90, col: '#10b981' },
+            { name: 'SQL / Redis / System Design', pct: 0.94, col: '#d97706' }
+          ];
+
+          ctx.fillStyle = '#0f172a';
+          ctx.font = 'bold 25px sans-serif';
+          ctx.fillText('CORE TECHNICAL COMPETENCIES', 42, 445);
+
+          skills.forEach((sk, idx) => {
+            const y = 485 + idx * 78;
+            ctx.fillStyle = '#1e293b';
+            ctx.font = 'bold 20px monospace';
+            ctx.fillText(sk.name, 48, y);
+
+            ctx.fillStyle = '#e2e8f0';
+            ctx.fillRect(48, y + 14, 660, 20);
+            ctx.fillStyle = sk.col;
+            ctx.fillRect(48, y + 14, 660 * sk.pct, 20);
+          });
+
+          // ختم ذهبي ورمز QR برمجي أسفل الوثيقة
+          ctx.strokeStyle = '#d97706';
+          ctx.lineWidth = 5;
+          ctx.beginPath();
+          ctx.arc(140, 895, 62, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.fillStyle = '#b45309';
+          ctx.font = 'bold 18px monospace';
+          ctx.fillText('VERIFIED', 95, 892);
+          ctx.fillText('PORTFOLIO', 90, 915);
+
+          // رسم QR Code مصفوفي
+          ctx.fillStyle = '#0f172a';
+          const qx = 560, qy = 825;
+          for (let r = 0; r < 9; r++) {
+            for (let col = 0; col < 9; col++) {
+              if ((r + col) % 2 === 0 || (r < 3 && col < 3) || (r > 5 && col < 3) || (r < 3 && col > 5)) {
+                ctx.fillRect(qx + col * 16, qy + r * 16, 14, 14);
+              }
+            }
+          }
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 6. غلاف كوب القهوة للمبرمج (<DEV/>)
+        createMugWrap() {
+          const c = document.createElement('canvas');
+          c.width = 512;
+          c.height = 256;
+          const ctx = c.getContext('2d');
+
+          ctx.fillStyle = '#111827';
+          ctx.fillRect(0, 0, c.width, c.height);
+
+          ctx.fillStyle = '#f59e0b';
+          ctx.fillRect(0, 18, c.width, 10);
+          ctx.fillRect(0, c.height - 28, c.width, 10);
+
+          ctx.fillStyle = '#38bdf8';
+          ctx.font = 'bold 64px monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText('<DEV/>', c.width / 2, 135);
+
+          ctx.fillStyle = '#94a3b8';
+          ctx.font = 'bold 20px monospace';
+          ctx.fillText('COFFEE -> CODE -> AI', c.width / 2, 185);
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 7. خامة لوحة المفاتيح الميكانيكية المضيئة (75% RGB Mechanical Keyboard)
+        createMechanicalKeyboard() {
+          const c = document.createElement('canvas');
+          c.width = 1024;
+          c.height = 420;
+          const ctx = c.getContext('2d');
+
+          // إطار الألومنيوم الداكن
+          ctx.fillStyle = '#0f172a';
+          ctx.fillRect(0, 0, c.width, c.height);
+
+          // إضاءة خلفية RGB متدرجة تحت المفاتيح
+          const rgb = ctx.createLinearGradient(0, 0, c.width, c.height);
+          rgb.addColorStop(0, '#06b6d4');
+          rgb.addColorStop(0.5, '#8b5cf6');
+          rgb.addColorStop(1, '#ec4899');
+          ctx.fillStyle = rgb;
+          ctx.fillRect(22, 22, c.width - 44, c.height - 44);
+
+          const rows = 5;
+          const cols = 15;
+          const pad = 28;
+          const keyW = (c.width - pad * 2) / cols;
+          const keyH = (c.height - pad * 2) / rows;
+
+          for (let r = 0; r < rows; r++) {
+            for (let col = 0; col < cols; col++) {
+              // مفتاح المسافة العريض في الصف الأخير
+              if (r === 4 && col >= 4 && col <= 9) {
+                if (col === 4) {
+                  ctx.fillStyle = '#1e293b';
+                  ctx.fillRect(pad + col * keyW + 4, pad + r * keyH + 4, keyW * 6 - 8, keyH - 8);
+                  ctx.fillStyle = '#38bdf8';
+                  ctx.fillRect(pad + col * keyW + 24, pad + r * keyH + keyH / 2 - 3, keyW * 6 - 48, 6);
+                }
+                continue;
+              }
+
+              const kx = pad + col * keyW + 4;
+              const ky = pad + r * keyH + 4;
+              const kw = keyW - 8;
+              const kh = keyH - 8;
+
+              // تمييز مفتاح ESC ومفتاح Enter بلون برتقالي/سماوي
+              if (r === 0 && col === 0) {
+                ctx.fillStyle = '#f59e0b';
+              } else if (r === 2 && col === 14) {
+                ctx.fillStyle = '#0ea5e9';
+              } else if (col === 0 || col === 14) {
+                ctx.fillStyle = '#334155';
+              } else {
+                ctx.fillStyle = '#1e293b';
+              }
+
+              ctx.fillRect(kx, ky, kw, kh);
+            }
+          }
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 8. شاشة الهاتف الذكي (إشعارات الرسائل وروابط التواصل)
+        createSmartphoneScreen() {
+          const c = document.createElement('canvas');
+          c.width = 360;
+          c.height = 720;
+          const ctx = c.getContext('2d');
+
+          const grad = ctx.createLinearGradient(0, 0, 360, 720);
+          grad.addColorStop(0, '#0f172a');
+          grad.addColorStop(0.5, '#1e1b4b');
+          grad.addColorStop(1, '#090d16');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, 360, 720);
+
+          // الساعة
+          ctx.fillStyle = '#ffffff';
+          ctx.font = 'bold 64px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('09:42', 180, 130);
+
+          ctx.fillStyle = '#38bdf8';
+          ctx.font = 'bold 18px sans-serif';
+          ctx.fillText('AVAILABLE FOR PROJECTS', 180, 168);
+
+          // بطاقات الإشعارات
+          const notifs = [
+            { app: '💼 LinkedIn', msg: 'New Tech Lead Opportunity', col: '#0ea5e9' },
+            { app: '🐙 GitHub', msg: 'PRMerged: 3D-Mall-Engine', col: '#10b981' },
+            { app: '✉️ Direct Mail', msg: 'Click to send a message', col: '#ec4899' }
+          ];
+
+          ctx.textAlign = 'left';
+          notifs.forEach((n, i) => {
+            const y = 230 + i * 115;
+            ctx.fillStyle = 'rgba(30, 41, 59, 0.9)';
+            ctx.fillRect(24, y, 312, 92);
+            ctx.strokeStyle = n.col;
+            ctx.lineWidth = 3;
+            ctx.strokeRect(24, y, 312, 92);
+
+            ctx.fillStyle = n.col;
+            ctx.font = 'bold 18px sans-serif';
+            ctx.fillText(n.app, 42, y + 34);
+
+            ctx.fillStyle = '#f8fafc';
+            ctx.font = '17px sans-serif';
+            ctx.fillText(n.msg, 42, y + 66);
+          });
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 9. الشهادة الجدارية المعلقة خلف المكتب
+        createWallDiploma(profile) {
+          const c = document.createElement('canvas');
+          c.width = 800;
+          c.height = 560;
+          const ctx = c.getContext('2d');
+
+          ctx.fillStyle = '#fefce8';
+          ctx.fillRect(0, 0, c.width, c.height);
+
+          // إطار ذهبي مزدوج
+          ctx.strokeStyle = '#b45309';
+          ctx.lineWidth = 14;
+          ctx.strokeRect(24, 24, c.width - 48, c.height - 48);
+          ctx.strokeStyle = '#d97706';
+          ctx.lineWidth = 4;
+          ctx.strokeRect(42, 42, c.width - 84, c.height - 84);
+
+          ctx.textAlign = 'center';
+          ctx.fillStyle = '#0f172a';
+          ctx.font = 'bold 28px serif';
+          ctx.fillText('CERTIFICATE OF EXCELLENCE IN ENGINEERING', c.width / 2, 120);
+
+          ctx.fillStyle = '#b45309';
+          ctx.font = 'bold 22px monospace';
+          ctx.fillText('SOFTWARE ARCHITECTURE & ARTIFICIAL INTELLIGENCE', c.width / 2, 168);
+
+          ctx.fillStyle = '#1e293b';
+          ctx.font = 'bold 36px Cairo, sans-serif';
+          ctx.fillText(profile.name, c.width / 2, 265);
+
+          ctx.fillStyle = '#475569';
+          ctx.font = '20px sans-serif';
+          ctx.fillText('Full-Stack Laravel Systems • Machine Learning • 3D WebGL', c.width / 2, 335);
+
+          // ختم ذهبي في الوسط السفلي
+          ctx.fillStyle = '#d97706';
+          ctx.beginPath();
+          ctx.arc(c.width / 2, 435, 42, 0, Math.PI * 2);
+          ctx.fill();
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        },
+
+        // 10. السجادة المنسوجة تحت المكتب
+        createWovenRug() {
+          const c = document.createElement('canvas');
+          c.width = 1024;
+          c.height = 1024;
+          const ctx = c.getContext('2d');
+
+          ctx.fillStyle = '#1e293b';
+          ctx.fillRect(0, 0, 1024, 1024);
+
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 16;
+          ctx.strokeRect(36, 36, 952, 952);
+
+          ctx.strokeStyle = '#f59e0b';
+          ctx.lineWidth = 6;
+          ctx.strokeRect(68, 68, 888, 888);
+
+          // نقش هندسي وسط السجادة
+          ctx.strokeStyle = 'rgba(148, 163, 184, 0.16)';
+          ctx.lineWidth = 3;
+          for (let i = 100; i < 924; i += 48) {
+            ctx.beginPath();
+            ctx.moveTo(i, 80);
+            ctx.lineTo(i, 944);
+            ctx.stroke();
+          }
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.anisotropy = 4;
+          return tex;
+        }
+      };
+
+      /* ---------------------------------------------------------------------
+         رابعاً: إعداد مشهد Three.js والإضاءة والظلال
+         --------------------------------------------------------------------- */
+      const container = document.getElementById('webgl-container');
+      const hotspotsLayer = document.getElementById('hotspots-layer');
+      const loaderBar = document.getElementById('loader-bar');
+      const loaderStatus = document.getElementById('loader-status');
+      const loaderOverlay = document.getElementById('loader-overlay');
+
+      let scene, camera, renderer, controls;
+      let hemiLight, sunLight, deskLampSpot, lampBulbMesh, monitorGlowLight, holoPointLight, pcRgbLight;
+      let windowSkyMesh, windowSunBeams = [];
+
+      // قوائم المجموعات التفاعلية
+      const stationGroups = {};       // stationId -> THREE.Group
+      const stationBaseRings = {};    // stationId -> THREE.Mesh (حلقة التوهج عند التمرير)
+      const hotspotElements = {};     // stationId -> HTMLElement
+      const raycastTargets = [];      // جميع المجسمات القابلة للنقر
+
+      // متغيرات تحريك العناصر داخل المشهد
+      let holoCubeGroup = null;
+      let gpuFanMesh = null;
+      const steamParticles = [];
+      let resumeMeshRef = null;
+      let diplomaMeshRef = null;
+
+      // حالة التطبيق
+      const appState = {
+        activeStation: null,
+        hoveredStation: null,
+        isNightMode: true,
+        isTransitioning: false
+      };
+
+      function initThreeWorld() {
+        loaderBar.style.width = '35%';
+        loaderStatus.textContent = 'Initializing WebGL Shadow Renderer & Camera...';
+
+        scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x070b14);
+        scene.fog = new THREE.FogExp2(0x070b14, 0.025);
+
+        camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 120);
+        camera.position.set(OVERVIEW_CAMERA.pos.x, OVERVIEW_CAMERA.pos.y, OVERVIEW_CAMERA.pos.z);
+
+        renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        container.appendChild(renderer.domElement);
+
+        controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.target.set(OVERVIEW_CAMERA.target.x, OVERVIEW_CAMERA.target.y, OVERVIEW_CAMERA.target.z);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.06;
+        controls.maxPolarAngle = Math.PI / 2 - 0.03; // منع النزول تحت أرضية الغرفة
+        controls.minDistance = 2.1;
+        controls.maxDistance = 16.5;
+
+        setupLighting();
+
+        loaderBar.style.width = '65%';
+        loaderStatus.textContent = 'Building 3D Studio Architecture & 5 Interactive Stations...';
+
+        buildStudioEnvironment();
+        buildDeskStructure();
+
+        // بناء المحطات الخمس التفاعلية
+        buildStation1Projects();
+        buildStation2Skills();
+        buildStation3Experience();
+        buildStation4About();
+        buildStation5Contact();
+
+        create2DHotspots();
+
+        loaderBar.style.width = '100%';
+        loaderStatus.textContent = 'Workspace Ready!';
+        setTimeout(() => {
+          loaderOverlay.classList.add('is-hidden');
+        }, 420);
+      }
+
+      /* ---------------------------------------------------------------------
+         خامساً: منظومة الإضاءة (النهار المشمس / الليل السينمائي الدافئ)
+         --------------------------------------------------------------------- */
+      function setupLighting() {
+        // إضاءة محيطية عامة
+        hemiLight = new THREE.HemisphereLight(0x38bdf8, 0x0f172a, 0.48);
+        hemiLight.position.set(0, 15, 0);
+        scene.add(hemiLight);
+
+        // ضوء الشمس / القمر القادم من النافذة
+        sunLight = new THREE.DirectionalLight(0x818cf8, 0.55);
+        sunLight.position.set(-7, 9.5, 5.5);
+        sunLight.castShadow = true;
+        sunLight.shadow.mapSize.width = 2048;
+        sunLight.shadow.mapSize.height = 2048;
+        sunLight.shadow.camera.near = 1;
+        sunLight.shadow.camera.far = 28;
+        const d = 7.5;
+        sunLight.shadow.camera.left = -d;
+        sunLight.shadow.camera.right = d;
+        sunLight.shadow.camera.top = d;
+        sunLight.shadow.camera.bottom = -d;
+        sunLight.shadow.bias = -0.0005;
+        scene.add(sunLight);
+
+        // مصباح المكتب المفصلي الدافئ (Architect Desk Lamp SpotLight)
+        deskLampSpot = new THREE.SpotLight(0xffb74d, 2.1, 14, Math.PI / 3.2, 0.55, 1.5);
+        deskLampSpot.position.set(3.55, 4.35, -0.75);
+        deskLampSpot.target.position.set(1.2, 2.3, 0.2);
+        deskLampSpot.castShadow = true;
+        deskLampSpot.shadow.mapSize.width = 1024;
+        deskLampSpot.shadow.mapSize.height = 1024;
+        scene.add(deskLampSpot);
+        scene.add(deskLampSpot.target);
+
+        // توهج شاشة المونيتور العريضة واللابتوب
+        monitorGlowLight = new THREE.PointLight(0x38bdf8, 1.15, 6.5);
+        monitorGlowLight.position.set(-0.9, 3.6, -0.35);
+        scene.add(monitorGlowLight);
+
+        // توهج المكعب العصبي الهولوغرامي
+        holoPointLight = new THREE.PointLight(0xa855f7, 1.1, 4.5);
+        holoPointLight.position.set(-3.55, 3.65, 0.25);
+        scene.add(holoPointLight);
+
+        // توهج صندوق الحاسوب RGB
+        pcRgbLight = new THREE.PointLight(0xec4899, 0.95, 4.5);
+        pcRgbLight.position.set(-2.35, 3.3, -1.1);
+        scene.add(pcRgbLight);
+      }
+
+      function toggleDayNightMode() {
+        appState.isNightMode = !appState.isNightMode;
+        sfx.playWhoosh();
+
+        const body = document.body;
+        const iconEl = document.getElementById('lighting-icon');
+        const labelEl = document.getElementById('lighting-label');
+
+        if (appState.isNightMode) {
+          body.classList.remove('day-mode');
+          body.classList.add('night-mode');
+          iconEl.textContent = '🌙';
+          labelEl.textContent = 'الوضع الليلي';
+
+          gsap.to(scene.background, { r: 0.027, g: 0.043, b: 0.078, duration: 1.1 });
+          gsap.to(scene.fog.color, { r: 0.027, g: 0.043, b: 0.078, duration: 1.1 });
+          gsap.to(hemiLight, { intensity: 0.48, duration: 1.1 });
+          gsap.to(sunLight, { intensity: 0.55, duration: 1.1 });
+          gsap.to(sunLight.color, { r: 0.5, g: 0.55, b: 0.97, duration: 1.1 });
+          gsap.to(deskLampSpot, { intensity: 2.2, duration: 1.1 });
+          gsap.to(monitorGlowLight, { intensity: 1.15, duration: 1.1 });
+          gsap.to(holoPointLight, { intensity: 1.1, duration: 1.1 });
+          gsap.to(pcRgbLight, { intensity: 0.95, duration: 1.1 });
+
+          if (windowSkyMesh) {
+            windowSkyMesh.material.color.setHex(0x0f172a);
+          }
+          if (lampBulbMesh) {
+            lampBulbMesh.material.emissiveIntensity = 2.0;
+          }
+        } else {
+          body.classList.remove('night-mode');
+          body.classList.add('day-mode');
+          iconEl.textContent = '☀️';
+          labelEl.textContent = 'الوضع النهاري';
+
+          gsap.to(scene.background, { r: 0.89, g: 0.92, b: 0.96, duration: 1.1 });
+          gsap.to(scene.fog.color, { r: 0.89, g: 0.92, b: 0.96, duration: 1.1 });
+          gsap.to(hemiLight, { intensity: 0.95, duration: 1.1 });
+          gsap.to(sunLight, { intensity: 1.65, duration: 1.1 });
+          gsap.to(sunLight.color, { r: 1.0, g: 0.95, b: 0.84, duration: 1.1 });
+          gsap.to(deskLampSpot, { intensity: 0.35, duration: 1.1 });
+          gsap.to(monitorGlowLight, { intensity: 0.35, duration: 1.1 });
+          gsap.to(holoPointLight, { intensity: 0.5, duration: 1.1 });
+          gsap.to(pcRgbLight, { intensity: 0.3, duration: 1.1 });
+
+          if (windowSkyMesh) {
+            windowSkyMesh.material.color.setHex(0x7dd3fc);
+          }
+          if (lampBulbMesh) {
+            lampBulbMesh.material.emissiveIntensity = 0.35;
+          }
+        }
+      }
+
+      /* ---------------------------------------------------------------------
+         سادساً: بناء غرفة الاستوديو والبيئة المحيطة
+         --------------------------------------------------------------------- */
+      function buildStudioEnvironment() {
+        // أرضية الغرفة الخشبية الداكنة
+        const floorGeo = new THREE.PlaneGeometry(28, 24);
+        const floorMat = new THREE.MeshStandardMaterial({
+          color: 0x111827,
+          roughness: 0.65,
+          metalness: 0.1
+        });
+        const floorMesh = new THREE.Mesh(floorGeo, floorMat);
+        floorMesh.rotation.x = -Math.PI / 2;
+        floorMesh.receiveShadow = true;
+        scene.add(floorMesh);
+
+        // السجادة المنسوجة تحت المكتب
+        const rugGeo = new THREE.BoxGeometry(11.6, 0.04, 7.6);
+        const rugMat = new THREE.MeshStandardMaterial({
+          map: TextureFactory.createWovenRug(),
+          roughness: 0.9
+        });
+        const rugMesh = new THREE.Mesh(rugGeo, rugMat);
+        rugMesh.position.set(0, 0.02, 0.6);
+        rugMesh.receiveShadow = true;
+        scene.add(rugMesh);
+
+        // الجدار الخلفي للاستوديو
+        const wallMat = new THREE.MeshStandardMaterial({
+          color: 0x0f172a,
+          roughness: 0.75
+        });
+        const backWall = new THREE.Mesh(new THREE.BoxGeometry(20, 11, 0.35), wallMat);
+        backWall.position.set(0, 5.5, -2.6);
+        backWall.receiveShadow = true;
+        scene.add(backWall);
+
+        // الجدار الجانبي الأيسر مع نافذة الاستوديو
+        const leftWall = new THREE.Mesh(new THREE.BoxGeometry(0.35, 11, 16), wallMat);
+        leftWall.position.set(-7.5, 5.5, 5.2);
+        leftWall.receiveShadow = true;
+        scene.add(leftWall);
+
+        // نافذة الاستوديو على الجدار الأيسر مع ستائر أفقية (Window Blinds)
+        const winFrame = new THREE.Group();
+        winFrame.position.set(-7.28, 5.6, 0.3);
+        scene.add(winFrame);
+
+        windowSkyMesh = new THREE.Mesh(
+          new THREE.PlaneGeometry(4.6, 3.8),
+          new THREE.MeshBasicMaterial({ color: 0x0f172a })
+        );
+        windowSkyMesh.rotation.y = Math.PI / 2;
+        winFrame.add(windowSkyMesh);
+
+        // شرائح الستارة المعدنية
+        const slatMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.4 });
+        for (let s = 0; s < 9; s++) {
+          const slat = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.06, 4.5), slatMat);
+          slat.position.set(0.05, 1.6 - s * 0.4, 0);
+          slat.rotation.z = 0.25;
+          winFrame.add(slat);
+        }
+
+        // ألواح العزل الصوتي الهندسية وشريط LED خلف الشاشات على الحائط الخلفي
+        const acousticMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.85 });
+        for (let i = 0; i < 6; i++) {
+          const panel = new THREE.Mesh(new THREE.BoxGeometry(1.15, 2.2, 0.08), acousticMat);
+          panel.position.set(-3.3 + i * 1.32, 5.1, -2.38);
+          panel.castShadow = true;
+          scene.add(panel);
+        }
+
+        // شريط إضاءة نيون خلفي (Neon Backlight Bar)
+        const neonBar = new THREE.Mesh(
+          new THREE.BoxGeometry(9.4, 0.07, 0.07),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8 })
+        );
+        neonBar.position.set(0, 3.85, -2.38);
+        scene.add(neonBar);
+
+        // الشهادة الأكاديمية المعلقة على الحائط الخلفي (تتحدث بالاسم مباشرة)
+        const frameGroup = new THREE.Group();
+        frameGroup.position.set(3.2, 6.2, -2.36);
+        scene.add(frameGroup);
+
+        const outerFrame = new THREE.Mesh(
+          new THREE.BoxGeometry(2.35, 1.68, 0.08),
+          new THREE.MeshStandardMaterial({ color: 0x78350f, roughness: 0.4, metalness: 0.3 })
+        );
+        outerFrame.castShadow = true;
+        frameGroup.add(outerFrame);
+
+        diplomaMeshRef = new THREE.Mesh(
+          new THREE.PlaneGeometry(2.15, 1.48),
+          new THREE.MeshBasicMaterial({ map: TextureFactory.createWallDiploma(portfolioProfile) })
+        );
+        diplomaMeshRef.position.z = 0.045;
+        frameGroup.add(diplomaMeshRef);
+      }
+
+      /* ---------------------------------------------------------------------
+         سابعاً: بناء هيكل المكتب الفاخر والكرسي الهندسي
+         --------------------------------------------------------------------- */
+      const DESK_Y = 2.4; // ارتفاع سطح المكتب عن الأرض
+
+      function buildDeskStructure() {
+        const deskGroup = new THREE.Group();
+        scene.add(deskGroup);
+
+        // سطح خشب الجوز مع الحواف المشطوفة
+        const woodTex = TextureFactory.createWalnutWood();
+        const topGeo = new THREE.BoxGeometry(9.6, 0.18, 4.4);
+        const topMat = new THREE.MeshStandardMaterial({
+          map: woodTex,
+          roughness: 0.38,
+          metalness: 0.06
+        });
+        const topMesh = new THREE.Mesh(topGeo, topMat);
+        topMesh.position.set(0, DESK_Y - 0.09, 0);
+        topMesh.castShadow = true;
+        topMesh.receiveShadow = true;
+        deskGroup.add(topMesh);
+
+        // لبادة المكتب الجلدية الداكنة (Desk Mat) في الوسط
+        const matGeo = new THREE.BoxGeometry(4.9, 0.025, 2.25);
+        const matMaterial = new THREE.MeshStandardMaterial({
+          color: 0x0f172a,
+          roughness: 0.78,
+          metalness: 0.05
+        });
+        const deskPad = new THREE.Mesh(matGeo, matMaterial);
+        deskPad.position.set(-0.4, DESK_Y + 0.012, 0.35);
+        deskPad.receiveShadow = true;
+        deskGroup.add(deskPad);
+
+        // أرجل المكتب المعدنية الهيدروليكية ووحدة الأدراج
+        const legMat = new THREE.MeshStandardMaterial({
+          color: 0x1e293b,
+          roughness: 0.3,
+          metalness: 0.75
+        });
+
+        [[-4.2, -1.6], [-4.2, 1.6], [4.2, -1.6], [4.2, 1.6]].forEach(([lx, lz]) => {
+          const leg = new THREE.Mesh(new THREE.BoxGeometry(0.22, DESK_Y - 0.18, 0.22), legMat);
+          leg.position.set(lx, (DESK_Y - 0.18) / 2, lz);
+          leg.castShadow = true;
+          deskGroup.add(leg);
+        });
+
+        // خزانة أدراج جانبية تحت الجهة اليمنى للمكتب
+        const cabinet = new THREE.Mesh(
+          new THREE.BoxGeometry(1.9, DESK_Y - 0.2, 3.4),
+          new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.5, metalness: 0.3 })
+        );
+        cabinet.position.set(3.2, (DESK_Y - 0.2) / 2, 0);
+        cabinet.castShadow = true;
+        deskGroup.add(cabinet);
+
+        // مقابض الأدراج المعدنية
+        for (let d = 0; d < 3; d++) {
+          const handle = new THREE.Mesh(
+            new THREE.BoxGeometry(0.55, 0.06, 0.08),
+            new THREE.MeshStandardMaterial({ color: 0x38bdf8, metalness: 0.8, roughness: 0.2 })
+          );
+          handle.position.set(3.2, 0.6 + d * 0.62, 1.72);
+          deskGroup.add(handle);
+        }
+
+        // كرسي المطورين المريح (Ergonomic Studio Chair) أمام المكتب
+        const chairGroup = new THREE.Group();
+        chairGroup.position.set(-0.2, 0, 2.85);
+        chairGroup.rotation.y = -0.22;
+        scene.add(chairGroup);
+
+        const chairMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.6 });
+        const seat = new THREE.Mesh(new THREE.BoxGeometry(1.55, 0.16, 1.5), chairMat);
+        seat.position.y = 1.35;
+        seat.castShadow = true;
+        chairGroup.add(seat);
+
+        const backrest = new THREE.Mesh(new THREE.BoxGeometry(1.45, 1.95, 0.16), chairMat);
+        backrest.position.set(0, 2.38, 0.68);
+        backrest.rotation.x = 0.12;
+        backrest.castShadow = true;
+        chairGroup.add(backrest);
+
+        const headrest = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.38, 0.16), chairMat);
+        headrest.position.set(0, 3.5, 0.78);
+        chairGroup.add(headrest);
+
+        const column = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.12, 1.2, 16), legMat);
+        column.position.y = 0.72;
+        chairGroup.add(column);
+      }
+
+      /* ---------------------------------------------------------------------
+         ثامناً: أداة مساعدة لتسجيل المحطات الخمس وإنشاء حلقات التوهج التفاعلية
+         --------------------------------------------------------------------- */
+      function createStationContainer(stationId, x, z, ringRadius = 1.25) {
+        const cfg = STATIONS_CONFIG[stationId];
+        const group = new THREE.Group();
+        group.position.set(x, DESK_Y, z);
+        group.userData = {
+          stationId: stationId,
+          baseY: DESK_Y
+        };
+        scene.add(group);
+        stationGroups[stationId] = group;
+
+        // حلقة ضوئية على سطح المكتب تحيط بالمحطة وتتوهج عند التمرير
+        const ringGeo = new THREE.RingGeometry(ringRadius * 0.86, ringRadius, 48);
+        const ringMat = new THREE.MeshBasicMaterial({
+          color: cfg.hex,
+          side: THREE.DoubleSide,
+          transparent: true,
+          opacity: 0.22
+        });
+        const ringMesh = new THREE.Mesh(ringGeo, ringMat);
+        ringMesh.rotation.x = -Math.PI / 2;
+        ringMesh.position.y = 0.03;
+        group.add(ringMesh);
+        stationBaseRings[stationId] = ringMesh;
+
+        return group;
+      }
+
+      function registerInteractiveMeshes(group, stationId) {
+        group.traverse((child) => {
+          if (child.isMesh) {
+            child.userData.stationId = stationId;
+            raycastTargets.push(child);
+          }
+        });
+      }
+
+      /* ---------------------------------------------------------------------
+         المحطة 1 (projects): المونيتور المنحني + اللابتوب البرمجي + كيس الحاسوب RGB
+         --------------------------------------------------------------------- */
+      function buildStation1Projects() {
+        const group = createStationContainer('projects', -0.95, -0.75, 1.85);
+
+        const metalMat = new THREE.MeshStandardMaterial({
+          color: 0x334155,
+          metalness: 0.78,
+          roughness: 0.25
+        });
+        const darkBodyMat = new THREE.MeshStandardMaterial({
+          color: 0x0f172a,
+          metalness: 0.5,
+          roughness: 0.35
+        });
+
+        // 1. ذراع حامل الشاشة الهيدروليكي
+        const armBase = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.28, 0.12, 24), metalMat);
+        armBase.position.set(0.1, 0.06, -0.65);
+        group.add(armBase);
+
+        const armPole = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 1.35, 16), metalMat);
+        armPole.position.set(0.1, 0.72, -0.65);
+        armPole.castShadow = true;
+        group.add(armPole);
+
+        // 2. شاشة الألتراوايد الاحترافية (Ultrawide Monitor)
+        const monitorGroup = new THREE.Group();
+        monitorGroup.position.set(0.35, 1.28, -0.38);
+        monitorGroup.rotation.y = -0.08;
+        group.add(monitorGroup);
+
+        const monitorFrame = new THREE.Mesh(new THREE.BoxGeometry(3.25, 1.42, 0.1), darkBodyMat);
+        monitorFrame.castShadow = true;
+        monitorGroup.add(monitorFrame);
+
+        const monitorScreen = new THREE.Mesh(
+          new THREE.PlaneGeometry(3.12, 1.3),
+          new THREE.MeshBasicMaterial({ map: TextureFactory.createUltrawideDashboard() })
+        );
+        monitorScreen.position.z = 0.055;
+        monitorGroup.add(monitorScreen);
+
+        // مصباح القراءة أعلى الشاشة (Monitor Light Bar)
+        const lightBar = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.03, 0.03, 1.4, 12),
+          new THREE.MeshBasicMaterial({ color: 0xe0f2fe })
+        );
+        lightBar.rotation.z = Math.PI / 2;
+        lightBar.position.set(0, 0.76, 0.12);
+        monitorGroup.add(lightBar);
+
+        // 3. اللابتوب البرمجي المائل على حامل ألومنيوم (MacBook Pro Style)
+        const laptopGroup = new THREE.Group();
+        laptopGroup.position.set(-1.35, 0.24, 0.35);
+        laptopGroup.rotation.y = 0.38;
+        group.add(laptopGroup);
+
+        // قاعدة اللابتوب
+        const lapBase = new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.06, 0.88), metalMat);
+        lapBase.rotation.x = 0.15;
+        lapBase.castShadow = true;
+        laptopGroup.add(lapBase);
+
+        // شاشة اللابتوب المفتوحة مع كود Laravel & Python
+        const lapLidGroup = new THREE.Group();
+        lapLidGroup.position.set(0, 0.08, -0.4);
+        lapLidGroup.rotation.x = -0.28;
+        laptopGroup.add(lapLidGroup);
+
+        const lapLid = new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.82, 0.04), metalMat);
+        lapLid.position.y = 0.41;
+        lapLid.castShadow = true;
+        lapLidGroup.add(lapLid);
+
+        const lapScreen = new THREE.Mesh(
+          new THREE.PlaneGeometry(1.18, 0.74),
+          new THREE.MeshBasicMaterial({ map: TextureFactory.createLaptopCodeScreen() })
+        );
+        lapScreen.position.set(0, 0.41, 0.024);
+        lapLidGroup.add(lapScreen);
+
+        // 4. كيس الحاسوب الزجاجي المصغر (Mini-ITX RGB Workstation Tower)
+        const pcTower = new THREE.Group();
+        pcTower.position.set(-1.55, 0.72, -0.62);
+        pcTower.rotation.y = 0.2;
+        group.add(pcTower);
+
+        const pcCase = new THREE.Mesh(new THREE.BoxGeometry(0.72, 1.38, 1.15), darkBodyMat);
+        pcCase.castShadow = true;
+        pcTower.add(pcCase);
+
+        // مروحة كرت الشاشة الدوارة المضيئة داخل الحاسوب
+        gpuFanMesh = new THREE.Mesh(
+          new THREE.TorusGeometry(0.24, 0.045, 12, 24),
+          new THREE.MeshBasicMaterial({ color: 0xec4899 })
+        );
+        gpuFanMesh.position.set(0.37, 0.1, 0);
+        gpuFanMesh.rotation.y = Math.PI / 2;
+        pcTower.add(gpuFanMesh);
+
+        const rgbStrip = new THREE.Mesh(
+          new THREE.BoxGeometry(0.04, 1.15, 0.06),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8 })
+        );
+        rgbStrip.position.set(0.37, 0, 0.42);
+        pcTower.add(rgbStrip);
+
+        registerInteractiveMeshes(group, 'projects');
+      }
+
+      /* ---------------------------------------------------------------------
+         المحطة 2 (skills): كومة كتب الذكاء الاصطناعي وهندسة البرمجيات + مكعب الهولوغرام العصبي
+         --------------------------------------------------------------------- */
+      function buildStation2Skills() {
+        const group = createStationContainer('skills', -3.55, 0.35, 1.2);
+
+        const booksData = [
+          {
+            title: 'MACHINE LEARNING',
+            sub: 'Python • Scikit-Learn • Neural Nets',
+            c1: '#311042',
+            c2: '#a855f7',
+            badge: 'AI & DATA SCIENCE',
+            w: 1.18, h: 0.22, d: 1.48, rot: 0.12
+          },
+          {
+            title: 'LARAVEL ARCHITECT',
+            sub: 'Enterprise PHP & Cloud Microservices',
+            c1: '#0f172a',
+            c2: '#38bdf8',
+            badge: 'FULL-STACK SYSTEMS',
+            w: 1.12, h: 0.2, d: 1.42, rot: -0.08
+          },
+          {
+            title: 'CLEAN ALGORITHMS',
+            sub: '3D WebGL • Design Patterns',
+            c1: '#064e3b',
+            c2: '#10b981',
+            badge: 'CORE ENGINEERING',
+            w: 1.05, h: 0.18, d: 1.34, rot: 0.22
+          }
+        ];
+
+        const pagesMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.6 });
+
+        let currentY = 0.04;
+        booksData.forEach((b) => {
+          const coverTex = TextureFactory.createBookCover(b.title, b.sub, b.c1, b.c2, b.badge);
+          const coverMat = new THREE.MeshStandardMaterial({ map: coverTex, roughness: 0.4 });
+          const bookMesh = new THREE.Mesh(
+            new THREE.BoxGeometry(b.w, b.h, b.d),
+            [pagesMat, coverMat, coverMat, coverMat, pagesMat, pagesMat]
+          );
+          bookMesh.position.set(0, currentY + b.h / 2, 0);
+          bookMesh.rotation.y = b.rot;
+          bookMesh.castShadow = true;
+          bookMesh.receiveShadow = true;
+          group.add(bookMesh);
+          currentY += b.h;
+        });
+
+        // المكعب العصبي الهولوغرامي العائم فوق الكتب (Levitating AI Neural Holo-Cube)
+        holoCubeGroup = new THREE.Group();
+        holoCubeGroup.position.set(0, currentY + 0.62, 0);
+        group.add(holoCubeGroup);
+
+        const outerWire = new THREE.Mesh(
+          new THREE.OctahedronGeometry(0.38, 0),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8, wireframe: true })
+        );
+        holoCubeGroup.add(outerWire);
+
+        const innerCore = new THREE.Mesh(
+          new THREE.IcosahedronGeometry(0.2, 0),
+          new THREE.MeshStandardMaterial({
+            color: 0xa855f7,
+            emissive: 0x9333ea,
+            emissiveIntensity: 1.2,
+            roughness: 0.15,
+            metalness: 0.8
+          })
+        );
+        holoCubeGroup.add(innerCore);
+
+        registerInteractiveMeshes(group, 'skills');
+      }
+
+      /* ---------------------------------------------------------------------
+         المحطة 3 (experience): حافظة السيرة الذاتية الرسمية والتابلت والقلم الفاخر
+         --------------------------------------------------------------------- */
+      function buildStation3Experience() {
+        const group = createStationContainer('experience', 2.25, 0.72, 1.28);
+        group.rotation.y = -0.18;
+
+        // حافظة جلدية تنفيذية
+        const folderMesh = new THREE.Mesh(
+          new THREE.BoxGeometry(1.38, 0.06, 1.78),
+          new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.5, metalness: 0.2 })
+        );
+        folderMesh.position.y = 0.04;
+        folderMesh.castShadow = true;
+        folderMesh.receiveShadow = true;
+        group.add(folderMesh);
+
+        // ورقة السيرة الذاتية الموثقة مع QR Code
+        resumeMeshRef = new THREE.Mesh(
+          new THREE.PlaneGeometry(1.22, 1.62),
+          new THREE.MeshBasicMaterial({ map: TextureFactory.createResumeDocument(portfolioProfile) })
+        );
+        resumeMeshRef.rotation.x = -Math.PI / 2;
+        resumeMeshRef.position.set(0, 0.075, 0);
+        group.add(resumeMeshRef);
+
+        // القلم المعدني الفاخر بجانب الوثيقة
+        const penGroup = new THREE.Group();
+        penGroup.position.set(0.52, 0.11, 0.15);
+        penGroup.rotation.y = 0.35;
+        group.add(penGroup);
+
+        const penBody = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.032, 0.028, 0.95, 16),
+          new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.85, roughness: 0.2 })
+        );
+        penBody.rotation.x = Math.PI / 2;
+        penBody.castShadow = true;
+        penGroup.add(penBody);
+
+        const penGoldTip = new THREE.Mesh(
+          new THREE.ConeGeometry(0.032, 0.14, 16),
+          new THREE.MeshStandardMaterial({ color: 0xf59e0b, metalness: 0.9, roughness: 0.15 })
+        );
+        penGoldTip.rotation.x = Math.PI / 2;
+        penGoldTip.position.z = 0.54;
+        penGroup.add(penGoldTip);
+
+        registerInteractiveMeshes(group, 'experience');
+      }
+
+      /* ---------------------------------------------------------------------
+         المحطة 4 (about): كوب القهوة الساخن مع البخار المتحرك + النبتة + مصباح المكتب
+         --------------------------------------------------------------------- */
+      function buildStation4About() {
+        const group = createStationContainer('about', 3.45, -0.45, 1.35);
+
+        // 1. قاعدة الفلين وكوب القهوة البرمجي (<DEV/>)
+        const coaster = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.32, 0.32, 0.03, 24),
+          new THREE.MeshStandardMaterial({ color: 0xb45309, roughness: 0.85 })
+        );
+        coaster.position.set(-0.48, 0.02, 0.35);
+        group.add(coaster);
+
+        const mugGroup = new THREE.Group();
+        mugGroup.position.set(-0.48, 0.26, 0.35);
+        mugGroup.rotation.y = -0.6;
+        group.add(mugGroup);
+
+        const mugBody = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.24, 0.21, 0.46, 28),
+          new THREE.MeshStandardMaterial({ map: TextureFactory.createMugWrap(), roughness: 0.25 })
+        );
+        mugBody.castShadow = true;
+        mugGroup.add(mugBody);
+
+        // القهوة الداكنة داخل الكوب
+        const coffeeSurface = new THREE.Mesh(
+          new THREE.CircleGeometry(0.21, 24),
+          new THREE.MeshStandardMaterial({ color: 0x271206, roughness: 0.15 })
+        );
+        coffeeSurface.rotation.x = -Math.PI / 2;
+        coffeeSurface.position.y = 0.21;
+        mugGroup.add(coffeeSurface);
+
+        // مقبض الكوب
+        const handle = new THREE.Mesh(
+          new THREE.TorusGeometry(0.13, 0.032, 12, 24, Math.PI),
+          new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.3 })
+        );
+        handle.rotation.z = -Math.PI / 2;
+        handle.position.set(0.23, 0, 0);
+        mugGroup.add(handle);
+
+        // جزيئات البخار المتصاعدة من كوب القهوة
+        const steamMat = new THREE.MeshBasicMaterial({
+          color: 0xffffff,
+          transparent: true,
+          opacity: 0.38
+        });
+        for (let s = 0; s < 6; s++) {
+          const puff = new THREE.Mesh(new THREE.SphereGeometry(0.055 + s * 0.01, 10, 10), steamMat.clone());
+          puff.position.set(-0.48, 0.55 + s * 0.14, 0.35);
+          puff.userData = {
+            baseY: 0.52,
+            phase: s * 1.05
+          };
+          group.add(puff);
+          steamParticles.push(puff);
+        }
+
+        // 2. نبتة المكتب الخضراء الطبيعية في أصيص فخاري
+        const plantGroup = new THREE.Group();
+        plantGroup.position.set(0.38, 0, 0.25);
+        group.add(plantGroup);
+
+        const pot = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.32, 0.22, 0.48, 20),
+          new THREE.MeshStandardMaterial({ color: 0xc2410c, roughness: 0.7 })
+        );
+        pot.position.y = 0.24;
+        pot.castShadow = true;
+        plantGroup.add(pot);
+
+        const leafMat = new THREE.MeshStandardMaterial({ color: 0x10b981, roughness: 0.45 });
+        for (let l = 0; l < 7; l++) {
+          const angle = (l / 7) * Math.PI * 2;
+          const leaf = new THREE.Mesh(new THREE.SphereGeometry(0.19, 12, 10), leafMat);
+          leaf.scale.set(0.65, 1.65, 0.3);
+          leaf.position.set(Math.cos(angle) * 0.16, 0.62 + (l % 2) * 0.12, Math.sin(angle) * 0.16);
+          leaf.rotation.z = Math.cos(angle) * 0.38;
+          leaf.rotation.x = Math.sin(angle) * 0.38;
+          leaf.castShadow = true;
+          plantGroup.add(leaf);
+        }
+
+        // 3. مصباح المكتب المعماري المفصلي (Architect Desk Lamp)
+        const lampGroup = new THREE.Group();
+        lampGroup.position.set(0.25, 0, -0.45);
+        group.add(lampGroup);
+
+        const lampMetal = new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.8, roughness: 0.25 });
+        const lampBase = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.36, 0.08, 24), lampMetal);
+        lampBase.position.y = 0.04;
+        lampGroup.add(lampBase);
+
+        const lowerArm = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.15, 12), lampMetal);
+        lowerArm.position.set(0.1, 0.58, 0);
+        lowerArm.rotation.z = -0.22;
+        lampGroup.add(lowerArm);
+
+        const upperArm = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.05, 12), lampMetal);
+        upperArm.position.set(-0.15, 1.42, 0.05);
+        upperArm.rotation.z = 0.52;
+        lampGroup.add(upperArm);
+
+        const lampHead = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.42, 24, 1, true), lampMetal);
+        lampHead.position.set(-0.52, 1.72, 0.1);
+        lampHead.rotation.z = 0.55;
+        lampGroup.add(lampHead);
+
+        lampBulbMesh = new THREE.Mesh(
+          new THREE.SphereGeometry(0.11, 16, 16),
+          new THREE.MeshStandardMaterial({
+            color: 0xfffbeb,
+            emissive: 0xf59e0b,
+            emissiveIntensity: 2.0
+          })
+        );
+        lampBulbMesh.position.set(-0.56, 1.64, 0.1);
+        lampGroup.add(lampBulbMesh);
+
+        registerInteractiveMeshes(group, 'about');
+      }
+
+      /* ---------------------------------------------------------------------
+         المحطة 5 (contact): الكيبورد الميكانيكي RGB + قاعدة الشحن اللاسلكي والهاتف الذكي
+         --------------------------------------------------------------------- */
+      function buildStation5Contact() {
+        const group = createStationContainer('contact', -0.15, 1.05, 1.25);
+
+        // 1. لوحة المفاتيح الميكانيكية المضيئة (75% Custom RGB Keyboard)
+        const kbMesh = new THREE.Mesh(
+          new THREE.BoxGeometry(1.52, 0.09, 0.62),
+          new THREE.MeshStandardMaterial({
+            map: TextureFactory.createMechanicalKeyboard(),
+            roughness: 0.35,
+            metalness: 0.25
+          })
+        );
+        kbMesh.position.set(-0.28, 0.06, 0);
+        kbMesh.rotation.x = 0.06;
+        kbMesh.castShadow = true;
+        group.add(kbMesh);
+
+        // الماوس اللاسلكي الاحترافي
+        const mouseMesh = new THREE.Mesh(
+          new THREE.BoxGeometry(0.28, 0.09, 0.46),
+          new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.3, metalness: 0.4 })
+        );
+        mouseMesh.position.set(0.75, 0.055, 0.04);
+        mouseMesh.castShadow = true;
+        group.add(mouseMesh);
+
+        // 2. الهاتف الذكي على حامل الشحن اللاسلكي المائل (Smart Comms Hub)
+        const dockGroup = new THREE.Group();
+        dockGroup.position.set(1.22, 0.04, -0.15);
+        dockGroup.rotation.y = -0.35;
+        group.add(dockGroup);
+
+        const dockStand = new THREE.Mesh(
+          new THREE.BoxGeometry(0.46, 0.48, 0.36),
+          new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.7, roughness: 0.3 })
+        );
+        dockStand.position.y = 0.22;
+        dockStand.rotation.x = -0.35;
+        dockGroup.add(dockStand);
+
+        const phoneBody = new THREE.Mesh(
+          new THREE.BoxGeometry(0.42, 0.82, 0.05),
+          new THREE.MeshStandardMaterial({ color: 0x090d16, metalness: 0.8, roughness: 0.2 })
+        );
+        phoneBody.position.set(0, 0.38, 0.11);
+        phoneBody.rotation.x = -0.35;
+        phoneBody.castShadow = true;
+        dockGroup.add(phoneBody);
+
+        const phoneScreen = new THREE.Mesh(
+          new THREE.PlaneGeometry(0.38, 0.76),
+          new THREE.MeshBasicMaterial({ map: TextureFactory.createSmartphoneScreen() })
+        );
+        phoneScreen.position.set(0, 0.38, 0.138);
+        phoneScreen.rotation.x = -0.35;
+        dockGroup.add(phoneScreen);
+
+        registerInteractiveMeshes(group, 'contact');
+      }
+
+      /* ---------------------------------------------------------------------
+         تاسعاً: إنشاء وتحديث لافتات النقاط الساخنة ثنائية الأبعاد (2D Projected Hotspots)
+         --------------------------------------------------------------------- */
+      function create2DHotspots() {
+        hotspotsLayer.innerHTML = '';
+
+        STATIONS_ORDER.forEach((stationId) => {
+          const cfg = STATIONS_CONFIG[stationId];
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'hotspot-pill';
+          btn.setAttribute('data-hotspot-id', stationId);
+          btn.innerHTML = `
+            <span class="hotspot-dot" style="background:${cfg.color}; color:${cfg.color}"></span>
+            <span>${cfg.shortLabel}</span>
+            <span class="font-mono text-[10px] opacity-75">#${cfg.number}</span>
+          `;
+
+          btn.addEventListener('mouseenter', () => {
+            setHoveredStation(stationId);
+          });
+          btn.addEventListener('mouseleave', () => {
+            setHoveredStation(null);
+          });
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            focusOnStation(stationId);
+          });
+
+          hotspotsLayer.appendChild(btn);
+          hotspotElements[stationId] = btn;
+        });
+      }
+
+      const projVector = new THREE.Vector3();
+
+      function update2DHotspots() {
+        if (!camera) return;
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+
+        STATIONS_ORDER.forEach((stationId) => {
+          const cfg = STATIONS_CONFIG[stationId];
+          const el = hotspotElements[stationId];
+          if (!el) return;
+
+          projVector.set(cfg.hotspotOffset.x, cfg.hotspotOffset.y, cfg.hotspotOffset.z);
+          projVector.project(camera);
+
+          if (projVector.z < 1) {
+            const x = (projVector.x * 0.5 + 0.5) * w;
+            const y = (-(projVector.y * 0.5) + 0.5) * h;
+            const isActive = appState.activeStation === stationId || appState.hoveredStation === stationId;
+            el.classList.toggle('is-active', isActive);
+            el.style.transform = `translate(-50%, -100%) translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${isActive ? 1.08 : 1})`;
+            el.style.opacity = '1';
+          } else {
+            el.style.opacity = '0';
+          }
+        });
+      }
+
+      /* ---------------------------------------------------------------------
+         عاشراً: نظام Raycasting والتفاعل بالماوس واللمس + تحريك الكاميرا عبر GSAP
+         --------------------------------------------------------------------- */
+      const raycaster = new THREE.Raycaster();
+      const pointerNDC = new THREE.Vector2();
+      let pointerDownCoords = { x: 0, y: 0 };
+
+      function setHoveredStation(stationId) {
+        if (appState.hoveredStation === stationId) return;
+        appState.hoveredStation = stationId;
+
+        const statusTextEl = document.getElementById('hover-status-text');
+
+        if (stationId) {
+          sfx.playHover();
+          document.body.style.cursor = 'pointer';
+          const cfg = STATIONS_CONFIG[stationId];
+          statusTextEl.textContent = `انقر لفتح محطة [${cfg.title}] والانتقال بالكاميرا`;
+        } else {
+          document.body.style.cursor = 'default';
+          statusTextEl.textContent = 'مرّر المؤشر فوق أغراض المكتب لاستكشاف المحطات التفاعلية';
+        }
+
+        // رفع المحطة قليلاً للأعلى وتوهج حلقتها الضوئية
+        STATIONS_ORDER.forEach((id) => {
+          const grp = stationGroups[id];
+          const ring = stationBaseRings[id];
+          if (!grp || !ring) return;
+
+          const isTarget = id === stationId || id === appState.activeStation;
+          gsap.to(grp.position, {
+            y: isTarget ? DESK_Y + 0.14 : DESK_Y,
+            duration: 0.35,
+            ease: 'power2.out'
+          });
+          gsap.to(ring.material, {
+            opacity: isTarget ? 0.85 : 0.22,
+            duration: 0.3
+          });
+        });
+      }
+
+      function focusOnStation(stationId) {
+        const cfg = STATIONS_CONFIG[stationId];
+        if (!cfg) return;
+
+        sfx.playClick();
+        appState.activeStation = stationId;
+
+        // تحديث أزرار شريط التنقل العلوي
+        document.querySelectorAll('.nav-station-btn').forEach((btn) => {
+          const navId = btn.getAttribute('data-station-nav');
+          const active = navId === stationId;
+          btn.classList.toggle('is-active', active);
+          btn.classList.toggle('bg-sky-500/25', active);
+          btn.classList.toggle('border-sky-400/50', active);
+        });
+
+        // تحريك الكاميرا ونقطة ارتكاز OrbitControls بنعومة فائقة عبر GSAP
+        gsap.to(camera.position, {
+          x: cfg.camPos.x,
+          y: cfg.camPos.y,
+          z: cfg.camPos.z,
+          duration: 1.35,
+          ease: 'power3.inOut'
+        });
+
+        gsap.to(controls.target, {
+          x: cfg.camTarget.x,
+          y: cfg.camTarget.y,
+          z: cfg.camTarget.z,
+          duration: 1.35,
+          ease: 'power3.inOut'
+        });
+
+        renderStationDrawer(stationId);
+      }
+
+      function resetToOverview() {
+        sfx.playWhoosh();
+        appState.activeStation = null;
+
+        document.querySelectorAll('.nav-station-btn').forEach((btn) => {
+          const active = btn.getAttribute('data-station-nav') === 'overview';
+          btn.classList.toggle('is-active', active);
+          btn.classList.toggle('bg-sky-500/25', active);
+          btn.classList.toggle('border-sky-400/50', active);
+        });
+
+        const drawer = document.getElementById('station-drawer');
+        drawer.classList.remove('drawer-open');
+        drawer.classList.add('drawer-closed');
+
+        gsap.to(camera.position, {
+          x: OVERVIEW_CAMERA.pos.x,
+          y: OVERVIEW_CAMERA.pos.y,
+          z: OVERVIEW_CAMERA.pos.z,
+          duration: 1.35,
+          ease: 'power3.inOut'
+        });
+
+        gsap.to(controls.target, {
+          x: OVERVIEW_CAMERA.target.x,
+          y: OVERVIEW_CAMERA.target.y,
+          z: OVERVIEW_CAMERA.target.z,
+          duration: 1.35,
+          ease: 'power3.inOut'
+        });
+
+        setHoveredStation(null);
+      }
+
+      /* ---------------------------------------------------------------------
+         حادي عشر: توليد المحتوى العربي الغني لكل محطة داخل اللوحة الجانبية
+         --------------------------------------------------------------------- */
+      function renderStationDrawer(stationId) {
+        const cfg = STATIONS_CONFIG[stationId];
+        const drawer = document.getElementById('station-drawer');
+        const iconBadge = document.getElementById('drawer-icon-badge');
+        const eyebrow = document.getElementById('drawer-eyebrow');
+        const title = document.getElementById('drawer-title');
+        const body = document.getElementById('drawer-body');
+        const stepIndicator = document.getElementById('drawer-step-indicator');
+
+        iconBadge.textContent = cfg.badgeIcon;
+        eyebrow.textContent = cfg.code;
+        title.textContent = cfg.title;
+
+        const idx = STATIONS_ORDER.indexOf(stationId);
+        stepIndicator.textContent = `${idx + 1} / ${STATIONS_ORDER.length}`;
+
+        if (stationId === 'projects') {
+          body.innerHTML = `
+            <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-400/30">
+              <p class="text-xs text-sky-200 leading-relaxed">
+                تعرض شاشة الألتراوايد واللابتوب أمامك مشاريع حقيقية تجمع بين هندسة الواجهات الخلفية <strong>Laravel</strong>، خوارزميات <strong>Python Machine Learning</strong>، والبيئات ثلاثية الأبعاد <strong>Three.js</strong>.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <!-- مشروع 1 -->
+              <div class="p-4 rounded-2xl bg-slate-950/70 border border-white/10 hover:border-sky-400/50 transition">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-500/20 text-sky-300 border border-sky-400/30">Laravel + Three.js + AI</span>
+                  <span class="font-mono text-xs text-emerald-400">★ Featured System</span>
+                </div>
+                <h4 class="text-base font-extrabold text-white mb-1">منصة NEXORA للمراكز التجارية والتجارة الإلكترونية ثلاثية الأبعاد</h4>
+                <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                  منصة متكاملة متعددة المتاجر (Multi-Vendor Mall E-Commerce) تتضمن خريطة ثلاثية الأبعاد تفاعلية للتوجيه المكاني داخل المول، مع محرك توصيات ذكي لتحليل سلوك المتسوقين.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Laravel 10</span>
+                  <span class="px-2 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Three.js WebGL</span>
+                  <span class="px-2 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">MySQL &amp; Redis</span>
+                </div>
+              </div>
+
+              <!-- مشروع 2 -->
+              <div class="p-4 rounded-2xl bg-slate-950/70 border border-white/10 hover:border-purple-400/50 transition">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-purple-500/20 text-purple-300 border border-purple-400/30">Python &amp; Scikit-Learn</span>
+                  <span class="font-mono text-xs text-purple-300">98.4% Accuracy</span>
+                </div>
+                <h4 class="text-base font-extrabold text-white mb-1">محرك الذكاء الاصطناعي للتنبؤ بالطلب وكشف الشذوذ</h4>
+                <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                  نظام تعلم آلة متكامل مبني بلغة Python ومكتبة Scikit-Learn و Pandas لتصنيف البيانات الضخمة والتنبؤ بالمبيعات اللحظية وربطها عبر REST API مع الأنظمة السحابية.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Python 3.11</span>
+                  <span class="px-2 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">Scikit-Learn</span>
+                  <span class="px-2 py-0.5 rounded-md bg-white/5 text-[11px] font-mono text-slate-300">FastAPI Bridge</span>
+                </div>
+              </div>
+
+              <!-- مشروع 3 -->
+              <div class="p-4 rounded-2xl bg-slate-950/70 border border-white/10 hover:border-amber-400/50 transition">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30">WebGL &amp; Procedural Canvas</span>
+                  <span class="font-mono text-xs text-amber-300">60 FPS</span>
+                </div>
+                <h4 class="text-base font-extrabold text-white mb-1">المكتب التفاعلي ثلاثي الأبعاد (Interactive 3D Developer Desk)</h4>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  معرض أعمال تفاعلي مبني بالكامل بدون أي أصول خارجية، حيث يتم توليد جميع المجسمات الهندسية والخامات والمؤثرات الصوتية برمجياً في المتصفح.
+                </p>
+              </div>
+            </div>
+          `;
+        } else if (stationId === 'skills') {
+          body.innerHTML = `
+            <div class="p-4 rounded-2xl bg-purple-500/10 border border-purple-400/30">
+              <p class="text-xs text-purple-200 leading-relaxed">
+                يرمز المكعب العصبي العائم فوق الكتب الهندسية إلى المزج المتناغم بين <strong>هندسة البرمجيات الرصينة</strong> و<strong>خوارزميات الذكاء الاصطناعي وتعلم الآلة</strong>.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-white">تطوير الواجهات الخلفية (Laravel, PHP 8, RESTful APIs)</span>
+                  <span class="font-mono text-sky-400">96%</span>
+                </div>
+                <div class="h-2.5 w-full rounded-full bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-sky-500 to-indigo-500 rounded-full" style="width:96%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-white">تعلم الآلة وعلوم البيانات (Python, Scikit-Learn, Pandas, NumPy)</span>
+                  <span class="font-mono text-purple-400">92%</span>
+                </div>
+                <div class="h-2.5 w-full rounded-full bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full" style="width:92%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-white">الواجهات التفاعلية والرسوميات (Three.js, WebGL, GSAP, Tailwind)</span>
+                  <span class="font-mono text-emerald-400">90%</span>
+                </div>
+                <div class="h-2.5 w-full rounded-full bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-400 rounded-full" style="width:90%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-white">قواعد البيانات وهندسة النظم (MySQL, PostgreSQL, Redis, Docker)</span>
+                  <span class="font-mono text-amber-400">94%</span>
+                </div>
+                <div class="h-2.5 w-full rounded-full bg-slate-800 overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-amber-500 to-orange-500 rounded-full" style="width:94%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5 pt-2">
+              <div class="p-3 rounded-xl bg-slate-950/70 border border-white/10">
+                <span class="text-xs font-extrabold text-sky-400 block mb-1">هندسة النظم</span>
+                <p class="text-[11px] text-slate-300">Clean Architecture, SOLID Principles, MVC, Event-Driven Queues</p>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-950/70 border border-white/10">
+                <span class="text-xs font-extrabold text-purple-400 block mb-1">نماذج الذكاء الاصطناعي</span>
+                <p class="text-[11px] text-slate-300">Classification, Regression, Clustering, Feature Engineering</p>
+              </div>
+            </div>
+          `;
+        } else if (stationId === 'experience') {
+          body.innerHTML = `
+            <div class="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-400/30">
+              <p class="text-xs text-emerald-200 leading-relaxed">
+                مسيرة تجمع بين التأصيل الأكاديمي في الهندسة المعلوماتية والخبرة العملية في بناء منصات الويب المتقدمة والأنظمة الذكية.
+              </p>
+            </div>
+
+            <div class="relative border-r-2 border-emerald-500/40 pr-5 space-y-5 mr-2">
+              <div class="relative">
+                <span class="absolute -right-[27px] top-1 h-3.5 w-3.5 rounded-full bg-emerald-400 ring-4 ring-slate-900"></span>
+                <span class="font-mono text-[11px] text-emerald-400 font-bold">2023 — حتى الآن</span>
+                <h4 class="text-sm font-extrabold text-white mt-0.5">مهندس برمجيات متكامل ومطور ذكاء اصطناعي (Full-Stack &amp; AI)</h4>
+                <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                  تصميم وتطوير أنظمة التجارة الإلكترونية متعددة التجار، لوحات التحكم التحليلية، ودمج نماذج تعلم الآلة مع تطبيقات Laravel وواجهات الويب ثلاثية الأبعاد.
+                </p>
+              </div>
+
+              <div class="relative">
+                <span class="absolute -right-[27px] top-1 h-3.5 w-3.5 rounded-full bg-sky-400 ring-4 ring-slate-900"></span>
+                <span class="font-mono text-[11px] text-sky-400 font-bold">2021 — 2023</span>
+                <h4 class="text-sm font-extrabold text-white mt-0.5">مطور تطبيقات ويب وقواعد بيانات (Backend &amp; Frontend Developer)</h4>
+                <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                  بناء واجهات برمجية RESTful عالية الأداء، تحسين استعلامات قواعد البيانات، وتصميم تجارب مستخدم عصرية متجاوبة.
+                </p>
+              </div>
+
+              <div class="relative">
+                <span class="absolute -right-[27px] top-1 h-3.5 w-3.5 rounded-full bg-amber-400 ring-4 ring-slate-900"></span>
+                <span class="font-mono text-[11px] text-amber-400 font-bold">التحصيل الأكاديمي</span>
+                <h4 class="text-sm font-extrabold text-white mt-0.5">إجازة في الهندسة المعلوماتية — تخصص هندسة البرمجيات والذكاء الاصطناعي</h4>
+                <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                  دراسة معمقة للخوارزميات، بنى المعطيات، الشبكات العصبونية، هندسة البرمجيات، وأمن المعلومات.
+                </p>
+              </div>
+            </div>
+          `;
+        } else if (stationId === 'about') {
+          body.innerHTML = `
+            <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-400/30">
+              <h4 class="text-sm font-extrabold text-amber-300 mb-1">${portfolioProfile.name}</h4>
+              <p class="text-xs text-slate-200 leading-relaxed">${portfolioProfile.bio}</p>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 rounded-2xl bg-slate-950/70 border border-white/10">
+                <h5 class="text-xs font-extrabold text-sky-400 mb-1">✦ فلسفتي في هندسة البرمجيات</h5>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  أؤمن بأن البرمجيات الاستثنائية تجمع بين <strong>نظافة المعمارية البرمجية في الخلفية (Clean Backend)</strong> و<strong>جمال التجربة التفاعلية في الواجهة الأمامية</strong>. كل سطر كود هو فرصة لابتكار حل ذكي وسريع.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-950/70 border border-white/10">
+                <h5 class="text-xs font-extrabold text-amber-400 mb-1">☕ طقوس العمل على هذا المكتب</h5>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  يبدأ اليوم بكوب قهوة مختصة ساخن، تخطيط معماري للبنية البرمجية، ثم كتابة أكواد نظيفة قابلة للتوسع مع اختبار مستمر للأداء.
+                </p>
+              </div>
+            </div>
+
+            <button type="button" id="btn-drawer-customize" class="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-bold text-amber-300 transition">
+              ✎ تعديل الاسم والنبذة الشخصية في المشهد ثلاثي الأبعاد
+            </button>
+          `;
+          setTimeout(() => {
+            const btn = document.getElementById('btn-drawer-customize');
+            if (btn) btn.addEventListener('click', openCustomizerModal);
+          }, 20);
+        } else if (stationId === 'contact') {
+          body.innerHTML = `
+            <div class="p-4 rounded-2xl bg-pink-500/10 border border-pink-400/30">
+              <p class="text-xs text-pink-200 leading-relaxed">
+                هل لديك مشروع طموح، منصة تجارة إلكترونية، أو نظام ذكاء اصطناعي ترغب في بنائه؟ يسعدني التواصل معك مباشرة.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-2.5 text-xs">
+              <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/80 border border-white/10">
+                <span class="text-slate-400">البريد الإلكتروني:</span>
+                <span class="font-mono text-sky-300 font-bold">${portfolioProfile.email}</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/80 border border-white/10">
+                <span class="text-slate-400">الموقع والتوافر:</span>
+                <span class="text-emerald-400 font-bold">متاح للعمل الحر والعقود عن بُعد</span>
+              </div>
+            </div>
+
+            <form id="contact-station-form" class="space-y-3 pt-2">
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">الاسم الكامل:</label>
+                <input type="text" required placeholder="أدخل اسمك الكريم..." class="w-full rounded-xl bg-slate-950 border border-white/15 px-3.5 py-2 text-xs text-white focus:border-pink-400 focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">البريد الإلكتروني:</label>
+                <input type="email" required placeholder="name@company.com" class="w-full rounded-xl bg-slate-950 border border-white/15 px-3.5 py-2 text-xs text-white focus:border-pink-400 focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-300 mb-1">تفاصيل المشروع أو الرسالة:</label>
+                <textarea rows="3" required placeholder="أخبرني عن فكرة مشروعك..." class="w-full rounded-xl bg-slate-950 border border-white/15 px-3.5 py-2 text-xs text-white focus:border-pink-400 focus:outline-none"></textarea>
+              </div>
+              <button type="submit" class="w-full py-2.5 px-5 rounded-xl bg-gradient-to-r from-pink-500 to-indigo-600 hover:from-pink-400 hover:to-indigo-500 text-xs font-extrabold text-white shadow-lg shadow-pink-500/25 transition">
+                إرسال الرسالة مباشرة 🚀
+              </button>
+            </form>
+          `;
+
+          setTimeout(() => {
+            const form = document.getElementById('contact-station-form');
+            if (form) {
+              form.addEventListener('submit', (ev) => {
+                ev.preventDefault();
+                sfx.playSuccess();
+                showToast('تم إرسال رسالتك بنجاح! سأتواصل معك قريباً.');
+                form.reset();
+              });
+            }
+          }, 20);
+        }
+
+        drawer.classList.remove('drawer-closed');
+        drawer.classList.add('drawer-open');
+      }
+
+      /* ---------------------------------------------------------------------
+         ثاني عشر: نافذة تخصيص الهوية وتحديث خامات 3D الفوري
+         --------------------------------------------------------------------- */
+      const customizerModal = document.getElementById('customizer-modal');
+
+      function openCustomizerModal() {
+        sfx.playClick();
+        document.getElementById('input-owner-name').value = portfolioProfile.name;
+        document.getElementById('input-owner-role').value = portfolioProfile.role;
+        document.getElementById('input-owner-bio').value = portfolioProfile.bio;
+        customizerModal.classList.remove('hidden');
+        customizerModal.classList.add('flex');
+      }
+
+      function closeCustomizerModal() {
+        customizerModal.classList.add('hidden');
+        customizerModal.classList.remove('flex');
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast-notification');
+        document.getElementById('toast-text').textContent = msg;
+        toast.classList.remove('opacity-0', '-translate-y-4');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', '-translate-y-4');
+        }, 3200);
+      }
+
+      /* ---------------------------------------------------------------------
+         ثالث عشر: ربط الأحداث والمدخلات (Event Listeners)
+         --------------------------------------------------------------------- */
+      function initEvents() {
+        // تتبع حركة المؤشر فوق المشهد ثلاثي الأبعاد
+        window.addEventListener('pointermove', (e) => {
+          // تجاهل Raycast إذا كان المؤشر فوق عناصر الواجهة 2D
+          if (e.target !== renderer.domElement) return;
+
+          pointerNDC.x = (e.clientX / window.innerWidth) * 2 - 1;
+          pointerNDC.y = -(e.clientY / window.innerHeight) * 2 + 1;
+
+          raycaster.setFromCamera(pointerNDC, camera);
+          const intersects = raycaster.intersectObjects(raycastTargets, false);
+
+          if (intersects.length > 0) {
+            const hitStation = intersects[0].object.userData.stationId;
+            if (hitStation) {
+              setHoveredStation(hitStation);
+              return;
+            }
+          }
+          setHoveredStation(null);
+        });
+
+        renderer.domElement.addEventListener('pointerdown', (e) => {
+          pointerDownCoords.x = e.clientX;
+          pointerDownCoords.y = e.clientY;
+        });
+
+        renderer.domElement.addEventListener('pointerup', (e) => {
+          const dist = Math.hypot(e.clientX - pointerDownCoords.x, e.clientY - pointerDownCoords.y);
+          if (dist < 6) {
+            pointerNDC.x = (e.clientX / window.innerWidth) * 2 - 1;
+            pointerNDC.y = -(e.clientY / window.innerHeight) * 2 + 1;
+            raycaster.setFromCamera(pointerNDC, camera);
+            const intersects = raycaster.intersectObjects(raycastTargets, false);
+            if (intersects.length > 0) {
+              const stationId = intersects[0].object.userData.stationId;
+              if (stationId) {
+                focusOnStation(stationId);
+              }
+            }
+          }
+        });
+
+        // أزرار شريط التنقل العلوي
+        document.querySelectorAll('.nav-station-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = btn.getAttribute('data-station-nav');
+            if (target === 'overview') {
+              resetToOverview();
+            } else {
+              focusOnStation(target);
+            }
+          });
+        });
+
+        // أزرار اللوحة الجانبية
+        document.getElementById('btn-drawer-close').addEventListener('click', () => {
+          sfx.playClick();
+          const drawer = document.getElementById('station-drawer');
+          drawer.classList.remove('drawer-open');
+          drawer.classList.add('drawer-closed');
+        });
+
+        document.getElementById('btn-drawer-overview').addEventListener('click', resetToOverview);
+
+        document.getElementById('btn-prev-station').addEventListener('click', () => {
+          const currentIdx = STATIONS_ORDER.indexOf(appState.activeStation || 'projects');
+          const prevIdx = (currentIdx - 1 + STATIONS_ORDER.length) % STATIONS_ORDER.length;
+          focusOnStation(STATIONS_ORDER[prevIdx]);
+        });
+
+        document.getElementById('btn-next-station').addEventListener('click', () => {
+          const currentIdx = STATIONS_ORDER.indexOf(appState.activeStation || 'projects');
+          const nextIdx = (currentIdx + 1) % STATIONS_ORDER.length;
+          focusOnStation(STATIONS_ORDER[nextIdx]);
+        });
+
+        // تبديل الوضع النهاري / الليلي
+        document.getElementById('btn-toggle-lighting').addEventListener('click', toggleDayNightMode);
+
+        // تبديل الصوت
+        document.getElementById('btn-toggle-sound').addEventListener('click', () => {
+          sfx.enabled = !sfx.enabled;
+          document.getElementById('sound-icon').textContent = sfx.enabled ? '🔊' : '🔇';
+          if (sfx.enabled) sfx.playClick();
+        });
+
+        // نافذة التخصيص الفوري
+        document.getElementById('btn-open-customizer').addEventListener('click', openCustomizerModal);
+        document.getElementById('btn-close-customizer').addEventListener('click', closeCustomizerModal);
+        document.getElementById('btn-cancel-customizer').addEventListener('click', closeCustomizerModal);
+
+        document.getElementById('customizer-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          portfolioProfile.name = document.getElementById('input-owner-name').value.trim();
+          portfolioProfile.role = document.getElementById('input-owner-role').value.trim();
+          portfolioProfile.bio = document.getElementById('input-owner-bio').value.trim();
+
+          // تحديث الهوية في شريط التنقل
+          document.getElementById('ui-owner-name').textContent = portfolioProfile.name;
+          document.getElementById('ui-owner-role').textContent = portfolioProfile.role;
+          document.getElementById('ui-avatar-letter').textContent = portfolioProfile.name.charAt(0) || 'م';
+
+          // إعادة توليد خامة الوثيقة والشهادة الجدارية في المشهد ثلاثي الأبعاد فوراً
+          if (resumeMeshRef) {
+            resumeMeshRef.material.map = TextureFactory.createResumeDocument(portfolioProfile);
+            resumeMeshRef.material.needsUpdate = true;
+          }
+          if (diplomaMeshRef) {
+            diplomaMeshRef.material.map = TextureFactory.createWallDiploma(portfolioProfile);
+            diplomaMeshRef.material.needsUpdate = true;
+          }
+
+          if (appState.activeStation) {
+            renderStationDrawer(appState.activeStation);
+          }
+
+          sfx.playSuccess();
+          closeCustomizerModal();
+          showToast('تم تحديث اسمك وبياناتك على المكتب والشهادة ثلاثية الأبعاد!');
+        });
+
+        // التجاوب مع تغيير حجم الشاشة
+        window.addEventListener('resize', () => {
+          if (!camera || !renderer) return;
+          camera.aspect = window.innerWidth / window.innerHeight;
+          camera.updateProjectionMatrix();
+          renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+      }
+
+      /* ---------------------------------------------------------------------
+         رابع عشر: حلقة التحريك المستمرة (60FPS Animation Loop)
+         --------------------------------------------------------------------- */
+      const clock = new THREE.Clock();
+
+      function animate() {
+        requestAnimationFrame(animate);
+
+        const elapsed = clock.getElapsedTime();
+
+        // 1. دوران وطفو المكعب العصبي الهولوغرامي فوق كتب الذكاء الاصطناعي
+        if (holoCubeGroup) {
+          holoCubeGroup.rotation.y = elapsed * 0.9;
+          holoCubeGroup.rotation.x = Math.sin(elapsed * 1.4) * 0.35;
+          holoCubeGroup.position.y = 1.18 + Math.sin(elapsed * 2.2) * 0.08;
+        }
+
+        // 2. دوران مروحة كرت الشاشة داخل كيس الحاسوب
+        if (gpuFanMesh) {
+          gpuFanMesh.rotation.z = elapsed * 6.5;
+        }
+
+        // 3. تصاعد بخار القهوة الساخنة بشكل انسيابي
+        steamParticles.forEach((puff, idx) => {
+          const cycle = (elapsed * 0.45 + idx * 0.18) % 1;
+          puff.position.y = puff.userData.baseY + cycle * 0.75;
+          puff.position.x = -0.48 + Math.sin(elapsed * 2 + idx) * 0.04;
+          puff.material.opacity = (1 - cycle) * 0.36;
+        });
+
+        // 4. تحديث OrbitControls وإسقاط اللصاقات ثنائية الأبعاد
+        if (controls) controls.update();
+        update2DHotspots();
+
+        renderer.render(scene, camera);
+      }
+
+      window.addEventListener('load', () => {
+        initThreeWorld();
+        initEvents();
+        animate();
+      });
+    })();
+  </script>
+</body>
+</html>

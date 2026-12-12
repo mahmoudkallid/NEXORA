@@ -1,0 +1,7 @@
+@csrf
+<input type="hidden" name="version" value="">
+<div class="preview"><img class="thumb" src="{{ $vendorStore['image'] }}" alt=""><div><small>معاينة المنتج</small><strong data-preview-name>اسم المنتج</strong><b data-preview-price>0 $</b></div></div>
+<div class="fields"><label class="field">اسم المنتج<input name="name" value="{{ old('name') }}" required maxlength="100"></label><label class="field">الفئة<input name="category" value="{{ old('category') }}" required maxlength="60"></label><label class="field">السعر بالدولار<input name="price" value="{{ old('price') }}" required type="number" min="0.01" max="1000000" step=".01"></label><label class="field">الكمية الأساسية<input name="stock" value="{{ old('stock', 0) }}" required type="number" min="0" max="100000" step="1"></label></div>
+<label class="field">الوصف<textarea name="description" maxlength="1500">{{ old('description') }}</textarea></label><label class="field">صورة المنتج<input type="file" name="photo" accept="image/png,image/jpeg,image/webp"></label>
+<label class="field">الألوان (افصل بينها بفاصلة)<input name="colors" value="{{ old('colors') }}" maxlength="250"></label><div id="swatches" class="swatches"></div><label class="field">المقاسات (افصل بينها بفاصلة)<input name="sizes" value="{{ old('sizes') }}" maxlength="250"></label>
+<label class="field">العرض في المتجر<select name="state"><option value="active" @selected(old('state', 'active') === 'active')>نشط</option><option value="paused" @selected(old('state') === 'paused')>متوقف</option></select></label>

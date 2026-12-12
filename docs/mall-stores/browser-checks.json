@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-25",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch",
+  "external_fonts_blocked_in_functional_checks": true,
+  "checks": [
+    "new manager starts with SQL records only, without demo floors or stores",
+    "existing floor form creates a scoped SQL floor and persists after reload",
+    "existing store form saves category, floor, unit and active status to SQL",
+    "duplicate unit rejection remains inside the existing modal without a false success",
+    "approving a pending store checks active floor capacity on the server",
+    "pause frees active capacity and approval updates the SQL state",
+    "floor editing preserves values and saves zero as unspecified capacity",
+    "store edit moves the floor and unit atomically and preserves the selected status",
+    "stale status updates are rejected through real HTTP",
+    "real HTTP mutations require CSRF",
+    "another mall records are absent and direct writes return 404",
+    "floor lists and both edit forms fit desktop and mobile without horizontal overflow",
+    "records survive logout and login without modifying legacy browser demo bytes",
+    "read only permissions hide create/edit/state controls and reject direct writes",
+    "no credentials are stored and no uncaught JavaScript errors occurred"
+  ],
+  "exceptions": []
+}

@@ -1,0 +1,9 @@
+{
+  "model": "onnx-community/opus-mt-ar-en",
+  "runtime": "@huggingface/transformers 3.8.1",
+  "device": "cpu",
+  "dtype": "q8",
+  "sample": "A comfortable cotton shirt fits for daily use.",
+  "license": "CC-BY-4.0",
+  "source": "https://huggingface.co/onnx-community/opus-mt-ar-en"
+}

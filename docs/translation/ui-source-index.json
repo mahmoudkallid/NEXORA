@@ -1,0 +1,7249 @@
+{
+  "معاينة المنتج": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "اسم المنتج": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "الفئة": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "resources/views/front/translations/_form.blade.php",
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "السعر بالدولار": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "الكمية الأساسية": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "الوصف": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "resources/views/front/translations/_form.blade.php",
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "صورة المنتج": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/adapter.js",
+    "public/vendor/manage.js"
+  ],
+  "الألوان": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "افصل بينها بفاصلة": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "المقاسات": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "العرض في المتجر": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/vendor/manage.js"
+  ],
+  "نشط": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php",
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php"
+  ],
+  "متوقف": [
+    "resources/views/user/pages/products/_form.blade.php",
+    "public/admin/reports.js",
+    "public/vendor/manage.js"
+  ],
+  "تأكيد دخول التاجر": [
+    "resources/views/user/pages/vendor/challenge.blade.php"
+  ],
+  "أدخل رمز تطبيق المصادقة الخاص بحساب التاجر أو أحد أكواد استرداده": [
+    "resources/views/user/pages/vendor/challenge.blade.php"
+  ],
+  "رمز تطبيق المصادقة": [
+    "resources/views/user/pages/vendor/challenge.blade.php",
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/dashboard/pages/admin/challenge.blade.php"
+  ],
+  "كود الاسترداد": [
+    "resources/views/user/pages/vendor/challenge.blade.php",
+    "resources/views/dashboard/pages/admin/challenge.blade.php",
+    "resources/views/dashboard/pages/fulfillment/challenge.blade.php"
+  ],
+  "تأكيد الدخول": [
+    "resources/views/user/pages/vendor/challenge.blade.php",
+    "resources/views/front/customer/challenge.blade.php",
+    "resources/views/dashboard/pages/admin/challenge.blade.php"
+  ],
+  "استخدام كود استرداد": [
+    "resources/views/user/pages/vendor/challenge.blade.php",
+    "resources/views/front/customer/challenge.blade.php",
+    "resources/views/dashboard/pages/admin/challenge.blade.php"
+  ],
+  "تفعيل التحقق بخطوتين للتاجر": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "أكواد استرداد التاجر": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "فعّل تطبيق المصادقة قبل دخول لوحة المتجر": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "التحقق بخطوتين اختياري": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "يمكنك تفعيله لحماية حسابك": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "جدّد أكواد الاسترداد واحتفظ بها في مكان خاص": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "التحقق بخطوتين مفعّل": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "يمكنك تجديد أكواد الاسترداد أو تعطيله بكلمة المرور الحالية": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "كلمة المرور الحالية": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "رمز تفعيل تطبيق المصادقة": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "امسح الرمز بتطبيق المصادقة كحساب جديد للتاجر": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "ثم أدخل رمزًا من ست خانات لتأكيد التفعيل": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "تجهيز التفعيل": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "تجديد أكواد الاسترداد": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "تعطيل التحقق بخطوتين": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "أكواد الاسترداد": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "احفظ الأكواد قبل المتابعة": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "كل كود يعمل مرة واحدة عند تعذر الوصول إلى تطبيق المصادقة": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "تنزيل الأكواد": [
+    "resources/views/user/pages/vendor/security.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "متابعة إلى لوحة المتجر": [
+    "resources/views/user/pages/vendor/security.blade.php"
+  ],
+  "تسجيل دخول التاجر": [
+    "resources/views/user/pages/vendor/_login.blade.php"
+  ],
+  "بوابة التجار": [
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "المتجر المرتبط بحسابك": [
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/user/pages/vendor/_login.blade.php"
+  ],
+  "البريد الإلكتروني": [
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "كلمة المرور": [
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "إظهار كلمة المرور": [
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "دخول لوحة المتجر": [
+    "resources/views/user/pages/vendor/_login.blade.php"
+  ],
+  "العودة للرئيسية": [
+    "resources/views/user/pages/vendor/_login.blade.php",
+    "resources/views/layouts/dashboard/admin-security.blade.php",
+    "resources/views/layouts/dashboard/fulfillment-security.blade.php"
+  ],
+  "أدخل بيانات حساب التاجر الذي أنشأته إدارة المول": [
+    "resources/views/user/pages/vendor/_login.blade.php"
+  ],
+  "العودة للوحة": [
+    "resources/views/layouts/dashboard/admin-security.blade.php",
+    "resources/views/layouts/dashboard/fulfillment-security.blade.php",
+    "resources/views/layouts/user/vendor-security.blade.php"
+  ],
+  "بوابة إدارة المول": [
+    "resources/views/layouts/dashboard/admin.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تخطّ إلى المحتوى": [
+    "resources/views/layouts/dashboard/admin.blade.php",
+    "resources/views/layouts/user/vendor.blade.php",
+    "resources/views/layouts/website/customer.blade.php"
+  ],
+  "فعّل": [
+    "resources/views/layouts/dashboard/admin.blade.php",
+    "resources/views/layouts/dashboard/owner.blade.php",
+    "resources/views/layouts/user/vendor.blade.php"
+  ],
+  "لاستخدام لوحة الإدارة": [
+    "resources/views/layouts/dashboard/admin.blade.php"
+  ],
+  "دخول مالك المنصة": [
+    "resources/views/layouts/dashboard/owner-neon.blade.php",
+    "resources/views/dashboard/pages/owner/login.blade.php",
+    "public/owner/app.js"
+  ],
+  "اختر لون اللمبة": [
+    "resources/views/layouts/dashboard/owner-neon.blade.php"
+  ],
+  "تشغيل أو كتم الصوت": [
+    "resources/views/layouts/dashboard/owner-neon.blade.php",
+    "resources/views/layouts/dashboard/owner-neon.blade.php"
+  ],
+  "اسحب الحبل لتشغيل اللمبة": [
+    "resources/views/layouts/dashboard/owner-neon.blade.php"
+  ],
+  "إدارة منصة": [
+    "resources/views/layouts/dashboard/owner.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تخطَّ إلى المحتوى": [
+    "resources/views/layouts/dashboard/owner.blade.php"
+  ],
+  "لتشغيل لوحة المالك": [
+    "resources/views/layouts/dashboard/owner.blade.php"
+  ],
+  "مساحة التاجر": [
+    "resources/views/layouts/user/vendor.blade.php",
+    "public/vendor/app.js"
+  ],
+  "لاستخدام لوحة التاجر": [
+    "resources/views/layouts/user/vendor.blade.php"
+  ],
+  "تسجيل الدخول وإنشاء حساب": [
+    "resources/views/layouts/website/customer-auth.blade.php"
+  ],
+  "الرئيسية": [
+    "resources/views/layouts/website/customer-auth.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "العودة إلى مول الحمرا": [
+    "resources/views/layouts/website/customer-auth.blade.php",
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php"
+  ],
+  "حساب": [
+    "resources/views/layouts/website/customer-auth.blade.php",
+    "public/customer/account.js"
+  ],
+  "تسجيل دخول آمن إلى حسابك": [
+    "resources/views/layouts/website/customer-auth.blade.php"
+  ],
+  "لاستخدام نماذج الحساب": [
+    "resources/views/layouts/website/customer-auth.blade.php"
+  ],
+  "تنقل الزبون": [
+    "resources/views/layouts/website/customer.blade.php"
+  ],
+  "سلة التسوق": [
+    "resources/views/layouts/website/customer.blade.php",
+    "resources/views/front/customer/cart.blade.php",
+    "resources/views/front/customer/cart.blade.php"
+  ],
+  "طلباتي": [
+    "resources/views/layouts/website/customer.blade.php",
+    "resources/views/front/customer/orders.blade.php",
+    "resources/views/front/customer/orders.blade.php"
+  ],
+  "حسابي": [
+    "resources/views/layouts/website/customer.blade.php",
+    "resources/views/front/customer/account.blade.php",
+    "resources/views/front/customer/account.blade.php"
+  ],
+  "دليل المولات": [
+    "resources/views/layouts/website/customer.blade.php",
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php",
+    "public/store-experience/js/ui.js"
+  ],
+  "مساحة الزبون": [
+    "resources/views/layouts/website/customer.blade.php"
+  ],
+  "لاستخدام نماذج الحساب والتسوق": [
+    "resources/views/layouts/website/customer.blade.php"
+  ],
+  "متاجر المولات": [
+    "resources/views/layouts/website/customer.blade.php"
+  ],
+  "دليل المتاجر": [
+    "resources/views/layouts/website/customer.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "public/store-experience/js/ui.js"
+  ],
+  "أكثر من مجرد مول": [
+    "resources/views/layouts/website/front.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "استكشف صفحة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "في الدانا ضمن": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "دليل متاجر تجريبي": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تصنيفات": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "عروض وخريطة المول التفاعلية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "الدانا": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall-data.js"
+  ],
+  "وجهات وتجارب تجمعنا": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "العودة إلى": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "فتح قائمة التنقل": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall.js",
+    "public/mall/mall.js"
+  ],
+  "التنقل في صفحة المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "عن المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "المتاجر": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/search.blade.php"
+  ],
+  "الخريطة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "العروض": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "public/vendor/app.js"
+  ],
+  "خطّط لزيارتك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "إيقاف المؤثرات الحركية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تهدئة حركة الصفحة": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall-effects.js"
+  ],
+  "الحركة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "مفعّلة": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall-effects.js"
+  ],
+  "مسار الصفحة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "المولات": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وجهتك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "أقرب إليك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "كل وجهاتك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "في": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تفاصيل تحبّها": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ومتاجر تكتشفها": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ولحظات تشاركها": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ابدأ جولتك من هنا": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ودع التجربة تأخذك أبعد": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "استكشف المتاجر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "خريطة المول": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف متاجر المول ومنتجاته عبر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "صورة توضيحية لمجمع تجاري عند الغروب": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "صورة توضيحية": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "هنا": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تبدأ حكايتك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تسوّق": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اكتشف": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "استمتع": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "عالم ينتظرك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "خطوتك الأولى": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اكتشف المكان على الخريطة": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "معلومات النموذج التجريبي": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "مكان واحد": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "خيارات أكثر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "جولتك في": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "متاجر نشطة": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/admin/operations.js",
+    "public/admin/reports.js"
+  ],
+  "فئات للتصفّح": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "طوابق المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تجوّل في المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "لكل ذوق": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "وجهة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "على مزاجك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ابدأ الاكتشاف": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اختر ما تحب": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ودعنا نقرّب لك الخيارات": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اختيار تصنيف المتاجر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "لعرض التصنيفات ودليل المتاجر والبحث التفاعلي": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تجربة تستحق وقتك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "متاجر المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "بين يديك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "المتاجر والمنتجات من بيانات المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "صور الفئات توضيحية": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/store-experience/js/ui.js"
+  ],
+  "السلة محفوظة محليًا والطلبات الفعلية قيد الربط": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "بحث وفلترة المتاجر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اكتشف متجرك المفضّل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ابحث بالاسم أو اختر التصنيف والطابق المناسب لك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "نتائج فورية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ابحث باسم المتجر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اكتب اسم المتجر الذي تبحث عنه": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ابحث الآن": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ترتيب النتائج": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "المقترح لك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "الاسم": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/translations/_form.blade.php",
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "الطابق": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/dashboard/pages/admin/stores/_form.blade.php"
+  ],
+  "أعلى خصم": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "التصنيف": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/admin/operations.js"
+  ],
+  "جميع التصنيفات": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "جميع الطوابق": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall.js"
+  ],
+  "حالة المتجر": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/dashboard/pages/admin/stores/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "جميع الحالات": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "مفتوح": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall.js",
+    "public/store-experience/js/store.js"
+  ],
+  "مغلق": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall.js",
+    "public/store-experience/js/store.js"
+  ],
+  "متاجر لديها عروض": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "إعادة الضبط": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/store-experience/js/store.js"
+  ],
+  "جارٍ تجهيز الدليل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اختر متجراً لتكتشف تفاصيله": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "لم نجد متجراً بهذه الخيارات": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "جرّب اسماً آخر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "أو وسّع نطاق البحث بإعادة ضبط الفلاتر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "عرض جميع المتاجر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تعذّر تحميل بيانات الدليل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "أعد تحميل الصفحة وتأكد من وجود ملف": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "بجانبها": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اكتشف ما حولك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "قبل خطوتك الأولى": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "خذ جولة في المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "خريطة توضيحية مستقلة عن المتاجر المسجلة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "قرّب المشهد": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "واختر وجهتك التالية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "فتح الخريطة مستقلة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "خريطة توضيحية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "التحكم بطوابق الخريطة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "الكل": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/fulfillment/portal.js",
+    "public/owner/views.js"
+  ],
+  "الأرضي": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall-data.js"
+  ],
+  "الأول": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/mall/mall-data.js"
+  ],
+  "يُحمّل العرض التفاعلي عند الاقتراب من الخريطة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "صورة توضيحية لبهو مول": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "وليست خريطة بديلة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "جولتك تبدأ هنا": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "المكان أقرب": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "مع كل نقرة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "استكشف الخريطة الأصلية ثلاثية الأبعاد": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "يلزم اتصال بالإنترنت ومتصفح يدعم": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تشغيل الخريطة التفاعلية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "فتحها في صفحة مستقلة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "خريطة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "الأصلية ثلاثية الأبعاد": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "بيانات تجريبية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "الخريطة الأصلية مدمجة دون تعديل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تحتاج الإنترنت لتحميل مكتباتها": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ومتاجرها التجريبية ليست مواقع المتاجر المسجلة في قاعدة البيانات": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "إذا تعذّر الربط عند فتح الملفات مباشرة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "استخدم": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "فرصتك لاكتشاف المزيد": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اختيارات جميلة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "وعروض أجمل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "سيتم عرض عروض المتاجر بعد ربط إدارة العروض": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "جميع متاجر العروض": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تبديل ألوان بطاقات العروض": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "كل زيارة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "حكاية": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "نلتقي في المول": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "رتّب جولتك": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "واستمتع بالتفاصيل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "استكشف الدليل والخريطة لاختيار وجهاتك قبل الزيارة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "الموقع": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "معلومات الزيارة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ساعات العمل والعنوان التفصيلي لم تُعتمد بعد": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "ابدأ جولتك الآن": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "وجهات أقرب": [
+    "resources/views/front/catalog/mall.blade.php",
+    "public/store-experience/js/ui.js"
+  ],
+  "تجارب أجمل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "روابط التذييل": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "تواصل معنا": [
+    "resources/views/front/catalog/mall.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "العودة إلى بداية الصفحة": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "دليل المتاجر والمنتجات": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "إغلاق تفاصيل المتجر": [
+    "resources/views/front/catalog/mall.blade.php"
+  ],
+  "اكتشف متاجر ومنتجات": [
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php"
+  ],
+  "تجربة واجهة أمامية بمنتجات وأسعار وصور توضيحية": [
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php"
+  ],
+  "لا يوجد دفع فعلي": [
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php"
+  ],
+  "تفاصيل المنتج": [
+    "resources/views/front/catalog/product.blade.php"
+  ],
+  "انتقل إلى المحتوى": [
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php"
+  ],
+  "لنكتشف": [
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php"
+  ],
+  "معاً": [
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php"
+  ],
+  "لتصفح المنتجات والخيارات والسلة التجريبية": [
+    "resources/views/front/catalog/product.blade.php",
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php"
+  ],
+  "المتجر": [
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/catalog/store.blade.php",
+    "resources/views/dashboard/pages/contracts/_form.blade.php"
+  ],
+  "ابحث في": [
+    "resources/views/front/catalog/search.blade.php"
+  ],
+  "ابحث": [
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ابحث عن منتج أو متجر أو مول": [
+    "resources/views/front/catalog/search.blade.php"
+  ],
+  "منتج": [
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "متجر أو مول": [
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "بحث": [
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "public/fulfillment/portal.js"
+  ],
+  "فئة المتاجر": [
+    "resources/views/front/catalog/search.blade.php"
+  ],
+  "كل الفئات": [
+    "resources/views/front/catalog/search.blade.php",
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "لا توجد مولات مطابقة": [
+    "resources/views/front/catalog/search.blade.php"
+  ],
+  "صورة توضيحية لفئة": [
+    "resources/views/front/catalog/search.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "لا توجد متاجر مطابقة": [
+    "resources/views/front/catalog/search.blade.php",
+    "public/admin/operations.js"
+  ],
+  "المنتجات": [
+    "resources/views/front/catalog/search.blade.php",
+    "public/admin/reports.js",
+    "public/mall/mall.js"
+  ],
+  "لا توجد منتجات مطابقة": [
+    "resources/views/front/catalog/search.blade.php",
+    "public/admin/reports.js",
+    "public/vendor/manage.js"
+  ],
+  "صفحات المنتجات": [
+    "resources/views/front/catalog/search.blade.php"
+  ],
+  "السابق": [
+    "resources/views/front/catalog/search.blade.php",
+    "public/customer/shop.js"
+  ],
+  "التالي": [
+    "resources/views/front/catalog/search.blade.php",
+    "public/customer/shop.js"
+  ],
+  "بياناتك وعناوينك ومفضّلتك في مكان واحد": [
+    "resources/views/front/customer/account.blade.php"
+  ],
+  "تسجيل الدخول": [
+    "resources/views/front/customer/auth.blade.php",
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "أهلاً بك في": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "سجّل دخولك لمتابعة رحلة التسوق": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "تذكّرني على هذا الجهاز": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "نسيت كلمة المرور": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "ليس لديك حساب": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "إنشاء حساب": [
+    "resources/views/front/customer/auth.blade.php",
+    "resources/views/front/customer/auth.blade.php",
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "إنشاء حساب جديد": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "ابدأ رحلتك معنا في": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "الاسم الكامل": [
+    "resources/views/front/customer/auth.blade.php",
+    "public/customer/shop.js"
+  ],
+  "تأكيد كلمة المرور": [
+    "resources/views/front/customer/auth.blade.php",
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php",
+    "resources/views/dashboard/pages/admin/officers/_form.blade.php"
+  ],
+  "لديك حساب بالفعل": [
+    "resources/views/front/customer/auth.blade.php"
+  ],
+  "العودة لتسجيل الدخول": [
+    "resources/views/front/customer/auth.blade.php",
+    "resources/views/front/customer/auth.blade.php",
+    "resources/views/front/customer/challenge.blade.php"
+  ],
+  "راجع اختياراتك من متاجر المولات": [
+    "resources/views/front/customer/cart.blade.php"
+  ],
+  "التحقق بخطوتين": [
+    "resources/views/front/customer/challenge.blade.php",
+    "resources/views/front/customer/challenge.blade.php",
+    "resources/views/front/customer/challenge.blade.php"
+  ],
+  "أدخل الرمز الظاهر في تطبيق المصادقة لإكمال الدخول": [
+    "resources/views/front/customer/challenge.blade.php",
+    "public/customer/two-factor-challenge.js"
+  ],
+  "رمز التحقق": [
+    "resources/views/front/customer/challenge.blade.php",
+    "resources/views/front/customer/security.blade.php",
+    "public/customer/two-factor-challenge.js"
+  ],
+  "إتمام الطلب": [
+    "resources/views/front/customer/checkout.blade.php",
+    "resources/views/front/customer/checkout.blade.php"
+  ],
+  "أكمل بياناتك واختر كيف تستلم مشترياتك": [
+    "resources/views/front/customer/checkout.blade.php"
+  ],
+  "طلباتك المحفوظة وتفاصيل مشترياتك من المولات": [
+    "resources/views/front/customer/orders.blade.php"
+  ],
+  "حماية الحساب": [
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/front/customer/security.blade.php"
+  ],
+  "التحقق بخطوتين وأكواد استرداد حسابك": [
+    "resources/views/front/customer/security.blade.php"
+  ],
+  "التحقق بخطوتين مفعّل لحسابك": [
+    "resources/views/front/customer/security.blade.php",
+    "public/customer/security.js"
+  ],
+  "أضف رمزًا من تطبيق المصادقة عند تسجيل الدخول": [
+    "resources/views/front/customer/security.blade.php"
+  ],
+  "تفعيل التحقق بخطوتين": [
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "امسح الرمز بتطبيق المصادقة": [
+    "resources/views/front/customer/security.blade.php",
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "تأكيد التفعيل": [
+    "resources/views/front/customer/security.blade.php",
+    "public/admin/auth.js",
+    "public/fulfillment/auth.js"
+  ],
+  "احفظ هذه الأكواد في مكان خاص": [
+    "resources/views/front/customer/security.blade.php"
+  ],
+  "يُستخدم كل كود مرة واحدة عند تعذر الوصول لتطبيق المصادقة": [
+    "resources/views/front/customer/security.blade.php"
+  ],
+  "العودة لحسابي": [
+    "resources/views/front/customer/security.blade.php"
+  ],
+  "تأكيد الطلب": [
+    "resources/views/front/customer/success.blade.php",
+    "resources/views/front/customer/success.blade.php",
+    "public/customer/shop.js"
+  ],
+  "احتفظ برقم طلبك للرجوع إلى تفاصيله": [
+    "resources/views/front/customer/success.blade.php"
+  ],
+  "تتبّع الطلب": [
+    "resources/views/front/customer/tracking.blade.php",
+    "resources/views/front/customer/tracking.blade.php",
+    "public/customer/orders.js"
+  ],
+  "تابع مراحل التجهيز والتجميع والاستلام": [
+    "resources/views/front/customer/tracking.blade.php"
+  ],
+  "اكتشف عالماً متكاملاً من التسوق مع": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الصفحة الرئيسية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "فتح القائمة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "من نحن": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الدخول إلى لوحة تحكم التاجر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ابحث عن منتج": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "التبديل إلى الطقس الغائم": [
+    "resources/views/front/pages/index.blade.php",
+    "public/script.js"
+  ],
+  "الطقس المشمس": [
+    "resources/views/front/pages/index.blade.php",
+    "public/script.js"
+  ],
+  "اختيار اللغة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عربي": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "حساب المستخدم": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "المفضلة": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "public/script.js"
+  ],
+  "عدد المنتجات في السلة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وجهتك الجديدة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كل المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "في منصة واحدة": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "public/thunder-text-animation.js"
+  ],
+  "تسوّق أذكى": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف أكثر": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واستمتع بتجربة تسوق متكاملة تجمع كل ما تحب في مكان واحد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ابدأ التسوق الآن": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تجربة تسوق تجمعك بكل ما تبحث عنه": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واجهة مول تجاري عصري": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عالم من الخيارات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كلها في مكان واحد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "مميزات المنصة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عروض حصرية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وفر أكثر كل يوم": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "متاجر متنوعة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "في جميع المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تجربة سريعة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تسوّق بكل سهولة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تسوّق آمن": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "بياناتك محمية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "دعم فني متميز": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "نحن هنا لمساعدتك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اختر ما يناسبك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تصفّح الأقسام الرئيسية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كل ما تحبه": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "من متاجر متعددة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "بتجربة واحدة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عرض جميع الأقسام": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الأزياء والموضة": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الإلكترونيات": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "العطور والتجميل": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "المنزل والديكور": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الأطفال": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "المطاعم والمقاهي": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف مولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أصحاب المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أنشئ مولك الخاص": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وانطلق في عالم التسوق الرقمي مع": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ابدأ الآن": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وجهات تستحق اكتشافها": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف المولات المتاحة على": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تصفّح المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تعرّف على متاجرها": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واكتشف تجربة تسوق فريدة بالقرب منك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "لا توجد مولات متاحة حاليًا": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "افتح دليل المول واستكشف متاجره": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "دليل": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "استكشف المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الردهة الداخلية لمول": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "بتصميم فاخر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وجهات تستحق الاكتشاف": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "متاجر تستحق": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الاكتشاف": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تعرّف على المتاجر النشطة داخل المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "زيارة المتجر": [
+    "resources/views/front/pages/index.blade.php",
+    "public/vendor/analytics.js"
+  ],
+  "لا توجد متاجر متاحة حاليًا": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "التنقل بين المتاجر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "المتاجر السابقة": [
+    "resources/views/front/pages/index.blade.php",
+    "public/mall-showcase-animation.js",
+    "public/mall-showcase-animation.js"
+  ],
+  "المتاجر التالية": [
+    "resources/views/front/pages/index.blade.php",
+    "public/mall-showcase-animation.js",
+    "public/mall-showcase-animation.js"
+  ],
+  "المتاجر المعروضة من بيانات المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "صور الفئات توضيحية إلى حين إضافة صور المتاجر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "رحلتك تبدأ من هنا": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كيف تتسوق من": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ثلاث خطوات بسيطة تفصلك عن تجربة تسوق أكثر سهولة ومتعة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "خطوات التسوق من": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الخطوة الأولى": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف المتاجر": [
+    "resources/views/front/pages/index.blade.php",
+    "public/customer/account.js",
+    "public/customer/view.js"
+  ],
+  "تجوّل بين المولات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واكتشف المتاجر والعلامات التجارية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واختر وجهتك المفضلة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف عالماً من الخيارات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الخطوة الثانية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أضف إلى سلتك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اختر المنتجات التي تحبها من متاجرك المفضلة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واجمع مشترياتك في سلة واحدة بسهولة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كل اختياراتك في مكان واحد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الخطوة الثالثة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "استلم طلبك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أكمل طلبك وادفعه": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وتابع حالة مشترياتك حتى استلامها بكل سهولة وأمان": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تجربة تنتهي بابتسامة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تسوّق بذكاء": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "استمتع دائماً": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عالم": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "بالأرقام": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كل يوم": [
+    "resources/views/front/pages/index.blade.php",
+    "public/store-experience/data/catalog.js"
+  ],
+  "مساحة أكبر للاكتشاف": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أرقام تحكي": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "حكاية المول": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وجهة واحدة تجمع المتاجر والمنتجات والعروض في تجربة تسوّق متكاملة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "متجر وعلامة تجارية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "متجر": [
+    "resources/views/front/pages/index.blade.php",
+    "public/mall/mall.js",
+    "public/owner/app.js"
+  ],
+  "تسوّق من وجهات متنوعة تحت سقف واحد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "مساحات تفتح لك خيارات أكثر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عالم من الاختيارات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تصنيف": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "من الأزياء والتقنية إلى المنزل وأكثر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "في مكانه": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "منتجات بانتظار اكتشافك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "خيارات أكثر لتجد ما يناسب ذوقك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف شيئاً جديداً كل مرة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "فرص تستحق الاقتناص": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عرض": [
+    "resources/views/front/pages/index.blade.php",
+    "public/mall/mall.js",
+    "public/mall/mall.js"
+  ],
+  "عروض مميزة تضيف قيمة لكل جولة تسوّق": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "فرص جديدة بانتظارك": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أرقام استعراضية مؤقتة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ستُحدّث تلقائياً عند ربط قاعدة البيانات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "قصتنا وهويتنا": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "من نحن في": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "منصة تجمع عالم التسوق في مكان واحد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تقرّب المولات والمتاجر من زوارها": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وتمنحك تجربة تسوق استثنائية بكل سهولة ومرونة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "هدفنا أن نجعل تجربة التسوق أوضح وأسهل وأكثر متعة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "سواء كنت تبحث عن متجر جديد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أو تخطط لزيارة مول": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "أو ترغب في متابعة أحدث العروض": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "مميزات": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وجهات متنوعة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "متاجر في مكان واحد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تجربة تسوق أسهل": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "هوية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ومشهد المول": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "شعار": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ومشهد مول فاخر مع حقيبة التسوق": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عروض": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "المميزة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عالم من الفرص الحصرية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تسوّق الفخامة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واكتشف عروضاً استثنائية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "لحظات تسوّق أجمل": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "واختيارات أكثر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وفرص مميزة تنتظرك في كل متجر": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "اكتشف العروض الآن": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "وجهتك المتكاملة لعالم من التسوّق": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "تجمع أفضل المتاجر والعروض في تجربة واحدة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الدخول إلى لوحة مالك المنصة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "استكشف": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "المتاجر والأقسام": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "العروض الحصرية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "عن منصتنا": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كيف تتسوّق": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "سياسة الخصوصية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الدخول إلى لوحة الإدارة المركزية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "بوابة التجميع والتوصيل": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "الدخول إلى مركز عمليات الموظف": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "كل ما تحبّه": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "في مكان واحد": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "جميع الحقوق محفوظة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "صُمّم لتكون تجربتك استثنائية": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "العودة إلى الأعلى": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "خريطة مولات ريف إدلب ثلاثية الأبعاد": [
+    "resources/views/front/pages/index.blade.php",
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "إغلاق الخريطة": [
+    "resources/views/front/pages/index.blade.php"
+  ],
+  "ترجمة المحتوى": [
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "إغلاق": [
+    "resources/views/front/translations/_form.blade.php",
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php",
+    "public/notices.js"
+  ],
+  "النص العربي يبقى محفوظًا": [
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "راجع الترجمة الإنجليزية قبل حفظها": [
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "المدينة": [
+    "resources/views/front/translations/_form.blade.php",
+    "resources/views/front/translations/_form.blade.php",
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php"
+  ],
+  "العربية": [
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "اقتراح ترجمة": [
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "حفظ الترجمة": [
+    "resources/views/front/translations/_form.blade.php"
+  ],
+  "تأكيد دخول مدير المول": [
+    "resources/views/dashboard/pages/admin/challenge.blade.php"
+  ],
+  "أدخل رمز تطبيق المصادقة الخاص بحساب مدير المول أو أحد أكواد استرداده": [
+    "resources/views/dashboard/pages/admin/challenge.blade.php"
+  ],
+  "رموز حساب المالك تخص حساب المالك وحده": [
+    "resources/views/dashboard/pages/admin/challenge.blade.php"
+  ],
+  "أكواد استرداد مدير المول": [
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "فعّل تطبيق المصادقة قبل دخول لوحة العمل": [
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "التحقق بخطوتين اختياري لحساب المدير": [
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "يمكنك تفعيله لحماية إضافية": [
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "جدّد أكواد الاسترداد أو عطّله بكلمة المرور الحالية": [
+    "resources/views/dashboard/pages/admin/security.blade.php",
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "متابعة إلى لوحة المول": [
+    "resources/views/dashboard/pages/admin/security.blade.php"
+  ],
+  "تسجيل دخول إدارة المول": [
+    "resources/views/dashboard/pages/admin/_login.blade.php"
+  ],
+  "دخول الإدارة": [
+    "resources/views/dashboard/pages/admin/_login.blade.php"
+  ],
+  "أدخل بيانات حساب مدير المول الذي أنشأه المالك": [
+    "resources/views/dashboard/pages/admin/_login.blade.php"
+  ],
+  "بداية العقد": [
+    "resources/views/dashboard/pages/contracts/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "نهاية العقد": [
+    "resources/views/dashboard/pages/contracts/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "عمولة المول": [
+    "resources/views/dashboard/pages/contracts/_form.blade.php",
+    "public/admin/operations.js",
+    "public/admin/reports.js"
+  ],
+  "ملاحظات إدارية": [
+    "resources/views/dashboard/pages/contracts/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "يسري أثر التعديل على الطلبات اللاحقة لتوقيت الحفظ وضمن مدة العقد": [
+    "resources/views/dashboard/pages/contracts/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "سجّل التسوية بعد دفعها نقدًا فعليًا": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "المبلغ لا يتجاوز الرصيد المتاح": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "ومرجع الدفع لا يتكرر": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "المتاح": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "المبلغ المدفوع بالدولار": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "اسم المستلم": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "مرجع الدفع النقدي": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "تأكيد الصرف": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "اختر بعد الدفع الفعلي": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "دفعت المبلغ نقدًا للمستلم المذكور": [
+    "resources/views/dashboard/pages/finance/_payout-form.blade.php"
+  ],
+  "تأكيد دخول موظف التجميع": [
+    "resources/views/dashboard/pages/fulfillment/challenge.blade.php"
+  ],
+  "أدخل رمز تطبيق المصادقة الخاص بحساب موظف التجميع أو أحد أكواد استرداده": [
+    "resources/views/dashboard/pages/fulfillment/challenge.blade.php"
+  ],
+  "استخدم رموز تطبيق المصادقة المرتبطة بحساب الموظف نفسه": [
+    "resources/views/dashboard/pages/fulfillment/challenge.blade.php"
+  ],
+  "مركز التجميع والتوصيل": [
+    "resources/views/dashboard/pages/fulfillment/index.blade.php",
+    "public/fulfillment/portal.js"
+  ],
+  "لاستخدام مركز العمليات": [
+    "resources/views/dashboard/pages/fulfillment/index.blade.php"
+  ],
+  "أكواد استرداد موظف التجميع": [
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "التحقق بخطوتين اختياري لحساب الموظف": [
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "متابعة إلى مركز التجميع": [
+    "resources/views/dashboard/pages/fulfillment/security.blade.php"
+  ],
+  "التحقق بخطوتين للمالك": [
+    "resources/views/dashboard/pages/owner/challenge.blade.php"
+  ],
+  "أكمل التحقق للوصول إلى لوحة مالك المنصة": [
+    "resources/views/dashboard/pages/owner/challenge.blade.php"
+  ],
+  "أو كود استرداد": [
+    "resources/views/dashboard/pages/owner/challenge.blade.php"
+  ],
+  "إظهار": [
+    "resources/views/dashboard/pages/owner/challenge.blade.php",
+    "resources/views/dashboard/pages/owner/login.blade.php",
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "أدخل رمز التطبيق أو أحد أكواد الاسترداد": [
+    "resources/views/dashboard/pages/owner/challenge.blade.php"
+  ],
+  "أحدهما فقط": [
+    "resources/views/dashboard/pages/owner/challenge.blade.php"
+  ],
+  "ادخل لمراجعة المولات وحسابات الزبائن وأداء الشبكة": [
+    "resources/views/dashboard/pages/owner/login.blade.php"
+  ],
+  "اسم المستخدم أو البريد الإداري": [
+    "resources/views/dashboard/pages/owner/login.blade.php"
+  ],
+  "أدخل بريد المالك وكلمة المرور لإكمال التحقق": [
+    "resources/views/dashboard/pages/owner/login.blade.php"
+  ],
+  "دخول اللوحة": [
+    "resources/views/dashboard/pages/owner/login.blade.php",
+    "public/owner/auth-bridge.js"
+  ],
+  "حماية حساب المالك": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "أكواد استرداد المالك": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "فعّل تطبيق المصادقة قبل الدخول إلى لوحة العمل": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "جدّد أكواد الاسترداد عند الحاجة": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "واحتفظ بها في مكان خاص": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "التحقق بخطوتين إلزامي لحساب المالك": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "امسح": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "ثم أكّد رمز التطبيق": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "احفظ الأكواد قبل مغادرة الصفحة": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "يمكن استعمال كل كود مرة واحدة عند تعذر الوصول إلى التطبيق": [
+    "resources/views/dashboard/pages/owner/security.blade.php"
+  ],
+  "اسم المول": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php",
+    "public/admin/reports.js"
+  ],
+  "وصف مختصر": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php"
+  ],
+  "الحالة": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php",
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "موقوف": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php",
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php",
+    "resources/views/dashboard/pages/admin/officers/_form.blade.php"
+  ],
+  "غلاف من المشروع": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php"
+  ],
+  "واجهة المول": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php"
+  ],
+  "بهو المول": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php"
+  ],
+  "هوية المول": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php"
+  ],
+  "أو ارفع صورة غلاف": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php"
+  ],
+  "حفظ": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php",
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php",
+    "public/admin/shell.js"
+  ],
+  "إلغاء": [
+    "resources/views/dashboard/pages/owner/malls/_form.blade.php",
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php",
+    "public/admin/shell.js"
+  ],
+  "اسم المدير": [
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php"
+  ],
+  "حالة الحساب": [
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php",
+    "resources/views/dashboard/pages/admin/officers/_form.blade.php",
+    "resources/views/dashboard/pages/admin/vendors/_form.blade.php"
+  ],
+  "الدور": [
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php"
+  ],
+  "مدير المول": [
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php",
+    "public/admin/operations.js",
+    "public/owner/app.js"
+  ],
+  "التحقق بخطوتين اختياري من إعدادات المدير": [
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php"
+  ],
+  "المول الموقوف يمنع الدخول حتى تفعيله": [
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php"
+  ],
+  "العودة للمدراء": [
+    "resources/views/dashboard/pages/owner/managers/_form.blade.php"
+  ],
+  "اسم الطابق": [
+    "resources/views/dashboard/pages/admin/floors/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "إجمالي الوحدات": [
+    "resources/views/dashboard/pages/admin/floors/_form.blade.php"
+  ],
+  "٠ لغير محدد": [
+    "resources/views/dashboard/pages/admin/floors/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "اسم الموظف": [
+    "resources/views/dashboard/pages/admin/officers/_form.blade.php",
+    "public/fulfillment/portal.js"
+  ],
+  "موظف مرتبط بمولك حصراً": [
+    "resources/views/dashboard/pages/admin/officers/_form.blade.php"
+  ],
+  "التحقق بخطوتين إلزامي قبل دخول مركز التجميع": [
+    "resources/views/dashboard/pages/admin/officers/_form.blade.php"
+  ],
+  "تعديل الحساب يلغي صلاحية جلساته السابقة": [
+    "resources/views/dashboard/pages/admin/officers/_form.blade.php"
+  ],
+  "الدولار الأمريكي": [
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php"
+  ],
+  "الدفع عند الاستلام": [
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php",
+    "public/customer/shop.js",
+    "public/customer/view.js"
+  ],
+  "رسوم التوصيل بالدولار": [
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php"
+  ],
+  "الاستلام من المول مجاني": [
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php"
+  ],
+  "تطبق الرسوم الجديدة على الطلبات الجديدة": [
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php"
+  ],
+  "وتبقى رسوم الطلبات المحفوظة كما كانت": [
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php"
+  ],
+  "حفظ الرسوم": [
+    "resources/views/dashboard/pages/admin/order-settings/_form.blade.php"
+  ],
+  "اسم المتجر": [
+    "resources/views/dashboard/pages/admin/stores/_form.blade.php",
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "الوحدة أو الموقع الإداري": [
+    "resources/views/dashboard/pages/admin/stores/_form.blade.php",
+    "public/admin/operations.js"
+  ],
+  "وصف المتجر": [
+    "resources/views/dashboard/pages/admin/stores/_form.blade.php",
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "طلب انضمام": [
+    "resources/views/dashboard/pages/admin/stores/_form.blade.php",
+    "public/admin/operations.js",
+    "public/owner/views.js"
+  ],
+  "اسم التاجر": [
+    "resources/views/dashboard/pages/admin/vendors/_form.blade.php"
+  ],
+  "حساب تاجر مرتبط بالمتجر": [
+    "resources/views/dashboard/pages/admin/vendors/_form.blade.php"
+  ],
+  "التحقق بخطوتين اختياري من إعدادات التاجر": [
+    "resources/views/dashboard/pages/admin/vendors/_form.blade.php"
+  ],
+  "تغيير بيانات الحساب يلزم التاجر بتسجيل الدخول مجددًا": [
+    "resources/views/dashboard/pages/admin/vendors/_form.blade.php"
+  ],
+  "٠١٢٣٤٥٦٧٨٩": [
+    "public/localization.js",
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "تعذّر تغيير اللغة": [
+    "public/localization.js"
+  ],
+  "أعد المحاولة": [
+    "public/localization.js",
+    "public/admin/client.js",
+    "public/customer/client.js"
+  ],
+  "تعذّر فتح الترجمة": [
+    "public/localization.js"
+  ],
+  "حدّث الصفحة": [
+    "public/localization.js",
+    "public/vendor/manage.js",
+    "app/Http/Controllers/Dashboard/PlatformSettingsController.php"
+  ],
+  "ترجمة": [
+    "public/localization.js"
+  ],
+  "ترجمة البيانات المحفوظة": [
+    "public/localization.js"
+  ],
+  "جارٍ إنشاء اقتراح الترجمة": [
+    "public/localization.js"
+  ],
+  "الإشعارات": [
+    "public/notices.js",
+    "public/notices.js",
+    "public/admin/shell.js"
+  ],
+  "قراءة الكل حتى الآن": [
+    "public/notices.js"
+  ],
+  "جديد": [
+    "public/notices.js"
+  ],
+  "فتح": [
+    "public/notices.js",
+    "public/admin/reports.js"
+  ],
+  "لا توجد إشعارات محفوظة بعد": [
+    "public/notices.js"
+  ],
+  "المزيد": [
+    "public/notices.js"
+  ],
+  "غير مقروء": [
+    "public/notices.js"
+  ],
+  "إشعار جديد": [
+    "public/notices.js"
+  ],
+  "مركز الإشعارات": [
+    "public/notices.js",
+    "public/admin/shell.js"
+  ],
+  "سيتم عرض منتجات قسم": [
+    "public/script.js"
+  ],
+  "قريباً": [
+    "public/script.js"
+  ],
+  "هذه الميزة ستكون متاحة بعد تسجيل الدخول": [
+    "public/script.js"
+  ],
+  "اكتب اسم منتج أو متجر أو مول للبحث": [
+    "public/script.js"
+  ],
+  "جارٍ البحث عن": [
+    "public/script.js"
+  ],
+  "التبديل إلى الطقس المشمس": [
+    "public/script.js"
+  ],
+  "الطقس الغائم": [
+    "public/script.js"
+  ],
+  "صفحة متجر": [
+    "public/script.js"
+  ],
+  "ستُفعّل عند ربط النظام بـ": [
+    "public/script.js"
+  ],
+  "استخدام رمز التطبيق": [
+    "public/admin/auth.js",
+    "public/fulfillment/auth.js",
+    "public/vendor/auth.js"
+  ],
+  "تعذّر الاتصال بالخادم": [
+    "public/admin/client.js",
+    "public/customer/client.js",
+    "public/fulfillment/client.js"
+  ],
+  "تحقق من تشغيل": [
+    "public/admin/client.js",
+    "public/customer/client.js",
+    "public/owner/client.js"
+  ],
+  "ثم أعد المحاولة": [
+    "public/admin/client.js",
+    "public/owner/client.js",
+    "public/vendor/client.js"
+  ],
+  "تعذّر قراءة رد الخادم": [
+    "public/admin/client.js",
+    "public/customer/client.js",
+    "public/fulfillment/client.js"
+  ],
+  "محاولات كثيرة": [
+    "public/admin/client.js",
+    "public/customer/client.js",
+    "public/owner/client.js"
+  ],
+  "انتظر دقيقة ثم أعد المحاولة": [
+    "public/admin/client.js",
+    "public/customer/client.js",
+    "public/owner/client.js"
+  ],
+  "تعذّر إكمال العملية": [
+    "public/admin/client.js",
+    "public/customer/client.js",
+    "public/fulfillment/client.js"
+  ],
+  "طلب جديد": [
+    "public/admin/metrics.js",
+    "public/vendor/ledger.js",
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "قيد التجهيز": [
+    "public/admin/metrics.js",
+    "public/vendor/ledger.js"
+  ],
+  "تم تجهيز المنتجات": [
+    "public/admin/metrics.js",
+    "public/customer/model.js",
+    "public/vendor/ledger.js"
+  ],
+  "جاهز للتجميع": [
+    "public/admin/metrics.js",
+    "public/customer/model.js",
+    "public/fulfillment/store.js"
+  ],
+  "تم التجميع": [
+    "public/admin/metrics.js"
+  ],
+  "استلام أو توصيل": [
+    "public/admin/metrics.js"
+  ],
+  "مكتمل": [
+    "public/admin/metrics.js",
+    "public/admin/reports.js",
+    "public/owner/views.js"
+  ],
+  "ملغي": [
+    "public/admin/metrics.js",
+    "public/customer/model.js",
+    "public/fulfillment/store.js"
+  ],
+  "انضمام متجر بانتظار الموافقة": [
+    "public/admin/metrics.js"
+  ],
+  "عرض ينتظر المراجعة": [
+    "public/admin/metrics.js"
+  ],
+  "مخزون منخفض": [
+    "public/admin/metrics.js",
+    "public/vendor/manage.js",
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "انتهى العقد": [
+    "public/admin/metrics.js"
+  ],
+  "يقترب انتهاء العقد": [
+    "public/admin/metrics.js"
+  ],
+  "بانتظار الموافقة": [
+    "public/admin/operations.js",
+    "public/owner/views.js"
+  ],
+  "منتهٍ": [
+    "public/admin/operations.js",
+    "public/admin/reports.js",
+    "public/vendor/manage.js"
+  ],
+  "قريب الانتهاء": [
+    "public/admin/operations.js"
+  ],
+  "قادم": [
+    "public/admin/operations.js",
+    "public/admin/reports.js",
+    "public/vendor/manage.js"
+  ],
+  "منشور تلقائياً": [
+    "public/admin/operations.js"
+  ],
+  "معتمد": [
+    "public/admin/operations.js"
+  ],
+  "مرفوض": [
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "موقوف إدارياً": [
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "لا تملك صلاحية هذه العملية": [
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "تعديل المتجر": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "إضافة متجر": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "بيانات الطابق": [
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "طابق إداري جديد": [
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "أضف طابقًا أولًا من قسم الطوابق والإشغال": [
+    "public/admin/operations.js"
+  ],
+  "حُفظ التحديث": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/shell.js"
+  ],
+  "زبون": [
+    "public/admin/operations.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تاجر": [
+    "public/admin/operations.js"
+  ],
+  "موظف التجميع": [
+    "public/admin/operations.js",
+    "public/admin/reports.js"
+  ],
+  "بحث بالاسم أو المعرّف": [
+    "public/admin/operations.js"
+  ],
+  "كل الحالات": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "موقع غير محدد": [
+    "public/admin/operations.js"
+  ],
+  "التفاصيل": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/owner/views.js"
+  ],
+  "معرّف المتجر": [
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "العمولة الحالية": [
+    "public/admin/operations.js"
+  ],
+  "منتجات المتجر": [
+    "public/admin/operations.js"
+  ],
+  "لا توجد منتجات": [
+    "public/admin/operations.js"
+  ],
+  "الطلبات الفرعية": [
+    "public/admin/operations.js",
+    "public/customer/orders.js",
+    "public/vendor/analytics.js"
+  ],
+  "عرض الطلب": [
+    "public/admin/operations.js"
+  ],
+  "لا توجد طلبات": [
+    "public/admin/operations.js"
+  ],
+  "العقود المرتبطة": [
+    "public/admin/operations.js"
+  ],
+  "سجل العقد": [
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "لا يوجد عقد مرتبط": [
+    "public/admin/operations.js"
+  ],
+  "إيقاف المتجر": [
+    "public/admin/operations.js"
+  ],
+  "الموافقة على الانضمام": [
+    "public/admin/operations.js"
+  ],
+  "تفعيل المتجر": [
+    "public/admin/operations.js"
+  ],
+  "أدخل اسم المتجر": [
+    "public/admin/operations.js",
+    "public/vendor/manage.js"
+  ],
+  "إضافة طابق": [
+    "public/admin/operations.js"
+  ],
+  "توزيع المتاجر داخل المول": [
+    "public/admin/operations.js"
+  ],
+  "تعرض هذه البيانات التوزيع الإداري": [
+    "public/admin/operations.js"
+  ],
+  "تعرض الخريطة ثلاثية الأبعاد المواقع الأصلية المرسومة فيها": [
+    "public/admin/operations.js"
+  ],
+  "الخريطة الداخلية": [
+    "public/admin/operations.js"
+  ],
+  "تعديل": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "الإشغال": [
+    "public/admin/operations.js"
+  ],
+  "الإشغال التجريبي": [
+    "public/admin/operations.js"
+  ],
+  "من": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "وحدات": [
+    "public/admin/operations.js"
+  ],
+  "السعة غير محددة": [
+    "public/admin/operations.js"
+  ],
+  "غير محدد": [
+    "public/admin/operations.js",
+    "public/fulfillment/portal.js"
+  ],
+  "لا توجد متاجر في هذا الطابق": [
+    "public/admin/operations.js"
+  ],
+  "إجمالي الوحدات التجريبية": [
+    "public/admin/operations.js"
+  ],
+  "أدخل اسم الطابق": [
+    "public/admin/operations.js"
+  ],
+  "السعة أقل من عدد المتاجر النشطة": [
+    "public/admin/operations.js"
+  ],
+  "رقم رئيسي أو فرعي": [
+    "public/admin/operations.js"
+  ],
+  "كل المتاجر": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/reports.js"
+  ],
+  "حالة الطلب الرئيسي": [
+    "public/admin/operations.js"
+  ],
+  "إلى": [
+    "public/admin/operations.js",
+    "public/owner/analytics.js",
+    "public/owner/views.js"
+  ],
+  "متاجر": [
+    "public/admin/operations.js",
+    "public/customer/orders.js",
+    "public/fulfillment/portal.js"
+  ],
+  "لا توجد طلبات مطابقة": [
+    "public/admin/operations.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تظهر الطلبات بعد تأكيد الزبون للسلة": [
+    "public/admin/operations.js"
+  ],
+  "تفاصيل الطلب": [
+    "public/admin/operations.js",
+    "public/customer/orders.js"
+  ],
+  "الرقم الرئيسي": [
+    "public/admin/operations.js"
+  ],
+  "الزبون": [
+    "public/admin/operations.js"
+  ],
+  "زائر": [
+    "public/admin/operations.js",
+    "public/vendor/ledger.js"
+  ],
+  "الاستلام": [
+    "public/admin/operations.js"
+  ],
+  "توصيل محلي": [
+    "public/admin/operations.js",
+    "public/customer/model.js",
+    "public/fulfillment/portal.js"
+  ],
+  "من المول": [
+    "public/admin/operations.js"
+  ],
+  "حالة الطلب": [
+    "public/admin/operations.js",
+    "public/vendor/analytics.js"
+  ],
+  "جاهز للتجميع أو بعده": [
+    "public/admin/operations.js"
+  ],
+  "فروع": [
+    "public/admin/operations.js",
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "إجمالي المتجر": [
+    "public/admin/operations.js",
+    "public/vendor/analytics.js"
+  ],
+  "الإجمالي شامل رسوم الاستلام المطبقة": [
+    "public/admin/operations.js"
+  ],
+  "أُلغي الطلب": [
+    "public/admin/operations.js",
+    "public/customer/orders.js",
+    "public/vendor/analytics.js"
+  ],
+  "تم التحصيل نقدًا": [
+    "public/admin/operations.js",
+    "public/customer/orders.js"
+  ],
+  "إلغاء الطلب": [
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "عقد جديد": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "حالة العقد": [
+    "public/admin/operations.js"
+  ],
+  "إدارة العقد": [
+    "public/admin/operations.js"
+  ],
+  "لا توجد عقود مطابقة": [
+    "public/admin/operations.js"
+  ],
+  "يمكن إنشاء عقد وربطه بمتجر موجود": [
+    "public/admin/operations.js"
+  ],
+  "تجديد": [
+    "public/admin/operations.js",
+    "public/admin/operations.js",
+    "app/Models/StoreContract.php"
+  ],
+  "إيقاف العقد": [
+    "public/admin/operations.js"
+  ],
+  "تجديد العقد": [
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "تعديل العقد": [
+    "public/admin/operations.js",
+    "public/admin/operations.js"
+  ],
+  "تحقّق من مدة العقد": [
+    "public/admin/operations.js"
+  ],
+  "ويجب أن يتجاوز التجديد تاريخ النهاية السابق": [
+    "public/admin/operations.js"
+  ],
+  "يوجد عقد آخر لهذا المتجر يغطي هذه الفترة": [
+    "public/admin/operations.js",
+    "app/Http/Controllers/Dashboard/ContractController.php"
+  ],
+  "إنشاء": [
+    "public/admin/operations.js",
+    "app/Models/StoreContract.php"
+  ],
+  "إيقاف": [
+    "public/admin/operations.js",
+    "public/admin/reports.js",
+    "public/owner/app.js"
+  ],
+  "الإلغاء غير متاح لهذه الحالة": [
+    "public/admin/operations.js"
+  ],
+  "يُلغى الطلب كاملاً وتُعاد الكميات مرة واحدة": [
+    "public/admin/operations.js"
+  ],
+  "تأكد من إعادة الطرود المستلمة إلى متاجرها": [
+    "public/admin/operations.js"
+  ],
+  "سبب الإلغاء": [
+    "public/admin/operations.js"
+  ],
+  "التسويات النقدية": [
+    "public/admin/operations.js",
+    "public/admin/reports.js"
+  ],
+  "تسجيل صرف نقدي": [
+    "public/admin/operations.js"
+  ],
+  "لا توجد تسويات نقدية": [
+    "public/admin/operations.js"
+  ],
+  "تُسجل بعد دفع المستحقات فعليًا": [
+    "public/admin/operations.js"
+  ],
+  "تسجيل تسوية نقدية": [
+    "public/admin/operations.js"
+  ],
+  "تعذّرت قراءة سجل الإدارة": [
+    "public/admin/registry.js"
+  ],
+  "احتُفظ بالبيانات المخزنة دون استبدالها": [
+    "public/admin/registry.js"
+  ],
+  "ربط هذه العملية بالخادم سيُنجز ضمن مرحلة العقود والعمليات القادمة": [
+    "public/admin/registry.js"
+  ],
+  "افتح جلسة مدير تجريبية أولاً": [
+    "public/admin/registry.js"
+  ],
+  "تغيّرت البيانات في تبويب آخر": [
+    "public/admin/registry.js",
+    "public/owner/data.js"
+  ],
+  "حدّث الصفحة ثم أعد التعديل": [
+    "public/admin/registry.js"
+  ],
+  "تعذّر الحفظ": [
+    "public/admin/registry.js",
+    "public/customer/view.js",
+    "public/owner/data.js"
+  ],
+  "تحقق من مساحة المتصفح وإعدادات التخزين": [
+    "public/admin/registry.js"
+  ],
+  "موقع إداري تجريبي": [
+    "public/admin/registry.js"
+  ],
+  "اختيارات المتجر": [
+    "public/admin/registry.js",
+    "public/store-experience/js/store.js"
+  ],
+  "اكتشف التشكيلة": [
+    "public/admin/registry.js",
+    "public/store-experience/js/store.js"
+  ],
+  "مبيعات المنتجات": [
+    "public/admin/reports.js"
+  ],
+  "مبيعات معلّقة": [
+    "public/admin/reports.js"
+  ],
+  "مؤهل للتسوية": [
+    "public/admin/reports.js"
+  ],
+  "صافي أرباح التجار": [
+    "public/admin/reports.js"
+  ],
+  "لا توجد بيانات ضمن الفترة": [
+    "public/admin/reports.js"
+  ],
+  "لا توجد مبيعات خلال الفترة": [
+    "public/admin/reports.js"
+  ],
+  "أكمل طلباً من واجهة الزبون لعرض أول نقطة على المنحنى": [
+    "public/admin/reports.js"
+  ],
+  "منحنى مبيعات المنتجات بالدولار": [
+    "public/admin/reports.js"
+  ],
+  "دولار": [
+    "public/admin/reports.js",
+    "public/vendor/analytics.js"
+  ],
+  "إجمالي كل يوم": [
+    "public/admin/reports.js"
+  ],
+  "تجميع كل": [
+    "public/admin/reports.js"
+  ],
+  "أيام": [
+    "public/admin/reports.js",
+    "public/fulfillment/portal.js",
+    "public/owner/views.js"
+  ],
+  "اختر نقطة لعرض قيمتها": [
+    "public/admin/reports.js"
+  ],
+  "من تاريخ": [
+    "public/admin/reports.js",
+    "public/vendor/analytics.js"
+  ],
+  "إلى تاريخ": [
+    "public/admin/reports.js",
+    "public/vendor/analytics.js"
+  ],
+  "الملخص التنفيذي": [
+    "public/admin/reports.js"
+  ],
+  "طوابق": [
+    "public/admin/reports.js"
+  ],
+  "إجمالي المتاجر": [
+    "public/admin/reports.js",
+    "public/owner/views.js"
+  ],
+  "الطلبات الرئيسية": [
+    "public/admin/reports.js",
+    "public/owner/views.js"
+  ],
+  "المبيعات عبر الزمن": [
+    "public/admin/reports.js"
+  ],
+  "التقرير المالي": [
+    "public/admin/reports.js"
+  ],
+  "توزيع حالات الطلب": [
+    "public/admin/reports.js"
+  ],
+  "المتاجر النشطة": [
+    "public/admin/reports.js"
+  ],
+  "المتاجر الموقوفة": [
+    "public/admin/reports.js"
+  ],
+  "أداء المتاجر": [
+    "public/admin/reports.js"
+  ],
+  "توزيع المنتجات حسب الفئة": [
+    "public/admin/reports.js"
+  ],
+  "نسب العمولة الحالية": [
+    "public/admin/reports.js"
+  ],
+  "بحاجة إلى متابعة": [
+    "public/admin/reports.js"
+  ],
+  "كل الأحداث": [
+    "public/admin/reports.js"
+  ],
+  "لا توجد أحداث تستدعي المتابعة": [
+    "public/admin/reports.js"
+  ],
+  "الأحداث التشغيلية الحالية": [
+    "public/admin/reports.js"
+  ],
+  "الأحداث المرتبطة بمولك": [
+    "public/admin/reports.js"
+  ],
+  "لا توجد أحداث حالياً": [
+    "public/admin/reports.js"
+  ],
+  "تصدير": [
+    "public/admin/reports.js",
+    "public/owner/views.js"
+  ],
+  "طباعة": [
+    "public/admin/reports.js",
+    "public/owner/views.js"
+  ],
+  "مقارنة المتاجر": [
+    "public/admin/reports.js"
+  ],
+  "دولار أمريكي": [
+    "public/admin/reports.js"
+  ],
+  "دولار تجريبي": [
+    "public/admin/reports.js"
+  ],
+  "التسوية بعد التسليم": [
+    "public/admin/reports.js"
+  ],
+  "تشمل الأرقام قيمة منتجات المتجر": [
+    "public/admin/reports.js"
+  ],
+  "وتُعرض رسوم التوصيل في سجل الطلب": [
+    "public/admin/reports.js"
+  ],
+  "طلبات فرعية": [
+    "public/admin/reports.js",
+    "public/customer/orders.js"
+  ],
+  "لا توجد معاملات ضمن الفترة": [
+    "public/admin/reports.js"
+  ],
+  "المبيعات اليومية": [
+    "public/admin/reports.js",
+    "public/vendor/analytics.js"
+  ],
+  "ملخص الفترة": [
+    "public/admin/reports.js"
+  ],
+  "طلبات رئيسية مكتملة": [
+    "public/admin/reports.js"
+  ],
+  "عقود المتاجر المحددة": [
+    "public/admin/reports.js"
+  ],
+  "حالياً": [
+    "public/admin/reports.js"
+  ],
+  "الطلبات الملغاة مستبعدة": [
+    "public/admin/reports.js"
+  ],
+  "العمولة من النسبة المحفوظة عند الشراء": [
+    "public/admin/reports.js"
+  ],
+  "ولا تشمل التوصيل": [
+    "public/admin/reports.js"
+  ],
+  "فروع الطلبات": [
+    "public/admin/reports.js"
+  ],
+  "المكتملة": [
+    "public/admin/reports.js"
+  ],
+  "الإجمالي": [
+    "public/admin/reports.js",
+    "public/customer/view.js"
+  ],
+  "حالة العرض": [
+    "public/admin/reports.js"
+  ],
+  "بحث في المنتجات": [
+    "public/admin/reports.js"
+  ],
+  "مراجعة عروض التجار": [
+    "public/admin/reports.js"
+  ],
+  "نشط زمنياً": [
+    "public/admin/reports.js"
+  ],
+  "أوقفه التاجر": [
+    "public/admin/reports.js"
+  ],
+  "مراجعة": [
+    "public/admin/reports.js"
+  ],
+  "لا توجد عروض مطابقة": [
+    "public/admin/reports.js"
+  ],
+  "مراجعة بيانات المنتجات": [
+    "public/admin/reports.js"
+  ],
+  "عرض البيانات": [
+    "public/admin/reports.js"
+  ],
+  "الكمية": [
+    "public/admin/reports.js",
+    "public/store-experience/js/ui.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "سعر البيع": [
+    "public/admin/reports.js"
+  ],
+  "مراجعة عرض": [
+    "public/admin/reports.js"
+  ],
+  "القرار": [
+    "public/admin/reports.js"
+  ],
+  "موافقة": [
+    "public/admin/reports.js"
+  ],
+  "رفض": [
+    "public/admin/reports.js"
+  ],
+  "سبب القرار": [
+    "public/admin/reports.js"
+  ],
+  "مطلوب للرفض والإيقاف": [
+    "public/admin/reports.js"
+  ],
+  "أدخل سبب الرفض أو الإيقاف": [
+    "public/admin/reports.js"
+  ],
+  "غيّر التاجر العرض": [
+    "public/admin/reports.js"
+  ],
+  "افتح تفاصيله مجدداً": [
+    "public/admin/reports.js"
+  ],
+  "رسوم التوصيل": [
+    "public/admin/reports.js",
+    "public/customer/shop.js",
+    "public/customer/view.js"
+  ],
+  "معلومات المول": [
+    "public/admin/reports.js"
+  ],
+  "معلومات التواصل": [
+    "public/admin/reports.js",
+    "public/vendor/manage.js"
+  ],
+  "العمولة الافتراضية للطلبات الجديدة": [
+    "public/admin/reports.js"
+  ],
+  "حد تنبيه المخزون": [
+    "public/admin/reports.js"
+  ],
+  "سياسة نشر عروض التجار": [
+    "public/admin/reports.js"
+  ],
+  "النشر التلقائي مع المراجعة": [
+    "public/admin/reports.js"
+  ],
+  "يشترط اعتماد الإدارة": [
+    "public/admin/reports.js"
+  ],
+  "شارة الإشعارات": [
+    "public/admin/reports.js"
+  ],
+  "ظاهرة": [
+    "public/admin/reports.js"
+  ],
+  "مخفية": [
+    "public/admin/reports.js"
+  ],
+  "عند اشتراط المراجعة يتوقف تطبيق العروض غير المعتمدة حتى الموافقة": [
+    "public/admin/reports.js"
+  ],
+  "يتقدم العقد الساري على النسبة الخاصة بالتاجر ثم الافتراضية": [
+    "public/admin/reports.js"
+  ],
+  "حفظ الإعدادات": [
+    "public/admin/reports.js",
+    "public/owner/views.js",
+    "public/vendor/manage.js"
+  ],
+  "حسابات الأدوار": [
+    "public/admin/reports.js"
+  ],
+  "إضافة حساب": [
+    "public/admin/reports.js"
+  ],
+  "حسابات التجار مرتبطة بمتاجر هذا المول": [
+    "public/admin/reports.js"
+  ],
+  "حساب مدير المول ينشئه المالك": [
+    "public/admin/reports.js"
+  ],
+  "وينشئ المدير حساب موظف التجميع لموله": [
+    "public/admin/reports.js"
+  ],
+  "لا توجد حسابات أدوار إضافية": [
+    "public/admin/reports.js"
+  ],
+  "أضف حساب تاجر بعد إنشاء متجره": [
+    "public/admin/reports.js"
+  ],
+  "أدخل اسم المول": [
+    "public/admin/reports.js"
+  ],
+  "لا تملك صلاحية إدارة حسابات التجار": [
+    "public/admin/reports.js"
+  ],
+  "تعديل حساب التاجر": [
+    "public/admin/reports.js"
+  ],
+  "حساب تاجر جديد": [
+    "public/admin/reports.js"
+  ],
+  "التحقق بخطوتين غير مفعّل": [
+    "public/admin/reports.js"
+  ],
+  "أنشئ متجرًا أولًا من قسم المتاجر": [
+    "public/admin/reports.js"
+  ],
+  "حُفظ حساب التاجر": [
+    "public/admin/reports.js"
+  ],
+  "رسوم توصيل المول": [
+    "public/admin/reports.js"
+  ],
+  "حُفظت رسوم التوصيل للطلبات الجديدة": [
+    "public/admin/reports.js"
+  ],
+  "نوع الحساب الجديد": [
+    "public/admin/reports.js"
+  ],
+  "حساب تاجر": [
+    "public/admin/reports.js"
+  ],
+  "لا تملك صلاحية إدارة الموظفين": [
+    "public/admin/reports.js"
+  ],
+  "تعديل حساب الموظف": [
+    "public/admin/reports.js"
+  ],
+  "حساب موظف التجميع": [
+    "public/admin/reports.js"
+  ],
+  "حُفظ حساب الموظف": [
+    "public/admin/reports.js"
+  ],
+  "نظرة عامة": [
+    "public/admin/shell.js",
+    "public/vendor/app.js"
+  ],
+  "الطوابق والإشغال": [
+    "public/admin/shell.js"
+  ],
+  "الطلبات المركزية": [
+    "public/admin/shell.js"
+  ],
+  "العقود والعمولات": [
+    "public/admin/shell.js"
+  ],
+  "التقارير المالية": [
+    "public/admin/shell.js"
+  ],
+  "العروض والمحتوى": [
+    "public/admin/shell.js"
+  ],
+  "إعدادات المول": [
+    "public/admin/shell.js"
+  ],
+  "تطبيق": [
+    "public/admin/shell.js",
+    "public/vendor/analytics.js"
+  ],
+  "مسح": [
+    "public/admin/shell.js"
+  ],
+  "لا تملك صلاحية عرض هذا القسم": [
+    "public/admin/shell.js",
+    "public/owner/app.js",
+    "public/vendor/app.js"
+  ],
+  "العودة للنظرة العامة": [
+    "public/admin/shell.js",
+    "public/vendor/app.js"
+  ],
+  "إدارة المول": [
+    "public/admin/shell.js"
+  ],
+  "أقسام الإدارة": [
+    "public/admin/shell.js"
+  ],
+  "خروج": [
+    "public/admin/shell.js",
+    "public/fulfillment/portal.js",
+    "public/owner/app.js"
+  ],
+  "إغلاق القائمة": [
+    "public/admin/shell.js",
+    "public/owner/app.js",
+    "public/vendor/app.js"
+  ],
+  "قائمة الإدارة": [
+    "public/admin/shell.js"
+  ],
+  "الإدارة المركزية": [
+    "public/admin/shell.js"
+  ],
+  "غرفة العمليات": [
+    "public/admin/shell.js",
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "إدارة": [
+    "public/admin/shell.js",
+    "public/admin/shell.js",
+    "public/owner/app.js"
+  ],
+  "الأمان": [
+    "public/admin/shell.js",
+    "public/customer/account.js",
+    "public/owner/app.js"
+  ],
+  "تعذّر فتح لوحة الإدارة": [
+    "public/admin/shell.js"
+  ],
+  "إعادة التحميل": [
+    "public/admin/shell.js"
+  ],
+  "تاريخ النهاية يسبق البداية": [
+    "public/admin/shell.js"
+  ],
+  "تغيّر سجل الإدارة في تبويب آخر": [
+    "public/admin/shell.js"
+  ],
+  "إزالة": [
+    "public/customer/account.js",
+    "public/customer/account.js",
+    "public/customer/view.js"
+  ],
+  "مفضّلتك فارغة": [
+    "public/customer/account.js"
+  ],
+  "احفظ المنتجات بالقلب أثناء تصفّح المتاجر": [
+    "public/customer/account.js"
+  ],
+  "ملفي الشخصي": [
+    "public/customer/account.js"
+  ],
+  "دفتر العناوين": [
+    "public/customer/account.js"
+  ],
+  "اسم الحساب": [
+    "public/customer/account.js"
+  ],
+  "رقم الهاتف": [
+    "public/customer/account.js",
+    "public/customer/shop.js"
+  ],
+  "المنطقة": [
+    "public/customer/account.js",
+    "public/customer/shop.js"
+  ],
+  "حفظ التعديلات": [
+    "public/customer/account.js"
+  ],
+  "إضافة عنوان توصيل": [
+    "public/customer/account.js"
+  ],
+  "حفظ العنوان": [
+    "public/customer/account.js"
+  ],
+  "المنتجات المحفوظة في حسابك": [
+    "public/customer/account.js"
+  ],
+  "تسجيل الخروج": [
+    "public/customer/account.js",
+    "public/owner/app.js",
+    "public/vendor/app.js"
+  ],
+  "تم حفظ معلومات الحساب": [
+    "public/customer/account.js",
+    "app/Http/Controllers/Front/CustomerProfileController.php"
+  ],
+  "تم حفظ العنوان": [
+    "public/customer/account.js"
+  ],
+  "استعادة كلمة المرور بالبريد لم تُجهّز بعد": [
+    "public/customer/auth-bridge.js"
+  ],
+  "جارٍ التحقق": [
+    "public/customer/auth-bridge.js"
+  ],
+  "أكمل التحقق بخطوتين": [
+    "public/customer/auth-bridge.js"
+  ],
+  "تم إنشاء الحساب": [
+    "public/customer/auth-bridge.js"
+  ],
+  "تم الدخول": [
+    "public/customer/auth-bridge.js"
+  ],
+  "إخفاء كلمة المرور": [
+    "public/customer/auth-template.js",
+    "public/vendor/app.js",
+    "public/vendor/app.js"
+  ],
+  "واتصالك ثم أعد المحاولة": [
+    "public/customer/client.js"
+  ],
+  "تعذّر حفظ البيانات المحلية": [
+    "public/customer/model.js",
+    "public/customer/view.js"
+  ],
+  "سجّل دخولك إلى حسابك أولًا": [
+    "public/customer/model.js"
+  ],
+  "استلام من المول": [
+    "public/customer/model.js",
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تم إنشاء الطلب": [
+    "public/customer/model.js",
+    "public/customer/orders.js"
+  ],
+  "بانتظار تجهيز المتاجر": [
+    "public/customer/model.js"
+  ],
+  "تم تجميع الطلب": [
+    "public/customer/model.js",
+    "public/vendor/ledger.js"
+  ],
+  "خرج للتوصيل": [
+    "public/customer/model.js",
+    "public/fulfillment/store.js"
+  ],
+  "جاهز للاستلام": [
+    "public/customer/model.js",
+    "public/fulfillment/store.js"
+  ],
+  "تم التسليم": [
+    "public/customer/model.js",
+    "public/fulfillment/portal.js",
+    "public/fulfillment/store.js"
+  ],
+  "تعذّر تحديث سجل الطلبات المحفوظ": [
+    "public/customer/model.js"
+  ],
+  "تغيّرت محتويات السلة": [
+    "public/customer/model.js"
+  ],
+  "ارجع إلى السلة وراجع المنتجات مجدداً": [
+    "public/customer/model.js"
+  ],
+  "راجع الطلب قبل التأكيد": [
+    "public/customer/order-client.js",
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "رقم الطلب": [
+    "public/customer/orders.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تاريخ الإنشاء": [
+    "public/customer/orders.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تفاصيل الشراء": [
+    "public/customer/orders.js"
+  ],
+  "قطع": [
+    "public/customer/orders.js",
+    "public/customer/view.js",
+    "public/store-experience/js/state.js"
+  ],
+  "طريقة الاستلام": [
+    "public/customer/orders.js",
+    "public/customer/shop.js",
+    "public/fulfillment/portal.js"
+  ],
+  "طلب من": [
+    "public/customer/orders.js"
+  ],
+  "مول الحمرا": [
+    "public/customer/orders.js",
+    "public/customer/shop.js",
+    "public/fulfillment/portal.js"
+  ],
+  "عرض التفاصيل": [
+    "public/customer/orders.js",
+    "public/mall/mall.js"
+  ],
+  "الطلبات الأحدث": [
+    "public/customer/orders.js"
+  ],
+  "الطلبات الأقدم": [
+    "public/customer/orders.js"
+  ],
+  "لا توجد طلبات بعد": [
+    "public/customer/orders.js"
+  ],
+  "بعد تأكيد مشترياتك": [
+    "public/customer/orders.js"
+  ],
+  "ستجد هنا رقم الطلب وتفاصيل كل متجر": [
+    "public/customer/orders.js"
+  ],
+  "تعذّر العثور على الطلب": [
+    "public/customer/orders.js"
+  ],
+  "افتح طلباً محفوظاً في جلسة الزبون الحالية": [
+    "public/customer/orders.js"
+  ],
+  "عرض طلباتي": [
+    "public/customer/orders.js"
+  ],
+  "متابعة التسوق": [
+    "public/customer/orders.js",
+    "public/customer/shop.js"
+  ],
+  "تم حفظ طلبك بنجاح": [
+    "public/customer/orders.js"
+  ],
+  "تم حفظ طلبك التجريبي": [
+    "public/customer/orders.js"
+  ],
+  "وُزّعت اختياراتك على": [
+    "public/customer/orders.js"
+  ],
+  "طلب لكل متجر": [
+    "public/customer/orders.js"
+  ],
+  "مراحل الطلب": [
+    "public/customer/orders.js"
+  ],
+  "أُلغي الطلب وأعيدت الكميات المحجوزة": [
+    "public/customer/orders.js"
+  ],
+  "تم تسليم الطلب وتسجيل دفعه نقدًا": [
+    "public/customer/orders.js"
+  ],
+  "آخر حالة مسجلة لطلبك لدى المتاجر": [
+    "public/customer/orders.js"
+  ],
+  "الحالة التجريبية المحفوظة لهذا الطلب على جهازك": [
+    "public/customer/orders.js"
+  ],
+  "الحالة الحالية": [
+    "public/customer/orders.js"
+  ],
+  "بيانات الطلب": [
+    "public/customer/orders.js"
+  ],
+  "تفاصيل المتاجر": [
+    "public/customer/orders.js"
+  ],
+  "تفاصيل الطلب الرئيسي": [
+    "public/customer/orders.js"
+  ],
+  "تم تجديد الأكواد": [
+    "public/customer/security.js",
+    "public/owner/auth-bridge.js"
+  ],
+  "الأكواد السابقة لم تعد صالحة": [
+    "public/customer/security.js",
+    "public/owner/auth-bridge.js"
+  ],
+  "مراجعة المنتجات": [
+    "public/customer/shop.js"
+  ],
+  "بيانات الزبون": [
+    "public/customer/shop.js"
+  ],
+  "إفراغ السلة": [
+    "public/customer/shop.js",
+    "public/customer/shop.js",
+    "public/customer/shop.js"
+  ],
+  "متابعة إتمام الطلب": [
+    "public/customer/shop.js"
+  ],
+  "ستُزال جميع المنتجات التي اخترتها": [
+    "public/customer/shop.js"
+  ],
+  "الاحتفاظ بالمنتجات": [
+    "public/customer/shop.js"
+  ],
+  "سلتك بانتظار اختياراتك": [
+    "public/customer/shop.js"
+  ],
+  "اجمع منتجاتك من متاجر مختلفة": [
+    "public/customer/shop.js"
+  ],
+  "ثم استلمها بطلب واحد": [
+    "public/customer/shop.js"
+  ],
+  "السلة فارغة": [
+    "public/customer/shop.js"
+  ],
+  "أضف منتجات قبل الانتقال إلى إتمام الطلب": [
+    "public/customer/shop.js"
+  ],
+  "ملاحظات إضافية": [
+    "public/customer/shop.js"
+  ],
+  "اختياري": [
+    "public/customer/shop.js"
+  ],
+  "المول": [
+    "public/customer/shop.js",
+    "public/owner/analytics.js",
+    "public/owner/views.js"
+  ],
+  "نقطة التجميع المركزية": [
+    "public/customer/shop.js",
+    "public/customer/shop.js",
+    "public/customer/shop.js"
+  ],
+  "رسوم توضيحية قدرها ٣": [
+    "public/customer/shop.js"
+  ],
+  "عنوان التوصيل بالتفصيل": [
+    "public/customer/shop.js"
+  ],
+  "تجريبي": [
+    "public/customer/shop.js"
+  ],
+  "مول هذا الطلب": [
+    "public/customer/shop.js"
+  ],
+  "الطلب لمتاجر مول واحد": [
+    "public/customer/shop.js"
+  ],
+  "تبقى منتجات المولات الأخرى في السلة لطلب لاحق": [
+    "public/customer/shop.js"
+  ],
+  "تأكيد الطلب التجريبي": [
+    "public/customer/shop.js"
+  ],
+  "تعديل السلة": [
+    "public/customer/shop.js"
+  ],
+  "أدخل الاسم الكامل": [
+    "public/customer/shop.js"
+  ],
+  "أدخل رقم هاتف صحيحاً من ٧ إلى ١٥ رقماً": [
+    "public/customer/shop.js"
+  ],
+  "أدخل المدينة": [
+    "public/customer/shop.js"
+  ],
+  "أدخل المنطقة": [
+    "public/customer/shop.js"
+  ],
+  "أدخل عنوان التوصيل بالتفصيل": [
+    "public/customer/shop.js"
+  ],
+  "جارٍ حفظ الطلب": [
+    "public/customer/shop.js"
+  ],
+  "تعذّر تحديث الكمية": [
+    "public/customer/shop.js"
+  ],
+  "أدخل أحد أكواد الاسترداد التي احتفظت بها عند التفعيل": [
+    "public/customer/two-factor-challenge.js"
+  ],
+  "استخدام تطبيق المصادقة": [
+    "public/customer/two-factor-challenge.js"
+  ],
+  "الخيار الأساسي": [
+    "public/customer/view.js"
+  ],
+  "تقليل الكمية": [
+    "public/customer/view.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "زيادة الكمية": [
+    "public/customer/view.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "مجموع المتجر": [
+    "public/customer/view.js"
+  ],
+  "ملخص الطلب": [
+    "public/customer/view.js"
+  ],
+  "قيمة المنتجات": [
+    "public/customer/view.js"
+  ],
+  "خصم المتاجر": [
+    "public/customer/view.js"
+  ],
+  "توصيل تجريبي": [
+    "public/customer/view.js"
+  ],
+  "الاستلام من المول": [
+    "public/customer/view.js",
+    "public/fulfillment/portal.js"
+  ],
+  "مجاني": [
+    "public/customer/view.js"
+  ],
+  "الأسعار بالدولار الأمريكي": [
+    "public/customer/view.js"
+  ],
+  "تجربة محلية": [
+    "public/customer/view.js"
+  ],
+  "السلة": [
+    "public/customer/view.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "تحقّق من مساحة المتصفح وإعدادات التخزين وأعد المحاولة": [
+    "public/customer/view.js"
+  ],
+  "تحتاج الكاميرا إلى": [
+    "public/fulfillment/camera.js"
+  ],
+  "أو": [
+    "public/fulfillment/camera.js",
+    "public/owner/app.js",
+    "public/owner/app.js"
+  ],
+  "ومتصفح يدعمها": [
+    "public/fulfillment/camera.js"
+  ],
+  "استخدم الإدخال اليدوي": [
+    "public/fulfillment/camera.js",
+    "public/fulfillment/camera.js",
+    "public/fulfillment/camera.js"
+  ],
+  "قراءة": [
+    "public/fulfillment/camera.js"
+  ],
+  "بالكاميرا غير مدعومة في هذا المتصفح": [
+    "public/fulfillment/camera.js"
+  ],
+  "الكاميرا جاهزة": [
+    "public/fulfillment/camera.js"
+  ],
+  "ضع الرمز داخل الإطار": [
+    "public/fulfillment/camera.js"
+  ],
+  "تعذّرت قراءة الإطار": [
+    "public/fulfillment/camera.js"
+  ],
+  "أعد تشغيل الكاميرا أو أدخل الرمز يدوياً": [
+    "public/fulfillment/camera.js"
+  ],
+  "لم يُمنح إذن الكاميرا": [
+    "public/fulfillment/camera.js"
+  ],
+  "يمكنك لصق الرمز أدناه": [
+    "public/fulfillment/camera.js"
+  ],
+  "لم نعثر على كاميرا": [
+    "public/fulfillment/camera.js"
+  ],
+  "راجع حالة الطلب قبل إعادة المسح": [
+    "public/fulfillment/client.js"
+  ],
+  "حدّث الحالة قبل إعادة الإجراء": [
+    "public/fulfillment/client.js"
+  ],
+  "قائمة الطلبات": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "ماسح الرموز": [
+    "public/fulfillment/portal.js"
+  ],
+  "تجميع الطرود": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "التوصيل المحلي": [
+    "public/fulfillment/portal.js"
+  ],
+  "سجل الإشعارات": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "غير مسجّل": [
+    "public/fulfillment/portal.js",
+    "public/owner/views.js",
+    "public/owner/views.js"
+  ],
+  "العودة إلى الرئيسية": [
+    "public/fulfillment/portal.js",
+    "public/vendor/app.js"
+  ],
+  "اكتمل تجميع الطرد": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js",
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "أصبح الطلب جاهزاً للاستلام": [
+    "public/fulfillment/portal.js"
+  ],
+  "خرج الطرد للتوصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "اكتمل التسليم والتحصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "أُلغي الطلب وأعيد المخزون": [
+    "public/fulfillment/portal.js"
+  ],
+  "دخول مركز التجميع": [
+    "public/fulfillment/portal.js"
+  ],
+  "التجميع والتوصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "اسم الموظف التجريبي": [
+    "public/fulfillment/portal.js"
+  ],
+  "موظف العمليات": [
+    "public/fulfillment/portal.js"
+  ],
+  "رمز الدخول التجريبي": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "إظهار الرمز": [
+    "public/fulfillment/portal.js"
+  ],
+  "دخول مركز العمليات": [
+    "public/fulfillment/portal.js"
+  ],
+  "دخول تجريبي فقط": [
+    "public/fulfillment/portal.js"
+  ],
+  "الرمز": [
+    "public/fulfillment/portal.js"
+  ],
+  "بريد الموظف": [
+    "public/fulfillment/portal.js"
+  ],
+  "حساب الموظف ينشئه مدير المول": [
+    "public/fulfillment/portal.js"
+  ],
+  "التحقق بخطوتين إلزامي": [
+    "public/fulfillment/portal.js"
+  ],
+  "التنقل الرئيسي": [
+    "public/fulfillment/portal.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "اكتمل تجهيز": [
+    "public/fulfillment/portal.js"
+  ],
+  "الطلب جاهز للتجميع": [
+    "public/fulfillment/portal.js"
+  ],
+  "استلام فرع": [
+    "public/fulfillment/portal.js"
+  ],
+  "اكتمل استلام جميع الفروع": [
+    "public/fulfillment/portal.js"
+  ],
+  "العمليات اللوجستية": [
+    "public/fulfillment/portal.js"
+  ],
+  "تابع جاهزية التجار وحركة الطرود حتى التسليم": [
+    "public/fulfillment/portal.js"
+  ],
+  "فتح الماسح": [
+    "public/fulfillment/portal.js"
+  ],
+  "حالة الطلبات": [
+    "public/fulfillment/portal.js"
+  ],
+  "طلب رئيسي": [
+    "public/fulfillment/portal.js",
+    "public/owner/app.js"
+  ],
+  "نشاط العمليات": [
+    "public/fulfillment/portal.js"
+  ],
+  "فترة النشاط": [
+    "public/fulfillment/portal.js"
+  ],
+  "عمليات مسجلة في الفترة": [
+    "public/fulfillment/portal.js"
+  ],
+  "ملخص التجميع": [
+    "public/fulfillment/portal.js"
+  ],
+  "الطرود التي اكتمل تجميعها": [
+    "public/fulfillment/portal.js"
+  ],
+  "متوسط مدة التجميع": [
+    "public/fulfillment/portal.js"
+  ],
+  "دقيقة": [
+    "public/fulfillment/portal.js"
+  ],
+  "لا تتوفر أوقات بعد": [
+    "public/fulfillment/portal.js"
+  ],
+  "جهّزت الطلب": [
+    "public/fulfillment/portal.js"
+  ],
+  "بانتظار التجهيز": [
+    "public/fulfillment/portal.js"
+  ],
+  "فتح التفاصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "مسح الفلاتر": [
+    "public/fulfillment/portal.js"
+  ],
+  "تظهر هنا": [
+    "public/fulfillment/portal.js"
+  ],
+  "طلبات الزبائن المحفوظة لمولك": [
+    "public/fulfillment/portal.js"
+  ],
+  "طلبات الزبائن المحفوظة في هذا المتصفح": [
+    "public/fulfillment/portal.js"
+  ],
+  "الطلب الرئيسي": [
+    "public/fulfillment/portal.js",
+    "public/vendor/analytics.js"
+  ],
+  "اختر طلباً": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "ماسح رموز التجار": [
+    "public/fulfillment/portal.js"
+  ],
+  "اختر الطلب": [
+    "public/fulfillment/portal.js"
+  ],
+  "ثم وجّه الكاميرا إلى رمز التاجر": [
+    "public/fulfillment/portal.js"
+  ],
+  "تشغيل الكاميرا": [
+    "public/fulfillment/portal.js"
+  ],
+  "إيقاف الكاميرا": [
+    "public/fulfillment/portal.js"
+  ],
+  "إدخال يدوي": [
+    "public/fulfillment/portal.js"
+  ],
+  "الصق رمز التجميع الموثق الصادر من حساب التاجر": [
+    "public/fulfillment/portal.js"
+  ],
+  "الصق محتوى رمز التاجر أو أدخل رقم طلبه الفرعي للتجربة": [
+    "public/fulfillment/portal.js"
+  ],
+  "محتوى الرمز": [
+    "public/fulfillment/portal.js"
+  ],
+  "تأكيد استلام الفرع": [
+    "public/fulfillment/portal.js"
+  ],
+  "يُحفظ الاستلام في قاعدة البيانات": [
+    "public/fulfillment/portal.js"
+  ],
+  "لا تُسجّل دفعة مالية": [
+    "public/fulfillment/portal.js"
+  ],
+  "التحقق محلي لتجميع المنتجات": [
+    "public/fulfillment/portal.js"
+  ],
+  "لا تُسجّل أي دفعة مالية": [
+    "public/fulfillment/portal.js"
+  ],
+  "فتح الطرد": [
+    "public/fulfillment/portal.js"
+  ],
+  "تحتاج بيانات الطلب إلى مراجعة": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تم استلام": [
+    "public/fulfillment/portal.js"
+  ],
+  "اختر طلباً لعرض طرده": [
+    "public/fulfillment/portal.js"
+  ],
+  "يعرض كل فرع منتجات التاجر وكمياتها وحالة استلامها": [
+    "public/fulfillment/portal.js"
+  ],
+  "هذا الطلب ملغى": [
+    "public/fulfillment/portal.js",
+    "app/Http/Controllers/Dashboard/FulfillmentController.php",
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "أعيدت الكميات المحجوزة": [
+    "public/fulfillment/portal.js"
+  ],
+  "لا يمكن متابعة التجميع": [
+    "public/fulfillment/portal.js"
+  ],
+  "تم الاستلام": [
+    "public/fulfillment/portal.js"
+  ],
+  "جاهز للمسح": [
+    "public/fulfillment/portal.js"
+  ],
+  "بانتظار تجهيز التاجر": [
+    "public/fulfillment/portal.js"
+  ],
+  "محتويات الطرد": [
+    "public/fulfillment/portal.js"
+  ],
+  "مسح فرع": [
+    "public/fulfillment/portal.js"
+  ],
+  "تأكيد اكتمال الطرد": [
+    "public/fulfillment/portal.js"
+  ],
+  "متابعة": [
+    "public/fulfillment/portal.js"
+  ],
+  "لا تتوفر بيانات توصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "إخراج الطرد للتوصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "إعلان الجاهزية للاستلام": [
+    "public/fulfillment/portal.js"
+  ],
+  "تأكيد التسليم للزبون": [
+    "public/fulfillment/portal.js"
+  ],
+  "تم التسليم والتحصيل": [
+    "public/fulfillment/portal.js",
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "لا توجد طرود في هذه القائمة": [
+    "public/fulfillment/portal.js"
+  ],
+  "تظهر الطرود هنا بعد تأكيد اكتمال التجميع": [
+    "public/fulfillment/portal.js"
+  ],
+  "من حالة التاجر الحالية": [
+    "public/fulfillment/portal.js"
+  ],
+  "لا توجد إشعارات تشغيلية بعد": [
+    "public/fulfillment/portal.js"
+  ],
+  "مراجعة سجل الطلبات": [
+    "public/fulfillment/portal.js"
+  ],
+  "احتُفظ بالبيانات المحلية": [
+    "public/fulfillment/portal.js"
+  ],
+  "تم التحقق من استلام الفرع في مركز التجميع": [
+    "public/fulfillment/portal.js"
+  ],
+  "اسم الموظف مطلوب": [
+    "public/fulfillment/portal.js"
+  ],
+  "ورمز الدخول التجريبي هو": [
+    "public/fulfillment/portal.js"
+  ],
+  "أُوقفت الكاميرا": [
+    "public/fulfillment/portal.js"
+  ],
+  "تأكيد تسليم الطرد": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تحقق من هوية المستلم ورقم الطلب": [
+    "public/fulfillment/portal.js"
+  ],
+  "المبلغ المطلوب": [
+    "public/fulfillment/portal.js"
+  ],
+  "اسم المستلم الفعلي": [
+    "public/fulfillment/portal.js"
+  ],
+  "المبلغ المحصّل بالدولار": [
+    "public/fulfillment/portal.js"
+  ],
+  "تأكيد التحقق والتحصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "اختر التأكيد بعد التحقق": [
+    "public/fulfillment/portal.js"
+  ],
+  "تحققت من المستلم واستلمت المبلغ كاملًا": [
+    "public/fulfillment/portal.js"
+  ],
+  "تأكيد التسليم والتحصيل": [
+    "public/fulfillment/portal.js"
+  ],
+  "رجوع": [
+    "public/fulfillment/portal.js",
+    "public/fulfillment/portal.js"
+  ],
+  "تحقّق من هوية المستلم ورقم الطلب": [
+    "public/fulfillment/portal.js"
+  ],
+  "قبل التأكيد": [
+    "public/fulfillment/portal.js"
+  ],
+  "تأكيد التسليم": [
+    "public/fulfillment/portal.js"
+  ],
+  "بانتظار التجار": [
+    "public/fulfillment/store.js"
+  ],
+  "قيد التجميع": [
+    "public/fulfillment/store.js"
+  ],
+  "طرد مكتمل": [
+    "public/fulfillment/store.js"
+  ],
+  "يتطلب مراجعة": [
+    "public/fulfillment/store.js"
+  ],
+  "محتوى غير صالح": [
+    "public/fulfillment/store.js"
+  ],
+  "الصق نص": [
+    "public/fulfillment/store.js"
+  ],
+  "أو معرّف الطلب الفرعي كاملاً": [
+    "public/fulfillment/store.js"
+  ],
+  "صيغة الرمز غير متوافقة مع رمز التاجر": [
+    "public/fulfillment/store.js"
+  ],
+  "إجراء غير متاح": [
+    "public/fulfillment/store.js"
+  ],
+  "الطلب غير متاح": [
+    "public/fulfillment/store.js"
+  ],
+  "حدّث القائمة": [
+    "public/fulfillment/store.js"
+  ],
+  "سجّل دخول الموظف أولاً": [
+    "public/fulfillment/store.js"
+  ],
+  "تعذّر تحديد الطلب الرئيسي": [
+    "public/fulfillment/store.js"
+  ],
+  "راجع بيانات هذا الطلب قبل متابعة الإجراء": [
+    "public/fulfillment/store.js"
+  ],
+  "الرمز يخصّ طلباً رئيسياً آخر": [
+    "public/fulfillment/store.js"
+  ],
+  "معرّف المتجر أو الطلب الفرعي غير مطابق": [
+    "public/fulfillment/store.js"
+  ],
+  "سبق استلام هذا الطلب الفرعي": [
+    "public/fulfillment/store.js"
+  ],
+  "هذا الفرع غير متاح للاستلام": [
+    "public/fulfillment/store.js"
+  ],
+  "تحقّق من جاهزية التاجر": [
+    "public/fulfillment/store.js"
+  ],
+  "الإجراء غير متاح في المرحلة الحالية": [
+    "public/fulfillment/store.js"
+  ],
+  "تعذّر حفظ العملية": [
+    "public/fulfillment/store.js"
+  ],
+  "تحقق من مساحة التخزين ثم أعد المحاولة": [
+    "public/fulfillment/store.js"
+  ],
+  "سوريا": [
+    "public/mall/mall-data.js"
+  ],
+  "الطابق الأرضي": [
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js"
+  ],
+  "الطابق الأول": [
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js"
+  ],
+  "الألبسة والموضة": [
+    "public/mall/mall-data.js",
+    "app/Models/Store.php"
+  ],
+  "المنزل والمفروشات": [
+    "public/mall/mall-data.js",
+    "app/Models/Store.php"
+  ],
+  "أزياء الحمرا الملكية": [
+    "public/mall/mall-data.js"
+  ],
+  "تفاصيل أنيقة وإطلالات تختارينها على ذوقك": [
+    "public/mall/mall-data.js"
+  ],
+  "اكتشف تشكيلة توضيحية من الأزياء والإكسسوارات": [
+    "public/mall/mall-data.js"
+  ],
+  "من القطع اليومية إلى المناسبات الخاصة": [
+    "public/mall/mall-data.js"
+  ],
+  "قرب البهو الرئيسي": [
+    "public/mall/mall-data.js"
+  ],
+  "الوحدة مستندة إلى نموذج الخريطة": [
+    "public/mall/mall-data.js"
+  ],
+  "وليست موقعاً موثقاً": [
+    "public/mall/mall-data.js"
+  ],
+  "بدلة رسمية كلاسيكية": [
+    "public/mall/mall-data.js"
+  ],
+  "تشكيلة توضيحية": [
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js"
+  ],
+  "حقيبة جلدية": [
+    "public/mall/mall-data.js"
+  ],
+  "ألوان متعددة": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج": [
+    "public/mall/mall-data.js"
+  ],
+  "نيكسورا تك للإلكترونيات": [
+    "public/mall/mall-data.js"
+  ],
+  "عالم من الأجهزة والتقنيات في مكان واحد": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج لمتجر يقدم الحواسيب والهواتف والإكسسوارات الذكية لتجربة يومية أكثر سهولة": [
+    "public/mall/mall-data.js"
+  ],
+  "مقابل منطقة البهو في نموذج الخريطة": [
+    "public/mall/mall-data.js"
+  ],
+  "سماعات لاسلكية": [
+    "public/mall/mall-data.js"
+  ],
+  "منتج توضيحي": [
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js"
+  ],
+  "أجهزة ذكية": [
+    "public/mall/mall-data.js"
+  ],
+  "كافيه الدانا المختص": [
+    "public/mall/mall-data.js"
+  ],
+  "خذ استراحة على مزاجك بين جولات التسوق": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج لمقهى يجمع القهوة المختصة مع المخبوزات الطازجة والجلسات الهادئة": [
+    "public/mall/mall-data.js"
+  ],
+  "إلى يمين النافورة في نموذج الخريطة": [
+    "public/mall/mall-data.js"
+  ],
+  "قهوة ومخبوزات": [
+    "public/mall/mall-data.js"
+  ],
+  "قائمة تجريبية": [
+    "public/mall/mall-data.js"
+  ],
+  "مجوهرات وساعات النخبة": [
+    "public/mall/mall-data.js"
+  ],
+  "لمسات صغيرة تترك أثراً جميلاً": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج من دليل الخريطة للمجوهرات والساعات والعطور الشرقية": [
+    "public/mall/mall-data.js"
+  ],
+  "بتشكيلة مناسبة للهدايا والمناسبات": [
+    "public/mall/mall-data.js"
+  ],
+  "الجناح الأيمن في نموذج الخريطة": [
+    "public/mall/mall-data.js"
+  ],
+  "حالة الإغلاق في الدليل تجريبية ومستقلة عن حالة الخريطة": [
+    "public/mall/mall-data.js"
+  ],
+  "عطر شرقي": [
+    "public/mall/mall-data.js"
+  ],
+  "سوق ومطعم الشام الكبير": [
+    "public/mall/mall-data.js"
+  ],
+  "اجمع العائلة حول نكهات شامية محببة بعد يوم من التسوق": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج لمطعم مع جلسات مطلة على البهو وركن للمأكولات والمنتجات المحلية": [
+    "public/mall/mall-data.js"
+  ],
+  "قرب الجسر في نموذج الخريطة": [
+    "public/mall/mall-data.js"
+  ],
+  "جلسة عائلية ووجبات شامية": [
+    "public/mall/mall-data.js"
+  ],
+  "صورة وقائمة توضيحية": [
+    "public/mall/mall-data.js"
+  ],
+  "هوم ستايل": [
+    "public/mall/mall-data.js"
+  ],
+  "مساحات تشبهك": [
+    "public/mall/mall-data.js"
+  ],
+  "وتفاصيل تجعل البيت أجمل": [
+    "public/mall/mall-data.js"
+  ],
+  "اكتشف نموذجاً لتشكيلات الأثاث والإضاءة والديكور بلمسات معاصرة ودافئة": [
+    "public/mall/mall-data.js"
+  ],
+  "موضع افتراضي في الطابق الأول لغرض تجربة الدليل": [
+    "public/mall/mall-data.js"
+  ],
+  "هذا المتجر غير مرسوم في الخريطة الحالية": [
+    "public/mall/mall-data.js",
+    "public/store-experience/js/store.js"
+  ],
+  "زاوية معيشة عصرية": [
+    "public/mall/mall-data.js"
+  ],
+  "أريكة بتفاصيل دافئة": [
+    "public/mall/mall-data.js"
+  ],
+  "خطوات صغيرة": [
+    "public/mall/mall-data.js"
+  ],
+  "عالم صغير من الألوان والمرح": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج لمتجر ألعاب وهدايا للأطفال": [
+    "public/mall/mall-data.js"
+  ],
+  "يساعد على استكشاف فلترة الدليل وتجربة تفاصيل المتاجر": [
+    "public/mall/mall-data.js"
+  ],
+  "موضع افتراضي في الطابق الأول": [
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js"
+  ],
+  "لم تتم إضافة هذا النموذج إلى الخريطة الأصلية": [
+    "public/mall/mall-data.js"
+  ],
+  "دمية دب ناعمة": [
+    "public/mall/mall-data.js"
+  ],
+  "أورا للعطور والجمال": [
+    "public/mall/mall-data.js"
+  ],
+  "اكتشف عطرك المفضل ولمساتك الخاصة": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج لمتجر عطور ومستحضرات عناية مع صور توضيحية من أصول": [
+    "public/mall/mall-data.js"
+  ],
+  "موضع افتراضي في الطابق الأرضي": [
+    "public/mall/mall-data.js"
+  ],
+  "غير موجود ضمن متاجر الخريطة الخمسة": [
+    "public/mall/mall-data.js"
+  ],
+  "عطر بلمسات زهرية": [
+    "public/mall/mall-data.js"
+  ],
+  "ستوديو للأزياء": [
+    "public/mall/mall-data.js"
+  ],
+  "إطلالات يومية بروح عصرية": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج إضافي لمتجر أزياء لتجربة دمج البحث مع التصنيفات والطوابق وحالات المتاجر": [
+    "public/mall/mall-data.js"
+  ],
+  "لا توجد نقطة لهذا المتجر على الخريطة الحالية": [
+    "public/mall/mall-data.js"
+  ],
+  "حقيبة يومية": [
+    "public/mall/mall-data.js"
+  ],
+  "إطلالة جديدة": [
+    "public/mall/mall-data.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "بسعر ألطف": [
+    "public/mall/mall-data.js"
+  ],
+  "تخفيض توضيحي على قطع مختارة من تشكيلة الموسم": [
+    "public/mall/mall-data.js"
+  ],
+  "عرض تجريبي": [
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js"
+  ],
+  "غير متاح للشراء": [
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js",
+    "public/mall/mall-data.js"
+  ],
+  "ترقية صغيرة ليومك": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج لعرض على مجموعة من الإكسسوارات التقنية": [
+    "public/mall/mall-data.js"
+  ],
+  "للّمة العائلة طعم آخر": [
+    "public/mall/mall-data.js"
+  ],
+  "عرض توضيحي على الوجبات العائلية المختارة": [
+    "public/mall/mall-data.js"
+  ],
+  "جدّد ركنك المفضل": [
+    "public/mall/mall-data.js"
+  ],
+  "نموذج لخصم على قطع الديكور والإكسسوارات المنزلية": [
+    "public/mall/mall-data.js"
+  ],
+  "إيقاف مؤثرات الصفحة": [
+    "public/mall/mall-effects.js"
+  ],
+  "مؤثرات الصفحة موقوفة وفق إعداد تقليل الحركة": [
+    "public/mall/mall-effects.js"
+  ],
+  "تشغيل مؤثرات الصفحة": [
+    "public/mall/mall-effects.js",
+    "public/mall/mall-effects.js"
+  ],
+  "الحركة مهدأة وفق إعداد الجهاز": [
+    "public/mall/mall-effects.js"
+  ],
+  "هادئة": [
+    "public/mall/mall-effects.js"
+  ],
+  "أإآ": [
+    "public/mall/mall.js",
+    "public/store-experience/js/store.js"
+  ],
+  "إغلاق قائمة التنقل": [
+    "public/mall/mall.js"
+  ],
+  "المعاينة التفاعلية غير متاحة حالياً": [
+    "public/mall/mall.js"
+  ],
+  "تأكد من اتصال الإنترنت ودعم": [
+    "public/mall/mall.js"
+  ],
+  "في متصفحك": [
+    "public/mall/mall.js"
+  ],
+  "يمكنك إعادة المحاولة أو فتح الخريطة الأصلية مستقلة": [
+    "public/mall/mall.js"
+  ],
+  "إعادة محاولة تشغيل الخريطة": [
+    "public/mall/mall.js"
+  ],
+  "الخريطة جاهزة": [
+    "public/mall/mall.js"
+  ],
+  "اسحب لتدوير المشهد أو اختر أحد متاجرها الخمسة": [
+    "public/mall/mall.js"
+  ],
+  "عرض الخريطة مستقل": [
+    "public/mall/mall.js"
+  ],
+  "للربط مع المتاجر": [
+    "public/mall/mall.js"
+  ],
+  "شغّل المشروع باستخدام": [
+    "public/mall/mall.js"
+  ],
+  "ثم أعد تحميل الصفحة": [
+    "public/mall/mall.js"
+  ],
+  "تعذّر تأكيد جاهزية العرض ثلاثي الأبعاد": [
+    "public/mall/mall.js"
+  ],
+  "استخدم الخيارات أدناه لإعادة المحاولة أو فتح الخريطة الأصلية": [
+    "public/mall/mall.js"
+  ],
+  "جارٍ تحميل الخريطة ومكتبات العرض ثلاثي الأبعاد": [
+    "public/mall/mall.js"
+  ],
+  "تم تحديد": [
+    "public/mall/mall.js",
+    "public/mall/mall.js"
+  ],
+  "في الخريطة الأصلية": [
+    "public/mall/mall.js",
+    "public/mall/mall.js"
+  ],
+  "الموقع والبيانات ضمن نموذج تجريبي": [
+    "public/mall/mall.js"
+  ],
+  "على الخريطة": [
+    "public/mall/mall.js"
+  ],
+  "تعذّر تحديد المتجر حالياً": [
+    "public/mall/mall.js"
+  ],
+  "يمكنك اختياره من دليل المتاجر داخل الخريطة": [
+    "public/mall/mall.js"
+  ],
+  "إعداد تقليل الحركة مفعّل": [
+    "public/mall/mall.js"
+  ],
+  "يمكنك تشغيل الخريطة ثلاثية الأبعاد باختيار الزر أدناه": [
+    "public/mall/mall.js"
+  ],
+  "تعذّر تغيير الطابق": [
+    "public/mall/mall.js"
+  ],
+  "استخدم أزرار الطوابق داخل الخريطة": [
+    "public/mall/mall.js"
+  ],
+  "الدليل غير متاح حالياً": [
+    "public/mall/mall.js"
+  ],
+  "متجران": [
+    "public/mall/mall.js"
+  ],
+  "اضغط للدخول إلى تفاصيل المتجر": [
+    "public/mall/mall.js"
+  ],
+  "عرض تفاصيل": [
+    "public/mall/mall.js",
+    "public/mall/mall.js"
+  ],
+  "عرض تفاصيل المتجر": [
+    "public/mall/mall.js"
+  ],
+  "البحث": [
+    "public/mall/mall.js",
+    "public/store-experience/js/store.js"
+  ],
+  "صورة توضيحية لنشاط": [
+    "public/mall/mall.js",
+    "public/store-experience/js/store.js"
+  ],
+  "بيانات المتجر ومنتجاته المسجلة": [
+    "public/mall/mall.js"
+  ],
+  "إتمام الطلبات الفعلية قيد الربط": [
+    "public/mall/mall.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "صور توضيحية للمتجر": [
+    "public/mall/mall.js"
+  ],
+  "عرض الصورة التوضيحية": [
+    "public/mall/mall.js"
+  ],
+  "الطابق غير محدد": [
+    "public/mall/mall.js",
+    "app/Models/Store.php"
+  ],
+  "الوحدة": [
+    "public/mall/mall.js"
+  ],
+  "من اختيارات المتجر": [
+    "public/mall/mall.js"
+  ],
+  "عروض المتجر": [
+    "public/mall/mall.js",
+    "public/vendor/manage.js"
+  ],
+  "لا توجد عروض منشورة لهذا المتجر": [
+    "public/mall/mall.js"
+  ],
+  "عرض المتجر في الخريطة": [
+    "public/mall/mall.js"
+  ],
+  "المتجر غير مرتبط بموقع على الخريطة التوضيحية الحالية": [
+    "public/mall/mall.js"
+  ],
+  "الطابق والوحدة مبينان أعلاه": [
+    "public/mall/mall.js"
+  ],
+  "عرض الأزياء": [
+    "public/mall/mall.js"
+  ],
+  "عرض الإلكترونيات": [
+    "public/mall/mall.js"
+  ],
+  "عرض العائلة": [
+    "public/mall/mall.js"
+  ],
+  "خصم تجريبي": [
+    "public/mall/mall.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "صورة حذاء رياضي توضيحي": [
+    "public/mall/mall.js"
+  ],
+  "مولّدة خصيصاً لقسم العروض": [
+    "public/mall/mall.js"
+  ],
+  "اختر فترة صحيحة لا تتجاوز سنة": [
+    "public/owner/analytics.js"
+  ],
+  "متاجر مسجلة حالياً": [
+    "public/owner/analytics.js"
+  ],
+  "طلبات الفترة": [
+    "public/owner/analytics.js",
+    "public/owner/views.js"
+  ],
+  "مكتملة": [
+    "public/owner/analytics.js",
+    "public/owner/views.js"
+  ],
+  "إجمالي قيمة الطلبات": [
+    "public/owner/analytics.js"
+  ],
+  "محذوف": [
+    "public/owner/analytics.js",
+    "public/owner/views.js"
+  ],
+  "غير مسجل": [
+    "public/owner/analytics.js"
+  ],
+  "النظرة العامة": [
+    "public/owner/app.js"
+  ],
+  "الزبائن": [
+    "public/owner/app.js"
+  ],
+  "الطلبات": [
+    "public/owner/app.js"
+  ],
+  "التقارير": [
+    "public/owner/app.js"
+  ],
+  "الإعدادات": [
+    "public/owner/app.js"
+  ],
+  "تراجع": [
+    "public/owner/app.js"
+  ],
+  "العودة إلى رئيسية": [
+    "public/owner/app.js"
+  ],
+  "دخول مالك منصة": [
+    "public/owner/app.js"
+  ],
+  "لمبة نيون تفاعلية": [
+    "public/owner/app.js"
+  ],
+  "تعذّر تحميل البيانات": [
+    "public/owner/app.js"
+  ],
+  "إعادة المحاولة": [
+    "public/owner/app.js",
+    "public/vendor/app.js"
+  ],
+  "مساحة مالك المنصة": [
+    "public/owner/app.js"
+  ],
+  "قائمة المالك": [
+    "public/owner/app.js"
+  ],
+  "إدارة المنصة": [
+    "public/owner/app.js"
+  ],
+  "مالك المنصة": [
+    "public/owner/app.js"
+  ],
+  "لا تملك صلاحية تعديل المولات": [
+    "public/owner/app.js"
+  ],
+  "تعديل بيانات المول": [
+    "public/owner/app.js",
+    "public/owner/app.js"
+  ],
+  "إضافة مول": [
+    "public/owner/app.js",
+    "public/owner/views.js"
+  ],
+  "الغلاف المرفوع": [
+    "public/owner/app.js"
+  ],
+  "اختر صورة": [
+    "public/owner/app.js",
+    "public/vendor/manage.js",
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "بحجم أقصى": [
+    "public/owner/app.js",
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "كيلوبايت": [
+    "public/owner/app.js",
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "تعذرت قراءة الصورة": [
+    "public/owner/app.js"
+  ],
+  "تعذّر عرض الصورة المختارة": [
+    "public/owner/app.js"
+  ],
+  "حذف": [
+    "public/owner/app.js",
+    "public/owner/views.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "حظر": [
+    "public/owner/app.js"
+  ],
+  "استعادة": [
+    "public/owner/app.js",
+    "public/owner/app.js",
+    "public/owner/views.js"
+  ],
+  "تفعيل": [
+    "public/owner/app.js",
+    "public/owner/views.js",
+    "public/vendor/manage.js"
+  ],
+  "سيُنقل إلى المحذوفات وتبقى الطلبات التاريخية وإجمالياتها محفوظة": [
+    "public/owner/app.js"
+  ],
+  "سيتوقف دخول هذا الحساب وتعديل ملفه وتأكيد مشترياته حتى إعادة تفعيله": [
+    "public/owner/app.js"
+  ],
+  "سيُستبعد المول من الشبكة النشطة ويبقى في قائمة الإدارة": [
+    "public/owner/app.js"
+  ],
+  "سيعود إلى السجلات النشطة": [
+    "public/owner/app.js"
+  ],
+  "يُحفظ هذا الإجراء في قاعدة بيانات المنصة": [
+    "public/owner/app.js"
+  ],
+  "يسري هذا الإجراء على التجربة المحلية": [
+    "public/owner/app.js"
+  ],
+  "الآن": [
+    "public/owner/app.js"
+  ],
+  "تاريخ إنشاء الحساب": [
+    "public/owner/app.js"
+  ],
+  "الطلبات وقيمتها": [
+    "public/owner/app.js"
+  ],
+  "آخر طلب مسجل": [
+    "public/owner/app.js"
+  ],
+  "إلغاء الحظر": [
+    "public/owner/app.js"
+  ],
+  "حظر الحساب": [
+    "public/owner/app.js"
+  ],
+  "حذف الحساب": [
+    "public/owner/app.js"
+  ],
+  "مدراء": [
+    "public/owner/app.js"
+  ],
+  "إضافة مدير": [
+    "public/owner/app.js"
+  ],
+  "مفعّل": [
+    "public/owner/app.js"
+  ],
+  "غير مفعّل": [
+    "public/owner/app.js"
+  ],
+  "لا يوجد مدير مسجل لهذا المول": [
+    "public/owner/app.js"
+  ],
+  "تعديل حساب المدير": [
+    "public/owner/app.js"
+  ],
+  "إضافة مدير للمول": [
+    "public/owner/app.js"
+  ],
+  "إخفاء": [
+    "public/owner/app.js",
+    "public/owner/neon-lamp.js"
+  ],
+  "حُفظ تغيير الحالة": [
+    "public/owner/app.js"
+  ],
+  "أُعيدت الحالة السابقة": [
+    "public/owner/app.js"
+  ],
+  "حُفظت بيانات المول": [
+    "public/owner/app.js"
+  ],
+  "حُفظت إعدادات لوحة المالك": [
+    "public/owner/app.js",
+    "public/owner/app.js",
+    "app/Http/Controllers/Dashboard/PlatformSettingsController.php"
+  ],
+  "حُفظ حساب مدير المول": [
+    "public/owner/app.js"
+  ],
+  "تعذّرت قراءة السجل المحلي": [
+    "public/owner/data.js"
+  ],
+  "احتُفظ بنسخته السابقة": [
+    "public/owner/data.js"
+  ],
+  "المول المرتبط بكتالوج نيكسورا وبوابات التجار والتجميع": [
+    "public/owner/data.js"
+  ],
+  "هذه العملية تحتاج مسار الحفظ الخادمي المخصص": [
+    "public/owner/data.js"
+  ],
+  "أعد الدخول إلى بوابة المالك": [
+    "public/owner/data.js"
+  ],
+  "أغلق النافذة ثم أعد المحاولة": [
+    "public/owner/data.js"
+  ],
+  "جرّب صورة أصغر أو تحقق من مساحة التخزين": [
+    "public/owner/data.js"
+  ],
+  "المول غير موجود": [
+    "public/owner/data.js",
+    "public/owner/data.js"
+  ],
+  "أعد تحميل القائمة": [
+    "public/owner/data.js",
+    "public/owner/data.js"
+  ],
+  "مول بنفس الاسم والمدينة مسجل مسبقاً": [
+    "public/owner/data.js"
+  ],
+  "اسحب الحبل أو اضغط": [
+    "public/owner/neon-lamp.js"
+  ],
+  "لتشغيل وإطفاء المصباح": [
+    "public/owner/neon-lamp.js"
+  ],
+  "محظور": [
+    "public/owner/views.js",
+    "public/owner/views.js",
+    "public/owner/views.js"
+  ],
+  "تفاصيل يوم": [
+    "public/owner/views.js"
+  ],
+  "شبكة المولات": [
+    "public/owner/views.js"
+  ],
+  "نظرة على المنصة": [
+    "public/owner/views.js"
+  ],
+  "مول نشط ضمن شبكة": [
+    "public/owner/views.js"
+  ],
+  "لا توجد مولات ظاهرة حالياً": [
+    "public/owner/views.js"
+  ],
+  "أداء المنصة": [
+    "public/owner/views.js"
+  ],
+  "جميع الفترات": [
+    "public/owner/views.js"
+  ],
+  "المولات المسجّلة": [
+    "public/owner/views.js",
+    "public/owner/views.js"
+  ],
+  "المتاجر المسجّلة": [
+    "public/owner/views.js"
+  ],
+  "متجر نشط": [
+    "public/owner/views.js"
+  ],
+  "حسابات الزبائن": [
+    "public/owner/views.js"
+  ],
+  "قيمة الطلبات المسجّلة": [
+    "public/owner/views.js"
+  ],
+  "تجريبية": [
+    "public/owner/views.js"
+  ],
+  "شاملة رسوم التوصيل": [
+    "public/owner/views.js"
+  ],
+  "حركة الطلبات": [
+    "public/owner/views.js"
+  ],
+  "آخر سبعة أيام": [
+    "public/owner/views.js"
+  ],
+  "ملخص الشبكة": [
+    "public/owner/views.js"
+  ],
+  "طلب": [
+    "public/owner/views.js",
+    "public/owner/views.js",
+    "public/owner/views.js"
+  ],
+  "للمراجعة": [
+    "public/owner/views.js"
+  ],
+  "حساب محظور و": [
+    "public/owner/views.js"
+  ],
+  "مول موقوف": [
+    "public/owner/views.js"
+  ],
+  "إدارة المولات": [
+    "public/owner/views.js"
+  ],
+  "البحث بالاسم أو المدينة": [
+    "public/owner/views.js"
+  ],
+  "حالة المول": [
+    "public/owner/views.js"
+  ],
+  "المحذوفات": [
+    "public/owner/views.js",
+    "public/owner/views.js"
+  ],
+  "تاريخ الإضافة": [
+    "public/owner/views.js"
+  ],
+  "لا توجد مولات تطابق البحث": [
+    "public/owner/views.js"
+  ],
+  "زبائن المنصة": [
+    "public/owner/views.js"
+  ],
+  "بحث بالاسم أو البريد أو المعرّف": [
+    "public/owner/views.js"
+  ],
+  "الحسابات الحالية": [
+    "public/owner/views.js"
+  ],
+  "فتح الحساب": [
+    "public/owner/views.js"
+  ],
+  "لا توجد حسابات مطابقة": [
+    "public/owner/views.js"
+  ],
+  "تظهر حسابات الزبائن المسجلة في المنصة": [
+    "public/owner/views.js"
+  ],
+  "متاجر الشبكة": [
+    "public/owner/views.js"
+  ],
+  "نشطة": [
+    "public/owner/views.js"
+  ],
+  "موقوفة": [
+    "public/owner/views.js"
+  ],
+  "توزيع المتاجر حسب المول": [
+    "public/owner/views.js"
+  ],
+  "طلبات المنصة": [
+    "public/owner/views.js"
+  ],
+  "طلبات رئيسية": [
+    "public/owner/views.js"
+  ],
+  "قيد المعالجة": [
+    "public/owner/views.js"
+  ],
+  "سجل الطلبات الرئيسية": [
+    "public/owner/views.js"
+  ],
+  "يظهر أول طلب هنا بعد تأكيد الشراء من واجهة الزبون": [
+    "public/owner/views.js"
+  ],
+  "التقارير العامة": [
+    "public/owner/views.js"
+  ],
+  "الفترة": [
+    "public/owner/views.js"
+  ],
+  "آخر": [
+    "public/owner/views.js",
+    "public/owner/views.js",
+    "public/owner/views.js"
+  ],
+  "يوماً": [
+    "public/owner/views.js",
+    "public/owner/views.js",
+    "public/vendor/analytics.js"
+  ],
+  "فترة مخصصة": [
+    "public/owner/views.js"
+  ],
+  "تطبيق الفترة": [
+    "public/owner/views.js"
+  ],
+  "مقارنة أداء المولات": [
+    "public/owner/views.js"
+  ],
+  "متاجر حالية": [
+    "public/owner/views.js"
+  ],
+  "قيمة الطلبات": [
+    "public/owner/views.js",
+    "public/owner/views.js"
+  ],
+  "نشاط الطلبات": [
+    "public/owner/views.js"
+  ],
+  "إضافات المولات المؤرخة": [
+    "public/owner/views.js"
+  ],
+  "تسجيلات الزبائن المؤرخة": [
+    "public/owner/views.js"
+  ],
+  "لا تتوفر تواريخ تسجيل محفوظة لرسم السلسلة": [
+    "public/owner/views.js"
+  ],
+  "إعدادات المنصة": [
+    "public/owner/views.js"
+  ],
+  "اسم المنصة": [
+    "public/owner/views.js"
+  ],
+  "معلومات الاتصال": [
+    "public/owner/views.js"
+  ],
+  "شعار لوحة المنصة": [
+    "public/owner/views.js"
+  ],
+  "إزالة الشعار المرفوع": [
+    "public/owner/views.js"
+  ],
+  "ترتيب المولات في النظرة العامة": [
+    "public/owner/views.js"
+  ],
+  "حسب الاسم": [
+    "public/owner/views.js"
+  ],
+  "حسب عدد الطلبات": [
+    "public/owner/views.js"
+  ],
+  "إظهار المولات الموقوفة في شبكة النظرة العامة": [
+    "public/owner/views.js"
+  ],
+  "إظهار تنبيهات المراجعة للمالك": [
+    "public/owner/views.js"
+  ],
+  "تُطبّق هذه الإعدادات داخل لوحة المالك": [
+    "public/owner/views.js"
+  ],
+  "إصدار الواجهة ٨": [
+    "public/owner/views.js"
+  ],
+  "تعذّرت قراءة بيانات المتجر المحلية": [
+    "public/vendor/adapter.js"
+  ],
+  "احتُفظ بالنسخة المخزنة دون تعديل": [
+    "public/vendor/adapter.js"
+  ],
+  "حفظ العروض وإعدادات المتجر سيُربط بالخادم في المراحل القادمة": [
+    "public/vendor/adapter.js"
+  ],
+  "تغيّرت بيانات المتجر": [
+    "public/vendor/adapter.js",
+    "app/Http/Controllers/User/StoreSettingsController.php"
+  ],
+  "أعد فتح النموذج قبل الحفظ": [
+    "public/vendor/adapter.js"
+  ],
+  "تحقّق من مساحة المتصفح أو استخدم صورة أصغر": [
+    "public/vendor/adapter.js"
+  ],
+  "المقاس": [
+    "public/vendor/adapter.js",
+    "public/vendor/adapter.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "لا توجد مبيعات خلال هذه الفترة": [
+    "public/vendor/analytics.js"
+  ],
+  "تظهر المبيعات اليومية عند تسجيل طلبات لهذا المتجر": [
+    "public/vendor/analytics.js"
+  ],
+  "قيمة المبيعات اليومية بالدولار": [
+    "public/vendor/analytics.js"
+  ],
+  "اختر يوماً لعرض مبيعاته": [
+    "public/vendor/analytics.js"
+  ],
+  "قطعة": [
+    "public/vendor/analytics.js",
+    "public/vendor/analytics.js",
+    "public/vendor/manage.js"
+  ],
+  "لم تُطلب منتجات بعد": [
+    "public/vendor/analytics.js"
+  ],
+  "ستظهر هنا أكثر القطع طلباً": [
+    "public/vendor/analytics.js"
+  ],
+  "لا توجد طلبات لهذا المتجر": [
+    "public/vendor/analytics.js"
+  ],
+  "أكمل طلباً من واجهة الزبون ليظهر هنا طلب المتجر الفرعي": [
+    "public/vendor/analytics.js"
+  ],
+  "عرض طلبات المتجر": [
+    "public/vendor/analytics.js"
+  ],
+  "المبيعات المسجلة": [
+    "public/vendor/analytics.js",
+    "public/vendor/analytics.js"
+  ],
+  "صافي المستحق بعد التسليم": [
+    "public/vendor/analytics.js"
+  ],
+  "المنتجات النشطة": [
+    "public/vendor/analytics.js"
+  ],
+  "فترة المبيعات": [
+    "public/vendor/analytics.js"
+  ],
+  "حالات الطلبات": [
+    "public/vendor/analytics.js"
+  ],
+  "أحدث الطلبات": [
+    "public/vendor/analytics.js"
+  ],
+  "عرض الكل": [
+    "public/vendor/analytics.js"
+  ],
+  "الأكثر طلباً": [
+    "public/vendor/analytics.js"
+  ],
+  "تنبيهات المخزون": [
+    "public/vendor/analytics.js"
+  ],
+  "إدارة المخزون": [
+    "public/vendor/analytics.js"
+  ],
+  "قطعة متبقية": [
+    "public/vendor/analytics.js"
+  ],
+  "تحديث": [
+    "public/vendor/analytics.js"
+  ],
+  "الكميات فوق حد التنبيه لجميع المنتجات النشطة": [
+    "public/vendor/analytics.js"
+  ],
+  "طلبات التجهيز": [
+    "public/vendor/analytics.js"
+  ],
+  "تعذّر العثور على طلب المتجر": [
+    "public/vendor/analytics.js"
+  ],
+  "تفاصيل طلب المتجر": [
+    "public/vendor/analytics.js"
+  ],
+  "رقم الطلب الرئيسي": [
+    "public/vendor/analytics.js"
+  ],
+  "رقم الطلب الفرعي": [
+    "public/vendor/analytics.js"
+  ],
+  "الطلب ملغى": [
+    "public/vendor/analytics.js"
+  ],
+  "تحديث إلى": [
+    "public/vendor/analytics.js"
+  ],
+  "بطاقة التجميع": [
+    "public/vendor/analytics.js",
+    "public/vendor/analytics.js"
+  ],
+  "حُدّثت حالة التجهيز": [
+    "public/vendor/analytics.js"
+  ],
+  "طلب غير متاح": [
+    "public/vendor/analytics.js",
+    "public/vendor/ledger.js"
+  ],
+  "نسخ رمز التجميع الموثق": [
+    "public/vendor/analytics.js"
+  ],
+  "رمز تجميع الطلب الفرعي": [
+    "public/vendor/analytics.js"
+  ],
+  "انقر على الرمز لنسخه للإدخال اليدوي": [
+    "public/vendor/analytics.js"
+  ],
+  "رمز تجريبي لتجميع الطرد": [
+    "public/vendor/analytics.js"
+  ],
+  "تنزيل": [
+    "public/vendor/analytics.js"
+  ],
+  "طباعة البطاقة": [
+    "public/vendor/analytics.js"
+  ],
+  "نُسخ رمز التجميع الموثق": [
+    "public/vendor/analytics.js"
+  ],
+  "تعذّر النسخ": [
+    "public/vendor/analytics.js"
+  ],
+  "يمكنك تنزيل صورة": [
+    "public/vendor/analytics.js"
+  ],
+  "ومسحها بالكاميرا": [
+    "public/vendor/analytics.js"
+  ],
+  "نسخ رمز التجميع": [
+    "public/vendor/analytics.js"
+  ],
+  "تفاصيل القيد": [
+    "public/vendor/analytics.js"
+  ],
+  "تفاصيل الصرف النقدي": [
+    "public/vendor/analytics.js"
+  ],
+  "تفاصيل قيد المتجر": [
+    "public/vendor/analytics.js"
+  ],
+  "مستحقات مثبتة بعد التسليم": [
+    "public/vendor/analytics.js"
+  ],
+  "قيد التسوية": [
+    "public/vendor/analytics.js"
+  ],
+  "المبيعات": [
+    "public/vendor/analytics.js",
+    "public/vendor/analytics.js"
+  ],
+  "العمولة": [
+    "public/vendor/analytics.js"
+  ],
+  "الصافي": [
+    "public/vendor/analytics.js",
+    "public/vendor/analytics.js"
+  ],
+  "طباعة كشف الحساب": [
+    "public/vendor/analytics.js"
+  ],
+  "نسبة العمولة": [
+    "public/vendor/analytics.js",
+    "public/vendor/analytics.js",
+    "public/vendor/analytics.js"
+  ],
+  "مبيعات قيد التسوية": [
+    "public/vendor/analytics.js"
+  ],
+  "عمولة الطلبات المسلّمة": [
+    "public/vendor/analytics.js"
+  ],
+  "الرصيد المتاح للصرف": [
+    "public/vendor/analytics.js"
+  ],
+  "صافي المستحق": [
+    "public/vendor/analytics.js"
+  ],
+  "كشف حساب": [
+    "public/vendor/analytics.js"
+  ],
+  "تثبت العمولة عند الشراء وتستحق بعد التسليم": [
+    "public/vendor/analytics.js"
+  ],
+  "دون التوصيل": [
+    "public/vendor/analytics.js"
+  ],
+  "الرصيد المتاح يشمل جميع الفترات بعد خصم الصرف النقدي": [
+    "public/vendor/analytics.js"
+  ],
+  "العمولة التجريبية للطلبات الجديدة": [
+    "public/vendor/analytics.js"
+  ],
+  "تتم التسوية بعد التسليم": [
+    "public/vendor/analytics.js"
+  ],
+  "على قيمة منتجات المتجر فقط": [
+    "public/vendor/analytics.js"
+  ],
+  "مستحق": [
+    "public/vendor/analytics.js"
+  ],
+  "معلّق": [
+    "public/vendor/analytics.js"
+  ],
+  "عمولة": [
+    "public/vendor/analytics.js"
+  ],
+  "لا توجد حركات ضمن الفترة": [
+    "public/vendor/analytics.js"
+  ],
+  "ستظهر هنا تسويات طلبات المتجر": [
+    "public/vendor/analytics.js"
+  ],
+  "المبيعات اليومية خلال آخر ٣٠ يوماً": [
+    "public/vendor/analytics.js"
+  ],
+  "تحقّق من ترتيب تاريخي البداية والنهاية": [
+    "public/vendor/analytics.js"
+  ],
+  "النسبة الحالية للطلبات الجديدة": [
+    "public/vendor/analytics.js"
+  ],
+  "يحدد مدير المول النسبة والعقود": [
+    "public/vendor/analytics.js"
+  ],
+  "تحتفظ الطلبات السابقة بنسبتها المحفوظة": [
+    "public/vendor/analytics.js"
+  ],
+  "ولا تشمل العمولة رسوم التوصيل": [
+    "public/vendor/analytics.js"
+  ],
+  "الطلب القديم بلا نسبة محفوظة لا تُفرض عليه عمولة بأثر رجعي": [
+    "public/vendor/analytics.js"
+  ],
+  "عمولة المول التجريبية": [
+    "public/vendor/analytics.js"
+  ],
+  "تسري النسبة على الطلبات التي تُنشأ بعد الحفظ": [
+    "public/vendor/analytics.js"
+  ],
+  "تبقى النسبة السابقة للطلبات الأقدم": [
+    "public/vendor/analytics.js"
+  ],
+  "المخزون": [
+    "public/vendor/app.js"
+  ],
+  "طلبات المتجر": [
+    "public/vendor/app.js"
+  ],
+  "المحفظة": [
+    "public/vendor/app.js"
+  ],
+  "إعدادات المتجر": [
+    "public/vendor/app.js"
+  ],
+  "العودة إلى الصفحة الرئيسية": [
+    "public/vendor/app.js"
+  ],
+  "تعذّر تنفيذ العملية": [
+    "public/vendor/app.js"
+  ],
+  "تغيّرت جلسة المتجر": [
+    "public/vendor/app.js"
+  ],
+  "حُفظت التغييرات": [
+    "public/vendor/app.js"
+  ],
+  "تعذّر فتح لوحة المتجر": [
+    "public/vendor/app.js"
+  ],
+  "تغيير المتجر": [
+    "public/vendor/app.js"
+  ],
+  "أقسام لوحة التاجر": [
+    "public/vendor/app.js"
+  ],
+  "عرض واجهة المتجر": [
+    "public/vendor/app.js"
+  ],
+  "العودة إلى الصفحة الرئيسية لموقع": [
+    "public/vendor/app.js"
+  ],
+  "مرحباً": [
+    "public/vendor/app.js"
+  ],
+  "أداء المتجر": [
+    "public/vendor/app.js"
+  ],
+  "قيد الاستلام أو التوصيل": [
+    "public/vendor/ledger.js"
+  ],
+  "سجّل الدخول بحساب التاجر أولًا": [
+    "public/vendor/ledger.js"
+  ],
+  "اختر متجراً معتمداً": [
+    "public/vendor/ledger.js"
+  ],
+  "سجل الطلبات المحلي غير قابل للقراءة": [
+    "public/vendor/ledger.js"
+  ],
+  "لم تُعدّل أي بيانات": [
+    "public/vendor/ledger.js"
+  ],
+  "جلسة متجر مختلفة": [
+    "public/vendor/ledger.js"
+  ],
+  "تعذّر الانتقال إلى هذه الحالة": [
+    "public/vendor/ledger.js"
+  ],
+  "حدّث تفاصيل الطلب": [
+    "public/vendor/ledger.js"
+  ],
+  "تعذّر حفظ حالة الطلب في هذا المتصفح": [
+    "public/vendor/ledger.js"
+  ],
+  "استخدم رمز التجميع الموثق الصادر من الخادم": [
+    "public/vendor/ledger.js"
+  ],
+  "يصدر الرمز بعد جاهزية الطلب للتجميع": [
+    "public/vendor/ledger.js"
+  ],
+  "المنتج غير متاح": [
+    "public/vendor/manage.js"
+  ],
+  "تعديل المنتج": [
+    "public/vendor/manage.js",
+    "public/vendor/manage.js"
+  ],
+  "منتج جديد": [
+    "public/vendor/manage.js",
+    "public/vendor/manage.js"
+  ],
+  "حذف المنتج": [
+    "public/vendor/manage.js",
+    "public/vendor/manage.js"
+  ],
+  "إجمالي كميات الخيارات": [
+    "public/vendor/manage.js"
+  ],
+  "لتغييره استخدم ضبط الكمية في قسم المخزون": [
+    "public/vendor/manage.js"
+  ],
+  "الحد ١٥ لونًا و٢٠ مقاسًا": [
+    "public/vendor/manage.js"
+  ],
+  "نافد": [
+    "public/vendor/manage.js"
+  ],
+  "منخفض": [
+    "public/vendor/manage.js"
+  ],
+  "متوفر": [
+    "public/vendor/manage.js",
+    "app/Models/Mall.php"
+  ],
+  "جرّب فئة أخرى أو أضف منتجاً جديداً": [
+    "public/vendor/manage.js"
+  ],
+  "إضافة منتج": [
+    "public/vendor/manage.js"
+  ],
+  "بحجم أقل من ٨ ميغابايت": [
+    "public/vendor/manage.js"
+  ],
+  "أدخل اسم المنتج وفئته": [
+    "public/vendor/manage.js"
+  ],
+  "الحد ١٥ لوناً و٢٠ مقاساً": [
+    "public/vendor/manage.js"
+  ],
+  "احذف علامة": [
+    "public/vendor/manage.js"
+  ],
+  "من أسماء المقاسات": [
+    "public/vendor/manage.js"
+  ],
+  "حذف المنتج من المتجر": [
+    "public/vendor/manage.js"
+  ],
+  "هل تريد إزالة": [
+    "public/vendor/manage.js"
+  ],
+  "من قائمة التاجر وواجهة المتجر": [
+    "public/vendor/manage.js"
+  ],
+  "ستبقى نسخة المنتج في الطلبات السابقة": [
+    "public/vendor/manage.js"
+  ],
+  "تأكيد الحذف": [
+    "public/vendor/manage.js"
+  ],
+  "منتجات متوفرة": [
+    "public/vendor/manage.js"
+  ],
+  "حتى ٣": [
+    "public/vendor/manage.js"
+  ],
+  "منتجات نافدة": [
+    "public/vendor/manage.js"
+  ],
+  "كميات المنتجات": [
+    "public/vendor/manage.js"
+  ],
+  "ضبط الكمية": [
+    "public/vendor/manage.js",
+    "app/Models/Product.php",
+    "app/Models/Product.php"
+  ],
+  "المخزون فارغ": [
+    "public/vendor/manage.js"
+  ],
+  "ابدأ بإضافة منتج": [
+    "public/vendor/manage.js"
+  ],
+  "لا تملك صلاحية تعديل المخزون": [
+    "public/vendor/manage.js"
+  ],
+  "مخزون": [
+    "public/vendor/manage.js"
+  ],
+  "اضبط كمية كل خيار": [
+    "public/vendor/manage.js"
+  ],
+  "مجموع الخيارات هو مخزون المنتج المعروض": [
+    "public/vendor/manage.js"
+  ],
+  "الكمية المتاحة": [
+    "public/vendor/manage.js"
+  ],
+  "راجع قيمة الخصم": [
+    "public/vendor/manage.js"
+  ],
+  "بانتظار الإدارة": [
+    "public/vendor/manage.js"
+  ],
+  "إنشاء عرض": [
+    "public/vendor/manage.js"
+  ],
+  "يسري السعر الأقل بين العروض النشطة على السعر الأساسي": [
+    "public/vendor/manage.js"
+  ],
+  "تحتفظ الطلبات المؤكدة بأسعارها": [
+    "public/vendor/manage.js"
+  ],
+  "منتج محذوف": [
+    "public/vendor/manage.js"
+  ],
+  "لا توجد عروض بعد": [
+    "public/vendor/manage.js"
+  ],
+  "اختر منتجاً وحدد فترة الخصم": [
+    "public/vendor/manage.js"
+  ],
+  "أضف منتجاً أولاً": [
+    "public/vendor/manage.js"
+  ],
+  "تفاصيل العرض": [
+    "public/vendor/manage.js"
+  ],
+  "المنتج": [
+    "public/vendor/manage.js"
+  ],
+  "نوع الخصم": [
+    "public/vendor/manage.js"
+  ],
+  "نسبة مئوية": [
+    "public/vendor/manage.js"
+  ],
+  "قيمة بالدولار": [
+    "public/vendor/manage.js"
+  ],
+  "قيمة الخصم": [
+    "public/vendor/manage.js"
+  ],
+  "بداية العرض": [
+    "public/vendor/manage.js"
+  ],
+  "نهاية العرض": [
+    "public/vendor/manage.js"
+  ],
+  "السعر الأساسي": [
+    "public/vendor/manage.js"
+  ],
+  "سعر العرض": [
+    "public/vendor/manage.js"
+  ],
+  "حُفظ العرض حسب سياسة المول": [
+    "public/vendor/manage.js"
+  ],
+  "يجب أن تكون نهاية العرض بعد بدايته": [
+    "public/vendor/manage.js"
+  ],
+  "تجاوز الخصم الحد المسموح": [
+    "public/vendor/manage.js"
+  ],
+  "هوية المتجر": [
+    "public/vendor/manage.js"
+  ],
+  "شعار المتجر": [
+    "public/vendor/manage.js"
+  ],
+  "صورة الغلاف": [
+    "public/vendor/manage.js"
+  ],
+  "ساعات العمل": [
+    "public/vendor/manage.js"
+  ],
+  "عرض صفوف اللوحة": [
+    "public/vendor/manage.js"
+  ],
+  "مريح": [
+    "public/vendor/manage.js"
+  ],
+  "مضغوط": [
+    "public/vendor/manage.js"
+  ],
+  "حُفظت هوية المتجر": [
+    "public/vendor/manage.js"
+  ],
+  "عنّابي": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "كريمي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "اختيار من تشكيلة المتجر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بتفاصيل مدروسة ولمسة أنيقة تناسب يومك": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تصميم توضيحي من مجموعة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الصورة والمواصفات لأغراض العرض": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الصورة الرئيسية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تفاصيل الخامة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بليزر رويال بأزرار ذهبية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بليزرات ومعاطف": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "اختيار رويال": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "قصّة متوازنة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لون عميق": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "وأزرار ذهبية تصنع الفرق": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بليزر يرافق إطلالتك من يوم العمل إلى أمسية خاصة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "قصّة مزدوجة الأزرار مع ياقة محددة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ملمس صوفي ناعم وبطانة مريحة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مواصفات توضيحية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ألوان عنّابية وكريمية مع صور مستقلة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الواجهة الأمامية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الجهة الخلفية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تفاصيل النسيج": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "معطف كاميـل بحزام": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "جملي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "طبقة دافئة بقصّة طويلة وحزام يحدد الخصر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لون جملي هادئ ينسجم مع القطع اليومية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "قصّة طويلة مع حزام قابل للربط": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نسيج صوفي توضيحي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ياقة عريضة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تشكيلة الموسم": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "كنزة آيفوري بضفائر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "كنزات": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "عاجي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نسيج غني بضفائر واضحة وملمس دافئ": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "قطعة هادئة لإطلالات الشتاء المريحة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "فستان أوليف ساتان": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "فساتين وتنانير": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "زيتوني": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "انسيابية ناعمة ولمعة خفيفة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مع أكمام طويلة وحزام يضبط الإطلالة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "وصل حديثاً": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "حقيبة سيغنتشر العنّابية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "حقائب وإكسسوارات": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "شكل هندسي متزن": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ملمس جلدي غني": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "وقفل ذهبي صغير": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "كل التفاصيل في قطعة واحدة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "زاوية أمامية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "زاوية خلفية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تفاصيل الجلد": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "حقيبة المدينة الحمراء": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أحمر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لمسة حمراء جريئة لإطلالتك اليومية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "صورة توضيحية من أصول": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الأصلية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "حذاء موشن الرياضي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أحذية": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "أسود وزمردي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أزرق": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أبيض وأحمر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "خطوط رياضية مع تفاصيل لونية واضحة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "جرّب الألوان الثلاثة وشاهد الصورة تتغير مع اختيارك": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تنورة شامبين بليسيه": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "شامبين": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ثنيات متناسقة تتحرك بانسيابية ولمعة ساتان هادئة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لوفر كلاسيك العنّابي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أناقة يومية بقصّة كلاسيكية وتفصيل معدني ذهبي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "وشاح رويال الحريري": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "عنّابي وذهبي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نقشة هندسية بألوان المجموعة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تُكمل الحقيبة أو تضيف لمسة إلى الياقة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نفد تجريبياً": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "سماعات استوديو لاسلكية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الصوتيات": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "أسود": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "تصميم محيطي للأذن": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نموذج توضيحي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "خصائص الاتصال والبطارية غير معتمدة تجارياً": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "سماعات يوم العمل": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "اختيار المتجر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نموذج لسماعات يومية للعمل والاستماع": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الصورة مشتركة لتوضيح فئة المنتج": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مجموعة المكتب الذكي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مجموعات تقنية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تشكيلة توضيحية للإكسسوارات التقنية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الصورة تمثل المجموعة ولا تحدد طرازاً تجارياً": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "قهوة اليوم": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مشروبات": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "صغير": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "وسط": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "كبير": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "الحجم": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "استراحة صغيرة بنكهة القهوة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الأحجام والسعر في هذه القائمة تجريبية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "استراحة قهوة ومخبوزات": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "وجبات خفيفة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نموذج لقائمة القهوة والمخبوزات": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بصور توضيحية من مجموعة المول": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مجموعة الضيافة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مجموعات": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "تشكيلة تجريبية للمشاركة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "المكونات والكمية تمثل سيناريو عرض فقط": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "عطر روز بإحساس زهري": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "عطور": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "السعة": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "نموذج لعطر بلمسات زهرية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بتصميم زجاجة وردية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "التركيبة والسعات توضيحية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "عطر سيغنتشر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تشكيلة عطرية توضيحية للمناسبات": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الصور لا تمثل علامة تجارية معتمدة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "اختيارات الجمال للهدايا": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مجموعات هدايا": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مجموعة هدايا تجريبية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "الصورة تعرض أجواء المتجر": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "وتفاصيل محتويات المجموعة لم تُعتمد": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أريكة ساند الدافئة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أثاث": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "رملي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مقعدان": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ثلاثة مقاعد": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "زاوية معيشة هادئة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "مجموعة أثاث توضيحية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بصورتها الكاملة لتصور الإحساس بالمكان": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تفاصيل منزلية دافئة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ديكور": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "اختيارات ديكور مصوّرة ضمن مشهد منزلي توضيحي": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "دبدوب العناق": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "دمى": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/data/catalog.js"
+  ],
+  "دمية دب لطيفة من صور المشروع": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "المقاسات والخامات بيانات عرض وليست إرشادات سلامة معتمدة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "هدية صغيرة سعيدة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "هدايا": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تشكيلة هدايا توضيحية من عالم خطوات صغيرة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "دبدوب بحجم كبير": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "نموذج لحجم أكبر من الدمية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "باستخدام صورة الفئة التوضيحية نفسها": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تفاصيل تُشبهك": [
+    "public/store-experience/data/catalog.js",
+    "public/store-experience/js/ui.js",
+    "app/Models/Store.php"
+  ],
+  "أناقة تُحكى": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "قطع نختارها بعناية": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لإطلالة لا تحتاج إلى الكثير": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "تفاصيل أذكى": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "ليوم أسهل": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "صوت": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "اتصال": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "واختيارات تواكب إيقاعك": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "خذ وقتك": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "واختر مزاجك": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "استراحة دافئة في قلب جولتك": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لمسات صغيرة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "أثر لا يُنسى": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "اكتشف نماذج العطور والهدايا في دليل النخبة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لِلَمّة الحلوة": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "ولحظة ألذ": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "اختيارات توضيحية تستكمل وقتك في المول": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "بيتك": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "بطريقتك": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "تفصيل بعد تفصيل": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "ألوان دافئة ومساحات تستحق أن تعيشها": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "فرحة صغيرة": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "وعالم كبير": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "دمى وهدايا تجريبية لعالم مليء بالألوان": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "لكِ لحظتك": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "ولها عطرك": [
+    "public/store-experience/data/catalog.js",
+    "app/Models/Store.php"
+  ],
+  "لمسات عطرية وتفاصيل تضيف شيئاً من الجمال": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "قطع يومية تنسجم مع أسلوبك الخاص": [
+    "public/store-experience/data/catalog.js"
+  ],
+  "قطعة لافتة": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "وتفاصيل تحكي": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "من اختيارات": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "اكتشف الصورة والوصف والتفاصيل": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "واختر ما يناسبك من تشكيلة المتجر": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "اكتشف هذه القطعة": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "كل تفصيلة بتفرق": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "شاهد الصور": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "اختَر المواصفات": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "وأضف القطعة إلى سلة تجريبية": [
+    "public/store-experience/js/experience-v2.js"
+  ],
+  "ادخل المتجر واستكشف المنتجات": [
+    "public/store-experience/js/mall-bridge.js"
+  ],
+  "مسار التصفح": [
+    "public/store-experience/js/product.js",
+    "public/store-experience/js/store.js"
+  ],
+  "تليق": [
+    "public/store-experience/js/product.js"
+  ],
+  "باختيارك": [
+    "public/store-experience/js/product.js"
+  ],
+  "كل تشكيلة المتجر": [
+    "public/store-experience/js/product.js"
+  ],
+  "البحث في": [
+    "public/store-experience/js/search.js"
+  ],
+  "اختر المقاس واللون المتاحين أولاً": [
+    "public/store-experience/js/state.js"
+  ],
+  "أدخل كمية صحيحة أكبر من صفر": [
+    "public/store-experience/js/state.js"
+  ],
+  "المتاح التجريبي لهذه المواصفات": [
+    "public/store-experience/js/state.js"
+  ],
+  "وفي السلة": [
+    "public/store-experience/js/state.js"
+  ],
+  "أُضيف إلى سلتك التجريبية": [
+    "public/store-experience/js/state.js"
+  ],
+  "أُضيف مؤقتاً": [
+    "public/store-experience/js/state.js"
+  ],
+  "المتصفح يمنع الحفظ بعد الإغلاق": [
+    "public/store-experience/js/state.js"
+  ],
+  "تغيّرت جلسة الحساب": [
+    "public/store-experience/js/state.js"
+  ],
+  "راجع الاختيارات ثم أعد المحاولة": [
+    "public/store-experience/js/state.js"
+  ],
+  "اختياراتك المحفوظة لم تُستبدل": [
+    "public/store-experience/js/state.js"
+  ],
+  "أعد المحاولة بعد عودة الاتصال": [
+    "public/store-experience/js/state.js"
+  ],
+  "حدّث الصفحة للتحقق من آخر حالة محفوظة": [
+    "public/store-experience/js/state.js"
+  ],
+  "تغيّرت جلسة الدخول": [
+    "public/store-experience/js/state.js"
+  ],
+  "راجع اختياراتك المحدّثة ثم أعد المحاولة": [
+    "public/store-experience/js/state.js"
+  ],
+  "لم يعد المنتج أو الاختيار متاحًا": [
+    "public/store-experience/js/state.js"
+  ],
+  "تعذّر حفظ الاختيار": [
+    "public/store-experience/js/state.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "تغيّرت السلة": [
+    "public/store-experience/js/state.js",
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "راجع الاختيارات المحدّثة": [
+    "public/store-experience/js/state.js"
+  ],
+  "تعذّر نقل اختياراتك السابقة تلقائيًا": [
+    "public/store-experience/js/state.js"
+  ],
+  "ما زالت محفوظة في المتصفح": [
+    "public/store-experience/js/state.js"
+  ],
+  "بليزر عنّابي في مشهد أزياء دافئ من تشكيلة رويال": [
+    "public/store-experience/js/store.js"
+  ],
+  "موقع المتجر": [
+    "public/store-experience/js/store.js"
+  ],
+  "متجر نشط على المنصة": [
+    "public/store-experience/js/store.js"
+  ],
+  "اختيارات تستحق": [
+    "public/store-experience/js/store.js"
+  ],
+  "أن تكون لك": [
+    "public/store-experience/js/store.js"
+  ],
+  "الانتقال إلى المنتجات": [
+    "public/store-experience/js/store.js"
+  ],
+  "اختيارك": [
+    "public/store-experience/js/store.js"
+  ],
+  "بكل تفاصيله": [
+    "public/store-experience/js/store.js"
+  ],
+  "مفضلتك تبقى معك": [
+    "public/store-experience/js/store.js"
+  ],
+  "سلة واحدة لمتاجر المول": [
+    "public/store-experience/js/store.js"
+  ],
+  "تجربة عرض": [
+    "public/store-experience/js/store.js"
+  ],
+  "دون شراء فعلي": [
+    "public/store-experience/js/store.js"
+  ],
+  "تشكيلة المتجر": [
+    "public/store-experience/js/store.js"
+  ],
+  "اختر ما يُشبهك": [
+    "public/store-experience/js/store.js"
+  ],
+  "واترك التفاصيل لنا": [
+    "public/store-experience/js/store.js"
+  ],
+  "جميع الأسعار بالدولار الأمريكي": [
+    "public/store-experience/js/store.js"
+  ],
+  "تصنيف المنتجات": [
+    "public/store-experience/js/store.js"
+  ],
+  "كل القطع": [
+    "public/store-experience/js/store.js"
+  ],
+  "الفلاتر": [
+    "public/store-experience/js/store.js"
+  ],
+  "بحث وفلاتر التشكيلة": [
+    "public/store-experience/js/store.js"
+  ],
+  "اختياراتك": [
+    "public/store-experience/js/store.js"
+  ],
+  "ابحث عن قطعة": [
+    "public/store-experience/js/store.js"
+  ],
+  "ترتيب العرض": [
+    "public/store-experience/js/store.js"
+  ],
+  "الأحدث": [
+    "public/store-experience/js/store.js"
+  ],
+  "السعر": [
+    "public/store-experience/js/store.js",
+    "public/store-experience/js/store.js"
+  ],
+  "الأقل أولاً": [
+    "public/store-experience/js/store.js"
+  ],
+  "الأعلى أولاً": [
+    "public/store-experience/js/store.js"
+  ],
+  "أبجدياً": [
+    "public/store-experience/js/store.js"
+  ],
+  "نطاق السعر": [
+    "public/store-experience/js/store.js"
+  ],
+  "أقل سعر": [
+    "public/store-experience/js/store.js"
+  ],
+  "أعلى سعر": [
+    "public/store-experience/js/store.js"
+  ],
+  "الحد الأعلى للسعر": [
+    "public/store-experience/js/store.js"
+  ],
+  "القطع المخفّضة فقط": [
+    "public/store-experience/js/store.js"
+  ],
+  "من مفضلتي فقط": [
+    "public/store-experience/js/store.js"
+  ],
+  "المتوفر": [
+    "public/store-experience/js/store.js",
+    "public/store-experience/js/store.js"
+  ],
+  "اختيارات أذكى": [
+    "public/store-experience/js/store.js"
+  ],
+  "وتفاصيل أوضح": [
+    "public/store-experience/js/store.js"
+  ],
+  "نغيّر الاختيارات قليلاً": [
+    "public/store-experience/js/store.js"
+  ],
+  "لم نجد قطعاً تطابق هذه الفلاتر": [
+    "public/store-experience/js/store.js"
+  ],
+  "جرّب اسماً آخر أو وسّع نطاق السعر": [
+    "public/store-experience/js/store.js"
+  ],
+  "عرض كل القطع": [
+    "public/store-experience/js/store.js"
+  ],
+  "أجواء توضيحية من": [
+    "public/store-experience/js/store.js"
+  ],
+  "وراء كل اختيار": [
+    "public/store-experience/js/store.js"
+  ],
+  "مكان يستحق الزيارة": [
+    "public/store-experience/js/store.js"
+  ],
+  "شاهد موقعه في خريطة المول": [
+    "public/store-experience/js/store.js"
+  ],
+  "ضمن عالم": [
+    "public/store-experience/js/store.js"
+  ],
+  "تخفيضات": [
+    "public/store-experience/js/store.js"
+  ],
+  "إزالة فلتر": [
+    "public/store-experience/js/store.js"
+  ],
+  "إزالة من المفضلة": [
+    "public/store-experience/js/ui.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "حفظ في المفضلة": [
+    "public/store-experience/js/ui.js",
+    "public/store-experience/js/ui.js"
+  ],
+  "تفاصيل": [
+    "public/store-experience/js/ui.js"
+  ],
+  "نفد المخزون": [
+    "public/store-experience/js/ui.js",
+    "public/store-experience/js/ui.js",
+    "app/Models/Mall.php"
+  ],
+  "خصم": [
+    "public/store-experience/js/ui.js"
+  ],
+  "معاينة سريعة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "ألوان": [
+    "public/store-experience/js/ui.js"
+  ],
+  "إضافة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "إلى السلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "أضف للسلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "مساحة للاكتشاف": [
+    "public/store-experience/js/ui.js"
+  ],
+  "متاجر ومنتجات المولات": [
+    "public/store-experience/js/ui.js"
+  ],
+  "الطلبات الفعلية قيد الربط": [
+    "public/store-experience/js/ui.js"
+  ],
+  "اختياراتك محفوظة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "التشكيلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "عن المتجر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "فتح المفضلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "فتح السلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "تابع جولتك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "أزياء": [
+    "public/store-experience/js/ui.js"
+  ],
+  "وأكثر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "اكتشف متجراً آخر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "المنتجات والأسعار من بيانات المتاجر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "إغلاق المعاينة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "سلتك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "إغلاق السلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "فتح صفحة السلة الموحدة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "على ذوقك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "إغلاق المفضلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "حُفظ في المفضلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "أُزيل من المفضلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "تعذّر إزالة المنتج": [
+    "public/store-experience/js/ui.js"
+  ],
+  "وصلت إلى حد الكمية المتاحة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "محفوظة في حسابك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "محفوظة لزيارتك الحالية": [
+    "public/store-experience/js/ui.js"
+  ],
+  "الاختيار الأساسي": [
+    "public/store-experience/js/ui.js"
+  ],
+  "تقليل كمية": [
+    "public/store-experience/js/ui.js"
+  ],
+  "زيادة كمية": [
+    "public/store-experience/js/ui.js"
+  ],
+  "المجموع": [
+    "public/store-experience/js/ui.js"
+  ],
+  "السلة لا تحجز المخزون": [
+    "public/store-experience/js/ui.js"
+  ],
+  "راجع الكميات والأسعار قبل إتمام الطلب": [
+    "public/store-experience/js/ui.js"
+  ],
+  "مراجعة السلة وإتمام الطلب": [
+    "public/store-experience/js/ui.js"
+  ],
+  "متابعة الاستكشاف": [
+    "public/store-experience/js/ui.js"
+  ],
+  "كل حكاية تبدأ باختيار": [
+    "public/store-experience/js/ui.js"
+  ],
+  "اكتشف التشكيلة وأضف ما يعجبك إلى سلتك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "لنكتشف التشكيلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "مساحة لاختياراتك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "اضغط القلب على أي منتج لتجده هنا لاحقاً": [
+    "public/store-experience/js/ui.js"
+  ],
+  "صور": [
+    "public/store-experience/js/ui.js"
+  ],
+  "معرض الصور": [
+    "public/store-experience/js/ui.js"
+  ],
+  "استخدم أسهم لوحة المفاتيح أو اسحب للتبديل": [
+    "public/store-experience/js/ui.js"
+  ],
+  "تكبير صورة المنتج": [
+    "public/store-experience/js/ui.js"
+  ],
+  "صور المنتج": [
+    "public/store-experience/js/ui.js"
+  ],
+  "اختيار صورة المنتج": [
+    "public/store-experience/js/ui.js"
+  ],
+  "وفّر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "السعر بالدولار الأمريكي": [
+    "public/store-experience/js/ui.js"
+  ],
+  "اللون": [
+    "public/store-experience/js/ui.js"
+  ],
+  "اختر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "مقاسك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "ما يناسبك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "دليل المقاسات التوضيحي": [
+    "public/store-experience/js/ui.js"
+  ],
+  "المقاسات المتاحة يحددها المتجر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "دليل المطابقة بالسنتيمتر غير متوفر حاليًا": [
+    "public/store-experience/js/ui.js"
+  ],
+  "متوفر في المتجر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "غير متوفر في المتجر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "أضف إلى السلة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "كل تفاصيل القطعة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "تفاصيل تستحق الانتباه": [
+    "public/store-experience/js/ui.js"
+  ],
+  "عن هذه التجربة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "لا توجد عمليات شراء أو شحن فعلي": [
+    "public/store-experience/js/ui.js"
+  ],
+  "تُحفظ السلة والمفضلة لحساب الزبون": [
+    "public/store-experience/js/ui.js"
+  ],
+  "أو للزيارة الحالية قبل تسجيل الدخول": [
+    "public/store-experience/js/ui.js"
+  ],
+  "الأسعار والمخزون من بيانات المتجر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "موقع": [
+    "public/store-experience/js/ui.js"
+  ],
+  "في الخريطة التجريبية": [
+    "public/store-experience/js/ui.js"
+  ],
+  "تعذّر تحميل هذه الصورة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "قطع متاحة لهذه المواصفات": [
+    "public/store-experience/js/ui.js"
+  ],
+  "هذه المواصفات غير متوفرة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "صورة اللون المختار": [
+    "public/store-experience/js/ui.js"
+  ],
+  "هذا المتجر غير موجود في الدليل": [
+    "public/store-experience/js/ui.js"
+  ],
+  "لم نعثر على هذه القطعة": [
+    "public/store-experience/js/ui.js"
+  ],
+  "قد يكون الرابط غير صحيح": [
+    "public/store-experience/js/ui.js"
+  ],
+  "ما زالت هناك اختيارات جميلة بانتظارك": [
+    "public/store-experience/js/ui.js"
+  ],
+  "العودة إلى دليل المتاجر": [
+    "public/store-experience/js/ui.js"
+  ],
+  "الترجمة مشغولة الآن": [
+    "app/Actions/GenerateTranslation.php"
+  ],
+  "أعد المحاولة بعد قليل": [
+    "app/Actions/GenerateTranslation.php"
+  ],
+  "تعذّر تشغيل الترجمة المحلية": [
+    "app/Actions/GenerateTranslation.php"
+  ],
+  "تأكد من تجهيز النموذج ثم أعد المحاولة": [
+    "app/Actions/GenerateTranslation.php"
+  ],
+  "تحديث تجهيز الطلب": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "طلب جاهز للتجميع": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "استلام فرع الطلب": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "اكتمل تجميع الطلب": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "طلب جاهز للاستلام": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "خرج الطلب للتوصيل": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "ثُبتت مستحقات طلب المتجر": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "قرار مراجعة عرض المتجر": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "عرض متجر يحتاج الاطلاع": [
+    "app/Listeners/RecordPortalNotices.php"
+  ],
+  "مركز التجميع": [
+    "app/Models/Admin.php"
+  ],
+  "الطابق ممتلئ بالمتاجر النشطة": [
+    "app/Models/Floor.php"
+  ],
+  "زد سعته أو اختر طابقًا آخر": [
+    "app/Models/Floor.php"
+  ],
+  "حالة حجز المخزون غير متطابقة": [
+    "app/Models/Order.php"
+  ],
+  "لم تُحفظ العملية": [
+    "app/Models/Order.php",
+    "app/Models/Order.php",
+    "app/Models/Order.php"
+  ],
+  "مرجع المخزون التاريخي غير متاح": [
+    "app/Models/Order.php"
+  ],
+  "حجز غير مطابق لمتجر المنتج": [
+    "app/Models/Order.php"
+  ],
+  "الكمية المحجوزة غير كافية": [
+    "app/Models/Order.php"
+  ],
+  "حجز خيار المنتج غير متطابق": [
+    "app/Models/Order.php"
+  ],
+  "الطلب ملغى سابقًا بسبب مختلف": [
+    "app/Models/Order.php"
+  ],
+  "الإلغاء غير متاح في المرحلة الحالية": [
+    "app/Models/Order.php"
+  ],
+  "عدّل كميات الألوان والمقاسات من": [
+    "app/Models/Product.php"
+  ],
+  "في قسم المخزون": [
+    "app/Models/Product.php"
+  ],
+  "أحد الألوان لا يخص هذا المنتج": [
+    "app/Models/Product.php"
+  ],
+  "أعد فتح النموذج": [
+    "app/Models/Product.php",
+    "app/Http/Controllers/Dashboard/OrderSettingsController.php",
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "لا يمكن إزالة خيار مرتبط بكميات محجوزة لطلبات قائمة": [
+    "app/Models/Product.php"
+  ],
+  "صفّر مخزون الخيار من": [
+    "app/Models/Product.php"
+  ],
+  "قبل إزالة لونه أو مقاسه": [
+    "app/Models/Product.php"
+  ],
+  "اختر لونًا ومقاسًا متاحين لهذا المنتج": [
+    "app/Models/ShoppingCart.php"
+  ],
+  "هذا الخيار لم يعد متاحًا": [
+    "app/Models/ShoppingCart.php"
+  ],
+  "حدّث المنتج واختر مجددًا": [
+    "app/Models/ShoppingCart.php"
+  ],
+  "الكمية المطلوبة تتجاوز المتاح حاليًا لهذا اللون والمقاس": [
+    "app/Models/ShoppingCart.php"
+  ],
+  "وصلت السلة إلى الحد الأقصى لعدد الاختيارات": [
+    "app/Models/ShoppingCart.php"
+  ],
+  "تحدّثت السلة حسب المنتجات والكميات المتاحة حاليًا": [
+    "app/Models/ShoppingCart.php"
+  ],
+  "اندمجت اختيارات زيارتك مع سلة حسابك ومفضلتك ضمن الكميات المتاحة": [
+    "app/Models/ShoppingCart.php"
+  ],
+  "رصيد المحفظة غير متطابق": [
+    "app/Models/Store.php"
+  ],
+  "راجع سجل التسويات": [
+    "app/Models/Store.php"
+  ],
+  "لا يستحق القيد قبل التسليم والتحصيل واستهلاك الحجز": [
+    "app/Models/VendorEarning.php"
+  ],
+  "يجب تسجيل الدخول أولًا": [
+    "app/Http/Middleware/AuthPortalGuard.php"
+  ],
+  "لا تملك صلاحية الدخول إلى هذه البوابة أو أن الحساب موقوف": [
+    "app/Http/Middleware/PortalAccess.php"
+  ],
+  "تغيّرت بيانات حسابك": [
+    "app/Http/Middleware/PortalAccess.php",
+    "app/Http/Middleware/PortalAccess.php"
+  ],
+  "سجّل الدخول مجددًا": [
+    "app/Http/Middleware/PortalAccess.php",
+    "app/Http/Middleware/PortalAccess.php"
+  ],
+  "فعّل التحقق بخطوتين قبل الدخول إلى لوحة العمل": [
+    "app/Http/Middleware/RequireTwoFactor.php"
+  ],
+  "سجّل دخولك مجددًا وأكمل التحقق بخطوتين": [
+    "app/Http/Middleware/RequireTwoFactor.php",
+    "app/Http/Middleware/RequireTwoFactor.php",
+    "app/Http/Middleware/RequireTwoFactor.php"
+  ],
+  "أعد تسجيل الدخول وأكمل التحقق": [
+    "app/Http/Middleware/RequireTwoFactor.php"
+  ],
+  "بيانات الدخول غير صحيحة أو الحساب غير متاح لهذه البوابة": [
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php",
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php"
+  ],
+  "هذا حساب مالك المنصة": [
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php"
+  ],
+  "استخدم بوابة المالك": [
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php"
+  ],
+  "وأنشئ حساب مدير مرتبطًا بالمول من تفاصيله": [
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php"
+  ],
+  "هذا الحساب غير مرتبط بمول": [
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php",
+    "app/Http/Controllers/Dashboard/AdminPageController.php"
+  ],
+  "راجع مالك المنصة لربطه قبل تسجيل الدخول": [
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php"
+  ],
+  "تم تسجيل الخروج": [
+    "app/Http/Controllers/Auth/AuthenticatedSessionController.php"
+  ],
+  "كلمة المرور الحالية غير صحيحة": [
+    "app/Http/Controllers/Auth/TwoFactorAuthenticationController.php"
+  ],
+  "التحقق بخطوتين مفعّل مسبقًا": [
+    "app/Http/Controllers/Auth/TwoFactorAuthenticationController.php"
+  ],
+  "تم تأكيد التحقق مسبقًا": [
+    "app/Http/Controllers/Auth/TwoFactorAuthenticationController.php"
+  ],
+  "تم تفعيل التحقق بخطوتين": [
+    "app/Http/Controllers/Auth/TwoFactorAuthenticationController.php"
+  ],
+  "التحقق بخطوتين إلزامي لهذا الحساب": [
+    "app/Http/Controllers/Auth/TwoFactorAuthenticationController.php"
+  ],
+  "تم تعطيل التحقق بخطوتين": [
+    "app/Http/Controllers/Auth/TwoFactorAuthenticationController.php"
+  ],
+  "انتهت محاولة الدخول أو لا تخص هذه البوابة": [
+    "app/Http/Controllers/Auth/TwoFactorChallengeController.php"
+  ],
+  "أعد تسجيل الدخول": [
+    "app/Http/Controllers/Auth/TwoFactorChallengeController.php",
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "رمز التحقق غير صحيح أو لم يعد الحساب متاحًا": [
+    "app/Http/Controllers/Auth/TwoFactorChallengeController.php"
+  ],
+  "استخدم بوابة المالك لإدارة المنصة": [
+    "app/Http/Controllers/Dashboard/AdminPageController.php"
+  ],
+  "أعد تسجيل الدخول لبدء محاولة تحقق جديدة": [
+    "app/Http/Controllers/Dashboard/AdminPageController.php",
+    "app/Http/Controllers/Dashboard/OwnerPageController.php",
+    "app/Http/Controllers/Front/CustomerPageController.php"
+  ],
+  "استخدم حساب مدير مرتبط بالمول للدخول إلى بوابة إدارة المول": [
+    "app/Http/Controllers/Dashboard/AdminPageController.php"
+  ],
+  "الحساب غير مرتبط بمول": [
+    "app/Http/Controllers/Dashboard/AdminPageController.php",
+    "app/Http/Controllers/Dashboard/FloorController.php",
+    "app/Http/Controllers/Dashboard/FloorController.php"
+  ],
+  "سجّل دخولك وأكمل التحقق قبل إدارة أكواد الاسترداد": [
+    "app/Http/Controllers/Dashboard/AdminPageController.php",
+    "app/Http/Controllers/Dashboard/OwnerPageController.php",
+    "app/Http/Controllers/User/VendorPageController.php"
+  ],
+  "مفتاح الحفظ مرتبط ببيانات مختلفة": [
+    "app/Http/Controllers/Dashboard/ContractController.php"
+  ],
+  "تغيّر العقد": [
+    "app/Http/Controllers/Dashboard/ContractController.php",
+    "app/Http/Controllers/Dashboard/ContractController.php"
+  ],
+  "أعد فتحه قبل الحفظ": [
+    "app/Http/Controllers/Dashboard/ContractController.php",
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "العقد محفوظ مسبقًا": [
+    "app/Http/Controllers/Dashboard/ContractController.php"
+  ],
+  "حُفظ العقد للطلبات الجديدة": [
+    "app/Http/Controllers/Dashboard/ContractController.php"
+  ],
+  "أعد فتحه": [
+    "app/Http/Controllers/Dashboard/ContractController.php",
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "أُوقف العقد للطلبات الجديدة": [
+    "app/Http/Controllers/Dashboard/ContractController.php"
+  ],
+  "النسب المحفوظة لم تتغير": [
+    "app/Http/Controllers/Dashboard/ContractController.php"
+  ],
+  "تغيّرت الإعدادات أو العقود": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "حدّث الصفحة ثم أعد الحفظ": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "حُفظت إعدادات المول والنسبة الافتراضية للطلبات الجديدة": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "مفتاح الصرف مرتبط بتسوية مختلفة": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "تغيّر رصيد المتجر": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "أعد فتح التسوية وراجع الرصيد": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "مرجع الدفع مستخدم في تسوية سابقة": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "المبلغ يتجاوز الرصيد المستحق المتاح": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "التسوية محفوظة مسبقًا": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "لم يخصم الرصيد ثانية": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "سُجّل صرف المستحقات نقدًا": [
+    "app/Http/Controllers/Dashboard/FinanceController.php"
+  ],
+  "يوجد طابق بهذا الاسم في المول نفسه": [
+    "app/Http/Controllers/Dashboard/FloorController.php"
+  ],
+  "المول موقوف": [
+    "app/Http/Controllers/Dashboard/FloorController.php",
+    "app/Http/Controllers/Dashboard/StoreController.php",
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "تغيرت بيانات الطابق": [
+    "app/Http/Controllers/Dashboard/FloorController.php"
+  ],
+  "حدّث الصفحة قبل التعديل": [
+    "app/Http/Controllers/Dashboard/FloorController.php"
+  ],
+  "السعة أقل من عدد المتاجر النشطة في الطابق": [
+    "app/Http/Controllers/Dashboard/FloorController.php"
+  ],
+  "الرمز غير مطابق لفرع هذا الطلب والمول": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "تغيّر الطلب": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php",
+    "app/Http/Controllers/Dashboard/FulfillmentController.php",
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "راجع حالة الفروع ثم امسح مجددًا": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "الفرع غير جاهز للاستلام أو اكتمل تجميعه": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "سبق استلام هذا الفرع": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "لم تسجل عملية ثانية": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php",
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "تم استلام الفرع في مركز التجميع": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "راجع جميع الفروع قبل التأكيد": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "يجب تجهيز جميع الفروع ومسح رموز استلامها قبل إكمال الطرد": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "الطرد مكتمل مسبقًا": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "الإجراء لا يطابق طريقة استلام الطلب": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "راجع حالته قبل المتابعة": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php",
+    "app/Http/Controllers/Dashboard/OwnerCustomerController.php"
+  ],
+  "يجب إكمال تجميع جميع الفروع قبل الجاهزية أو التوصيل": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "حُفظت هذه الخطوة مسبقًا": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "لم تسجل ثانية": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "حُدّثت حالة الاستلام أو التوصيل": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "المبلغ المحصّل يجب أن يطابق إجمالي الطلب المحفوظ": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "الطلب مسلّم بإيصال سابق مختلف": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "لم تسجل دفعة جديدة": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "راجع الحالة والمبلغ قبل التأكيد": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "الطلب غير جاهز للتسليم أو بياناته لا تطابق مرحلة التحصيل": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "التسليم والتحصيل محفوظان مسبقًا": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "لم تتكرر الدفعة": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "تم التسليم وتسجيل التحصيل النقدي": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "تغيّر الحساب أو المول": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "رمز التجميع غير موثق": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "انسخ": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "الصادر من حساب التاجر": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "رقم الفرع أو": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "التجريبي لا يكفي": [
+    "app/Http/Controllers/Dashboard/FulfillmentController.php"
+  ],
+  "سجّل دخول الموظف وأكمل التحقق أولًا": [
+    "app/Http/Controllers/Dashboard/FulfillmentPageController.php"
+  ],
+  "أعد تسجيل الدخول لبدء تحقق جديد": [
+    "app/Http/Controllers/Dashboard/FulfillmentPageController.php"
+  ],
+  "استعد المول من المحذوفات قبل إنشاء حساب مدير له": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php"
+  ],
+  "البريد الإلكتروني مستخدم بحساب إداري آخر": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php",
+    "app/Http/Controllers/Dashboard/MallManagerController.php",
+    "app/Http/Controllers/Dashboard/MallManagerController.php"
+  ],
+  "لا يمكن تعديل حساب مالك المنصة من إدارة مدراء المولات": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php"
+  ],
+  "استعد المول من المحذوفات قبل تعديل حسابات مدرائه": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php"
+  ],
+  "تغيّرت بيانات المدير": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php"
+  ],
+  "أغلق النافذة وافتحها مجددًا قبل الحفظ": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php",
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "كلمة المرور يجب ألا تقل عن": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php",
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "محرفًا": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php",
+    "app/Http/Controllers/Dashboard/VendorAccountController.php",
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "تأكيد كلمة المرور غير مطابق": [
+    "app/Http/Controllers/Dashboard/MallManagerController.php",
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "غيّر التاجر العرض أو سبق مراجعته": [
+    "app/Http/Controllers/Dashboard/OfferReviewController.php"
+  ],
+  "راجع أحدث التفاصيل": [
+    "app/Http/Controllers/Dashboard/OfferReviewController.php"
+  ],
+  "حُفظ قرار مراجعة العرض": [
+    "app/Http/Controllers/Dashboard/OfferReviewController.php"
+  ],
+  "تغيّرت بيانات الموظف": [
+    "app/Http/Controllers/Dashboard/OfficerAccountController.php"
+  ],
+  "افتح النموذج مجددًا": [
+    "app/Http/Controllers/Dashboard/OfficerAccountController.php"
+  ],
+  "البريد مستخدم بحساب إداري آخر": [
+    "app/Http/Controllers/Dashboard/OfficerAccountController.php"
+  ],
+  "راجع حالته قبل الإلغاء": [
+    "app/Http/Controllers/Dashboard/OrderController.php"
+  ],
+  "الطلب ملغى مسبقًا": [
+    "app/Http/Controllers/Dashboard/OrderController.php"
+  ],
+  "أُلغي الطلب وأعيد المخزون مرة واحدة": [
+    "app/Http/Controllers/Dashboard/OrderController.php"
+  ],
+  "تغيّرت إعدادات المول": [
+    "app/Http/Controllers/Dashboard/OrderSettingsController.php"
+  ],
+  "حُفظت رسوم توصيل المول": [
+    "app/Http/Controllers/Dashboard/OrderSettingsController.php"
+  ],
+  "تغيّر الحساب": [
+    "app/Http/Controllers/Dashboard/OwnerCustomerController.php"
+  ],
+  "حُفظت حالة حساب الزبون وأُبطلت جلساته السابقة": [
+    "app/Http/Controllers/Dashboard/OwnerCustomerController.php"
+  ],
+  "المول محذوف بالفعل": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "أغلق النافذة وأعد تحميل القائمة": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "تعذّر قراءة الصورة المرفوعة": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "اختر صورة صالحة": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "مول بنفس الاسم والمدينة مسجل مسبقًا": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php",
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "بما فيه المحذوفات": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php",
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "اختر غلافًا من المشروع أو ارفع صورة صالحة": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "الملف المرفوع ليس صورة صالحة": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "فقط": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php",
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "استعد المول من المحذوفات قبل تعديل بياناته": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "تعذّر حفظ صورة الغلاف": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "تغيّرت بيانات المول في جلسة أخرى": [
+    "app/Http/Controllers/Dashboard/OwnerMallController.php"
+  ],
+  "اختر صورة صالحة بحجم أقصى": [
+    "app/Http/Controllers/Dashboard/PlatformSettingsController.php",
+    "app/Http/Controllers/User/StoreSettingsController.php"
+  ],
+  "بايت": [
+    "app/Http/Controllers/Dashboard/PlatformSettingsController.php",
+    "app/Http/Controllers/User/StoreSettingsController.php"
+  ],
+  "تغيّرت إعدادات المنصة": [
+    "app/Http/Controllers/Dashboard/PlatformSettingsController.php"
+  ],
+  "تعذّر حفظ شعار المنصة": [
+    "app/Http/Controllers/Dashboard/PlatformSettingsController.php"
+  ],
+  "أضف طابقًا من قسم الطوابق والإشغال قبل إنشاء المتجر": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "اختر طابقًا من المول نفسه": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "أدخل رقم الوحدة أو موقع المتجر داخل الطابق": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "اختر فئة من الفئات المتاحة": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "تغيرت بيانات المتجر": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "حدّث الصفحة قبل إعادة المحاولة": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "هذه الوحدة محجوزة لمتجر آخر في الطابق نفسه": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "حتى إن كان موقوفًا أو بانتظار الموافقة": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "أكمل بيانات الطابق والوحدة والفئة من تعديل المتجر قبل تفعيله": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "الوحدة مستخدمة بالفعل": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "حدّث الصفحة واختر وحدة أخرى": [
+    "app/Http/Controllers/Dashboard/StoreController.php"
+  ],
+  "البريد الإلكتروني مستخدم بحساب آخر": [
+    "app/Http/Controllers/Dashboard/VendorAccountController.php",
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "اختر بريدًا خاصًا بالتاجر": [
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "أنشئ متجرًا أولًا": [
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "ثم اختره لحساب التاجر": [
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "اختر متجرًا من المول نفسه": [
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "تغيّرت بيانات التاجر": [
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "أغلق النافذة وافتحها مجددًا": [
+    "app/Http/Controllers/Dashboard/VendorAccountController.php"
+  ],
+  "تغيّرت السلة أو الكميات المتاحة": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "راجع اختياراتك ثم اطلب المراجعة مجددًا": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "تغيّرت طريقة الاستلام": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "أعد مراجعة الطلب": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "هذا التأكيد مرتبط بطلب سابق مختلف": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "افتح عملية شراء جديدة": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "انتهت مهلة المراجعة": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "راجع السعر والكميات ثم أكد مجددًا": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "راجعها قبل تأكيد الطلب": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "تغيّرت الأسعار أو المخزون أو رسوم التوصيل": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "اختر مولًا من سلتك لإتمام طلب متاجره": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "أحد منتجات السلة لم يعد متاحًا": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "راجع السلة قبل التأكيد": [
+    "app/Http/Controllers/Front/CheckoutController.php",
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "تغيّرت كمية أحد الخيارات": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "لا توجد منتجات متاحة من هذا المول في السلة": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "إجمالي الكمية المطلوبة يتجاوز المتاح من المنتج": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "مراجعة الطلب غير صالحة لهذا الحساب": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "أعد المراجعة": [
+    "app/Http/Controllers/Front/CheckoutController.php"
+  ],
+  "قُرئ الإشعار": [
+    "app/Http/Controllers/Front/NoticeController.php"
+  ],
+  "قُرئت الإشعارات المعروضة": [
+    "app/Http/Controllers/Front/NoticeController.php"
+  ],
+  "أُضيف المنتج إلى السلة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "الكمية المطلوبة تتجاوز المخزون المتاح حاليًا": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "تم تحديث الكمية": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "أُزيل المنتج من السلة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "أُفرغت السلة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "وصلت المفضلة إلى الحد الأقصى للمنتجات المحفوظة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "حُفظ المنتج في المفضلة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "أُزيل المنتج من المفضلة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "تغيرت اختيارات النقل السابقة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "أعد تحميل الصفحة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "حُفظت اختياراتك السابقة ضمن الكميات المتاحة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "تغيّرت السلة أو جلسة الحساب": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "راجع الاختيارات المحدّثة ثم أعد المحاولة": [
+    "app/Http/Controllers/Front/ShoppingController.php"
+  ],
+  "تغيّر النص الأصلي": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "افتح الترجمة مجددًا": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "تغيّر النص أثناء الترجمة": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "أعد فتحها": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "راجع الاقتراح ثم احفظ الترجمة": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "تغيّر النص أو ترجمته": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "افتح أحدث نسخة": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "حُفظت الترجمة دون تغيير النص العربي": [
+    "app/Http/Controllers/Front/TranslationController.php"
+  ],
+  "يتضمن الطلب صلاحية غير معرّفة في كتالوج الصلاحيات": [
+    "app/Http/Controllers/RolePermession/RoleController.php"
+  ],
+  "تم تحديث صلاحيات الدور": [
+    "app/Http/Controllers/RolePermession/RoleController.php"
+  ],
+  "حسابات مالك المنصة تُدار بالأمر المحلي المخصص": [
+    "app/Http/Controllers/RolePermession/UserRoleController.php"
+  ],
+  "الأدوار المختارة لا تناسب نوع الحساب": [
+    "app/Http/Controllers/RolePermession/UserRoleController.php"
+  ],
+  "يجب ربط حساب العمل بمول أو متجر أولًا": [
+    "app/Http/Controllers/RolePermession/UserRoleController.php"
+  ],
+  "تم إسناد الأدوار إلى الحساب": [
+    "app/Http/Controllers/RolePermession/UserRoleController.php"
+  ],
+  "مفتاح الحفظ مرتبط بعرض مختلف": [
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "تغيّر العرض": [
+    "app/Http/Controllers/User/OfferController.php",
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "يجب أن يبقى سعر القطعة بعد الخصم": [
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "على الأقل": [
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "حُفظ العرض": [
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "يُطبق فقط ضمن فترته وسياسة اعتماد المول": [
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "المنتج محذوف": [
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "حُفظت حالة العرض": [
+    "app/Http/Controllers/User/OfferController.php"
+  ],
+  "أرسل كمية المنتج دون خيارات إضافية": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "أرسل كمية كل لون ومقاس بالضبط": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "أعد فتح نافذة المخزون": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "الحد الأقصى لإجمالي مخزون المنتج هو": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "تم حذف المنتج": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "أدخل سعرًا موجبًا بدقة منزلتين عشريتين على الأكثر": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "اختر صورة صالحة للمنتج": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "حجم الصورة أكبر من الحد المسموح": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "نحو": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "ميغابايت": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "أدخل أسماء مختلفة غير فارغة": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "وبطول إجمالي لا يتجاوز": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "تعذّر قراءة الخيارات": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "تعذّر حفظ صورة المنتج": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "تكرر أحد الألوان": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "حدّث الصفحة واختر أسماء مختلفة": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "تغير المنتج أو مخزونه في جلسة أخرى": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "أعد فتح النموذج بعد تحديث الصفحة": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "المتجر أو المول موقوف": [
+    "app/Http/Controllers/User/ProductController.php"
+  ],
+  "حدّث الصفحة قبل الحفظ": [
+    "app/Http/Controllers/User/StoreSettingsController.php"
+  ],
+  "تعذّر حفظ صورة المتجر": [
+    "app/Http/Controllers/User/StoreSettingsController.php"
+  ],
+  "حُفظت هوية المتجر وإعداداته": [
+    "app/Http/Controllers/User/StoreSettingsController.php"
+  ],
+  "يصدر الرمز لفرع جاهز لم يُستلم بعد": [
+    "app/Http/Controllers/User/SubOrderController.php"
+  ],
+  "تغيّرت حالة الطلب أو لا يسمح بهذا الانتقال": [
+    "app/Http/Controllers/User/SubOrderController.php"
+  ],
+  "حدّث التفاصيل": [
+    "app/Http/Controllers/User/SubOrderController.php"
+  ],
+  "الحساب أو المتجر غير متاح": [
+    "app/Http/Controllers/User/VendorPageController.php"
+  ],
+  "أعد تسجيل الدخول أو راجع إدارة المول": [
+    "app/Http/Controllers/User/VendorPageController.php"
+  ],
+  "قميص قطني مريح يناسب الاستخدام اليومي": [
+    "app/Console/Commands/CheckTranslation.php"
+  ],
+  "اسم مالك المنصة": [
+    "app/Console/Commands/CreateOwner.php"
+  ],
+  "كلمة المرور من": [
+    "app/Console/Commands/CreateOwner.php"
+  ],
+  "محرفًا على الأقل": [
+    "app/Console/Commands/CreateOwner.php"
+  ],
+  "تم إنشاء حساب المالك": [
+    "app/Console/Commands/CreateOwner.php"
+  ],
+  "مطلوب قبل دخول لوحة العمل": [
+    "app/Console/Commands/CreateOwner.php"
+  ],
+  "السعر الحالي للمنتج": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "بيانات المتجر ومنتجاته المسجلة. اختر منتجاتك وأكمل الطلب من السلة.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "المتاجر والمنتجات من بيانات المول. صور الفئات توضيحية؛ السلة والطلبات محفوظة في حسابك عند تسجيل الدخول.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "عروض المنتجات السارية من متاجر المول، بالسعر الحالي عند الشراء.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "تصفّح المتاجر المسجلة من الدليل أعلاه.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "فعّل JavaScript لتصفح المنتجات والخيارات والسلة.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "تعيين كلمة مرور جديدة": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "استعادة كلمة المرور": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "اختر كلمة مرور من 12 محرفًا على الأقل.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "أدخل بريد حساب الزبون لطلب تعليمات الاستعادة.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "كلمة المرور الجديدة": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "حفظ كلمة المرور": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "طلب تعليمات الاستعادة": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "إذا كان الحساب متاحًا، ستصلك تعليمات استعادة كلمة المرور.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "رابط الاستعادة غير صالح أو منتهي الصلاحية. اطلب رابطًا جديدًا.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "تم تغيير كلمة المرور. سجّل الدخول بكلمتك الجديدة وأكمل التحقق بخطوتين إن كان مفعّلًا.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "تعيين موقع الخريطة": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "اختر موقعًا من الرسم المعتمد يناسب طابق المتجر ووحدته. التعيين لا يغيّر رسم المباني أو ألوانها أو حركتها.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الموقع في الرسم": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "دون موقع على الخريطة": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "المتجر الموقوف يحتفظ بموقعه حتى تزيل تعيينه. لا يظهر متجر غير منشور للزوار.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "حفظ التعيين": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "تغيّرت بيانات المتجر. أعد فتح تعيين الموقع.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "هذا الموقع محجوز لمتجر آخر. أزل تعيينه أولًا قبل نقله.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "حُفظ تعيين الموقع دون تغيير رسم الخريطة.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "تعذّر فتح تعيين الموقع. أعد تسجيل الدخول أو حدّث الصفحة.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "موقع غير معيّن": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "لم يعيّن مدير المول متجرًا منشورًا لهذا الموقع بعد.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "متجر منشور": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "دون تقييم مسجل": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "لا توجد منتجات منشورة لهذا المتجر.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الموقع 1 · أرضي · GF-101": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الموقع 2 · أرضي · GF-105": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الموقع 3 · أرضي · GF-109": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الموقع 4 · أول · F1-201": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الموقع 5 · أول · F1-204": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الرسم الأصلي محفوظ. تظهر المتاجر التي عيّن مدير المول مواقعها؛ بقية المواقع غير معيّنة. تحتاج الخريطة الإنترنت لتحميل مكتبات العرض.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "طلبات حقيقية · اختياراتك محفوظة في حسابك": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الطلبات محفوظة في حساب الزبون والدفع عند الاستلام. تُحفظ السلة والمفضلة لحسابك أو للزيارة الحالية قبل تسجيل الدخول، وتُراجع الأسعار والمخزون قبل تأكيد الشراء.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "في الخريطة المعتمدة": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "الموقع من تعيين مدير المول، والرسم توضيحي.": [
+    "docs/final/ui-reviewed.json"
+  ],
+  "تصفّح مواقع المتاجر المعيّنة في الرسم المعتمد.": [
+    "docs/final/ui-reviewed.json"
+  ]
+}

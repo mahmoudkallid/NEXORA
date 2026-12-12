@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-26",
+  "checks": [
+    {
+      "file": "app/Models/Mall.php",
+      "passed": true,
+      "sha256": "db80766a4817d02393c0407b664e52a2c7a77ee6e17287aaaf7b38940b08979e",
+      "error": null
+    },
+    {
+      "file": "app/Models/Store.php",
+      "passed": true,
+      "sha256": "ba47aa02f9992ec69139e06137a15dac90f75acde9e6ad3818a000a1dd9c40f0",
+      "error": null
+    },
+    {
+      "file": "app/Models/SubOrder.php",
+      "passed": true,
+      "sha256": "a066e47aefc2e4df094885339f694d8449885eba2b012b52130cab9dd5b77637",
+      "error": null
+    },
+    {
+      "file": "app/Models/CommissionRate.php",
+      "passed": true,
+      "sha256": "58ea73a87dff9b5876f02d4fea6476f482bffa4970c69ff17a6a0f2a1e44b83c",
+      "error": null
+    },
+    {
+      "file": "app/Models/StoreContract.php",
+      "passed": true,
+      "sha256": "3eaecd572604a92d6034f0284d69d737e0591967958559fb84da001ea1fc073c",
+      "error": null
+    },
+    {
+      "file": "app/Models/ContractRevision.php",
+      "passed": true,
+      "sha256": "13b9f8f1e78815553a7894e13abbf207bccd152cbc1343ffd2a812d3567c86c2",
+      "error": null
+    },
+    {
+      "file": "app/Models/MallPreference.php",
+      "passed": true,
+      "sha256": "b47948ad1cc8af161a5f30dd7fc748540741087155663be7fbcb86eeea70a0f4",
+      "error": null
+    },
+    {
+      "file": "app/Models/VendorEarning.php",
+      "passed": true,
+      "sha256": "87fa2e62f9174aa4881e6730c27c7c8100ab26be8dd0ea267c78000bd6bded9d",
+      "error": null
+    },
+    {
+      "file": "app/Models/VendorPayout.php",
+      "passed": true,
+      "sha256": "f1cde9f85f73726fb4625d43b805eeb2637c02026717e35451403fe4be5a6115",
+      "error": null
+    },
+    {
+      "file": "app/Http/Controllers/Dashboard/ContractController.php",
+      "passed": true,
+      "sha256": "2d3c45a4ef82570c57a545f1b6acbd53fff8f7523384e6ff2b2b437c95c4d9fb",
+      "error": null
+    },
+    {
+      "file": "app/Http/Controllers/Dashboard/FinanceController.php",
+      "passed": true,
+      "sha256": "1eec6d7fa37af5909dea61cffcf6552efda52dcb83aa662e26f96af37e2b46ed",
+      "error": null
+    },
+    {
+      "file": "app/Http/Controllers/Dashboard/AdminPageController.php",
+      "passed": true,
+      "sha256": "bf682d401d5637276f2322cd3310df9b041daefbe4cbb8ca182fa46601604964",
+      "error": null
+    },
+    {
+      "file": "app/Http/Controllers/Dashboard/FulfillmentController.php",
+      "passed": true,
+      "sha256": "bb95ef26a0cbea0de760cd93bf80b2e1077ac69d8fce3066243cc893d3a9839c",
+      "error": null
+    },
+    {
+      "file": "app/Http/Controllers/Front/CheckoutController.php",
+      "passed": true,
+      "sha256": "40402fee6404fe203177fd70b6dd5ae2a46a93300385e4f8abc195da3c467101",
+      "error": null
+    },
+    {
+      "file": "app/Http/Controllers/User/WalletController.php",
+      "passed": true,
+      "sha256": "d181ae3975c39574cc2669e8837e0d9df8240052e305f245a8a07d6aec6eba70",
+      "error": null
+    },
+    {
+      "file": "app/Http/Controllers/User/VendorPageController.php",
+      "passed": true,
+      "sha256": "c209a3bb36e831894a2ba8eb0ace0dd16f6c73882ca726cea10c784b85e3df45",
+      "error": null
+    },
+    {
+      "file": "config/finance.php",
+      "passed": true,
+      "sha256": "92642078bfd296d18c693e293dbd6fb698b95ebad26283057214149989a22979",
+      "error": null
+    },
+    {
+      "file": "config/nexora.php",
+      "passed": true,
+      "sha256": "c0bf0ced379c2fea47ce9367c2f5b389b594bb0598ae0b685ba6bd5f45af235a",
+      "error": null
+    },
+    {
+      "file": "config/role-permession.php",
+      "passed": true,
+      "sha256": "d0db8e92591d7af1ffe27cae43ddcf7916a6afc396549ebe8b885425b39bcfd9",
+      "error": null
+    },
+    {
+      "file": "routes/dashboard.php",
+      "passed": true,
+      "sha256": "447425d1263838e7639a171be6b28039c8fc9f33768bd8b0a51aec783cb023a3",
+      "error": null
+    },
+    {
+      "file": "routes/user.php",
+      "passed": true,
+      "sha256": "e7ee8e3bba62c3f7cdd4306f0c092ce9219150241a2830ae3bc46b5871338f10",
+      "error": null
+    },
+    {
+      "file": "tests/Feature/FinanceTest.php",
+      "passed": true,
+      "sha256": "01cfe98afe325a3a430831412b4e64de8df83c5214f1109e0e7d1ed11ddde8a0",
+      "error": null
+    },
+    {
+      "file": "tools/finance-parity-fixture.php",
+      "passed": true,
+      "sha256": "e0cadf9dd32b94a672fb4d46ce5a49be513c3a8dfa45dce4cceea15c09f405e1",
+      "error": null
+    },
+    {
+      "file": "tools/finance-db-check.php",
+      "passed": true,
+      "sha256": "6e3c606eafcd45feca83760bed17e44b21c1092504ebfae83f490b942491ede4",
+      "error": null
+    },
+    {
+      "file": "database/migrations/2026_11_26_000016_create_contracts_and_vendor_wallets.php",
+      "passed": true,
+      "sha256": "25b10b703518ec1c058340dca5850e9568fe4a039ed45b516f452fcc03755c26",
+      "error": null
+    },
+    {
+      "file": "database/migrations/2026_11_26_000017_add_wallet_settlement_ability.php",
+      "passed": true,
+      "sha256": "bf5f8da3e8a08d1cdd2963676a4f7a0c629209e5b1f3dbaff89eb28b4f76c7df",
+      "error": null
+    },
+    {
+      "file": "public/admin/operations.js",
+      "passed": true,
+      "sha256": "9fa6104776ee5fe0e3c1fc946efc2531fd99d79336aa253e9f3f20f356790913",
+      "error": null
+    },
+    {
+      "file": "public/admin/registry.js",
+      "passed": true,
+      "sha256": "e8b96f40a0320bffa5add47fc07b3e21bc57f646f80763aaa89df4b00f756553",
+      "error": null
+    },
+    {
+      "file": "public/admin/metrics.js",
+      "passed": true,
+      "sha256": "19286c3b22292333fcd7d4b8e97597e778d3d81540c2a0cc3f936497910fdca6",
+      "error": null
+    },
+    {
+      "file": "public/admin/reports.js",
+      "passed": true,
+      "sha256": "48efc9918656abd2e742dfe1ad1175d3c9f7c612a30c60e3defa81924c843664",
+      "error": null
+    },
+    {
+      "file": "public/vendor/ledger.js",
+      "passed": true,
+      "sha256": "f05171536f5120f20052d6143759e8095fb79ba36735c2abf636df72c2a227ad",
+      "error": null
+    },
+    {
+      "file": "public/vendor/analytics.js",
+      "passed": true,
+      "sha256": "d5542a7660d667e666057c024310979befc696486f8ad719c6d4c07bfb7080ce",
+      "error": null
+    },
+    {
+      "file": "tools/finance-browser-checks.mjs",
+      "passed": true,
+      "sha256": "50a6c975e277f58e70d60291673023fa296a50bd4e728bcdd591054967c45bbb",
+      "error": null
+    },
+    {
+      "file": "tools/frontend-parity-checks.mjs",
+      "passed": true,
+      "sha256": "b8e8ce34783e8c52689ad302b9f8b3936f7b615d835f48f5a6e226b696a3c8a8",
+      "error": null
+    },
+    {
+      "file": "tools/finance-wallet-fixture.php",
+      "passed": true,
+      "sha256": "685428f5e576961315a0b2d5fcb1e9fc3b31c0b79b1b67b67912ebd9a0ef009a",
+      "error": null
+    }
+  ]
+}

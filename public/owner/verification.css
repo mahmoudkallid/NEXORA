@@ -1,0 +1,10 @@
+/* New verification steps only; the approved login and dashboard styles are untouched. */
+body.owner-verification #loginCard { max-height: min(800px, calc(100svh - 80px)); overflow-y: auto; }
+.owner-verification [hidden] { display: none !important; }
+.owner-verification #ownerQr { width: max-content; max-width: 100%; margin: 16px auto; padding: 10px; background: white; border-radius: 8px; }
+.owner-verification #ownerQr svg { display: block; width: 160px; max-width: 100%; height: auto; }
+.owner-verification #ownerRecovery { margin-block: 14px; color: var(--text-primary); }
+.owner-verification #ownerRecovery p { font-size: 14px; line-height: 1.8; }
+.owner-verification #ownerRecoveryList { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; list-style: none; padding: 14px 0; }
+.owner-verification #ownerRecoveryList code { font-size: 14px; overflow-wrap: anywhere; }
+.owner-verification #downloadOwnerRecovery { border: 1px solid var(--card-border); border-radius: 8px; background: var(--input-bg); color: var(--text-primary); padding: 10px; cursor: pointer; }

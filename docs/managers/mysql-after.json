@@ -1,0 +1,116 @@
+{
+    "connection": "mysql",
+    "database": "nexora",
+    "tables": {
+        "admins": {
+            "columns": [
+                "id",
+                "mall_id",
+                "name",
+                "email",
+                "password",
+                "super_admin",
+                "status",
+                "two_factor_secret",
+                "two_factor_recovery_codes",
+                "two_factor_confirmed_at",
+                "remember_token",
+                "created_at",
+                "updated_at",
+                "deleted_at"
+            ],
+            "count": 1,
+            "sha256": "96e79b057e25b832a576a2a22b1a064d2fb0deec696fce47083850e5f83982df"
+        },
+        "users": {
+            "columns": [
+                "id",
+                "name",
+                "email",
+                "email_verified_at",
+                "password",
+                "remember_token",
+                "created_at",
+                "updated_at",
+                "store_id",
+                "phone",
+                "status",
+                "two_factor_secret",
+                "two_factor_recovery_codes",
+                "two_factor_confirmed_at",
+                "deleted_at",
+                "city",
+                "area",
+                "addresses"
+            ],
+            "count": 2,
+            "sha256": "b3c1523ad6f80207acf31cae2f6b550988bbdaafb9456e58b2e6612a35b5e941"
+        },
+        "malls": {
+            "columns": [
+                "id",
+                "name",
+                "slug",
+                "city",
+                "description",
+                "status",
+                "created_at",
+                "updated_at",
+                "deleted_at",
+                "cover",
+                "cover_path",
+                "version"
+            ],
+            "count": 3,
+            "sha256": "995bd0d10346e97800659f74dd2d6e13c5d884f52cee9a48f8725af3cf77cdd2"
+        },
+        "stores": {
+            "columns": [
+                "id",
+                "mall_id",
+                "name",
+                "slug",
+                "description",
+                "status",
+                "created_at",
+                "updated_at",
+                "deleted_at"
+            ],
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "roles": {
+            "columns": [
+                "id",
+                "name",
+                "created_at",
+                "updated_at"
+            ],
+            "count": 5,
+            "sha256": "1f8b144ac5232d57148c1cfed258bef15c53293b99879eeae5ec107c5cf01475"
+        },
+        "role_abilities": {
+            "columns": [
+                "id",
+                "role_id",
+                "ability",
+                "type"
+            ],
+            "count": 35,
+            "sha256": "2717ca6a4312b9ab2c1a12d8ae8b1b76266a5328284e55bbd7c1c92369f2b53d"
+        },
+        "role_user": {
+            "columns": [
+                "id",
+                "role_id",
+                "authorizable_type",
+                "authorizable_id",
+                "created_at",
+                "updated_at"
+            ],
+            "count": 3,
+            "sha256": "9a7b62585248d674018956675a994a0b34d704bb64274274cb13a036e5b75b4b"
+        }
+    },
+    "admin_version_present": true
+}

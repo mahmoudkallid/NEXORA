@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-24",
+  "browser": "Chrome headless",
+  "database": "disposable SQLite; MySQL untouched",
+  "checks": [
+    "local demo identity cannot open a protected customer page",
+    "customer login fits a 390px viewport",
+    "approved card flip, inert panels and CSS transition remain active",
+    "server rejects mismatched passwords and clears secrets",
+    "registration creates a real account and server session",
+    "profile and address changes survive a full server reload",
+    "logout invalidates protected HTML access",
+    "wrong password cannot select a stored demo identity",
+    "2FA shows QR and withholds recovery codes until confirmation",
+    "TOTP confirmation enables 2FA and shows eight recovery codes",
+    "password step alone cannot open the protected account",
+    "invalid TOTP is rejected and recovery completes login",
+    "used recovery code cannot be replayed from the form",
+    "verified customer can disable optional 2FA with their password",
+    "no authentication token or password stored in browser storage",
+    "no uncaught JavaScript exceptions"
+  ],
+  "viewports": [
+    {
+      "name": "customer-login-desktop.png",
+      "width": 1365,
+      "scrollWidth": 1365,
+      "scrollX": 0,
+      "bodyWidth": 1365,
+      "mainLeft": 482.5,
+      "brandRight": 1313
+    },
+    {
+      "name": "customer-login-mobile.png",
+      "width": 390,
+      "scrollWidth": 390,
+      "scrollX": 0,
+      "bodyWidth": 390,
+      "mainLeft": 19.5,
+      "brandRight": 372
+    },
+    {
+      "name": "customer-account.png",
+      "width": 1365,
+      "scrollWidth": 1365,
+      "scrollX": 0,
+      "bodyWidth": 1365,
+      "mainLeft": 97.5,
+      "brandRight": 1365
+    }
+  ],
+  "exceptions": []
+}

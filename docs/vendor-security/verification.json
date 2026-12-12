@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-25",
+  "phpunit": {
+    "tests": 97,
+    "assertions": 1155,
+    "failures": 0,
+    "errors": 0
+  },
+  "vendor_enrollment_optional": true,
+  "enabled_vendor_still_requires_challenge": true,
+  "disable_requires_password_and_verified_session": true,
+  "owner_and_fulfillment_enrollment_required": true,
+  "mysql_data_or_two_factor_secrets_modified": false,
+  "migration_or_seeding_performed": false,
+  "configuration_cache_cleared": true,
+  "original_css_files_unchanged": 21,
+  "original_frontend_source_files_unchanged": 198,
+  "browser_run_completed": false,
+  "browser_rerun_permission": "rejected by user",
+  "browser_partial_checks_passed": 5,
+  "browser_harness_html_check_corrected_after_initial_failure": true,
+  "visual_comparison_rerun": false,
+  "previous_visual_report_cases": 70,
+  "test_database": "isolated SQLite"
+}

@@ -1,0 +1,1411 @@
+{
+    "date": "2026-11-28",
+    "connection": "local nexora\/MySQL",
+    "tables": {
+        "admins": {
+            "before": {
+                "rows": 4,
+                "sha256": "2710fc77e949e430f5ba7336ca4a160e0facda7c5e514c98bec7bd86b17757b8",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "name",
+                    "email",
+                    "password",
+                    "super_admin",
+                    "status",
+                    "two_factor_secret",
+                    "two_factor_recovery_codes",
+                    "two_factor_confirmed_at",
+                    "remember_token",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "version"
+                ]
+            },
+            "after": {
+                "rows": 4,
+                "sha256": "2710fc77e949e430f5ba7336ca4a160e0facda7c5e514c98bec7bd86b17757b8",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "name",
+                    "email",
+                    "password",
+                    "super_admin",
+                    "status",
+                    "two_factor_secret",
+                    "two_factor_recovery_codes",
+                    "two_factor_confirmed_at",
+                    "remember_token",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "version"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "admin_password_reset_tokens": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "email",
+                    "token",
+                    "created_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "email",
+                    "token",
+                    "created_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "cart_items": {
+            "before": {
+                "rows": 1,
+                "sha256": "c81727db64828c403da24e19969a477f195504df9418f7493cb1d6e7f67ed197",
+                "columns": [
+                    "id",
+                    "shopping_cart_id",
+                    "product_id",
+                    "product_variant_id",
+                    "selection_key",
+                    "quantity",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "c81727db64828c403da24e19969a477f195504df9418f7493cb1d6e7f67ed197",
+                "columns": [
+                    "id",
+                    "shopping_cart_id",
+                    "product_id",
+                    "product_variant_id",
+                    "selection_key",
+                    "quantity",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "commission_rates": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "basis_points",
+                    "effective_at",
+                    "admin_id",
+                    "actor_name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "basis_points",
+                    "effective_at",
+                    "admin_id",
+                    "actor_name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "content_translations": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "translatable_type",
+                    "translatable_id",
+                    "field",
+                    "locale",
+                    "source_hash",
+                    "value",
+                    "method",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "translatable_type",
+                    "translatable_id",
+                    "field",
+                    "locale",
+                    "source_hash",
+                    "value",
+                    "method",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "contract_revisions": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "store_contract_id",
+                    "starts_on",
+                    "ends_on",
+                    "basis_points",
+                    "paused",
+                    "action",
+                    "note",
+                    "effective_at",
+                    "admin_id",
+                    "actor_name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "store_contract_id",
+                    "starts_on",
+                    "ends_on",
+                    "basis_points",
+                    "paused",
+                    "action",
+                    "note",
+                    "effective_at",
+                    "admin_id",
+                    "actor_name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "favorites": {
+            "before": {
+                "rows": 2,
+                "sha256": "db13519036165424d6ff2608723b290c9c834eb9eac02f836b8f1585c8ab85ec",
+                "columns": [
+                    "id",
+                    "shopping_cart_id",
+                    "product_id",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 2,
+                "sha256": "db13519036165424d6ff2608723b290c9c834eb9eac02f836b8f1585c8ab85ec",
+                "columns": [
+                    "id",
+                    "shopping_cart_id",
+                    "product_id",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "floors": {
+            "before": {
+                "rows": 1,
+                "sha256": "0a6171aa161415a33d971b3d9dbfc1fc242f2f18ee1f4d03237629e1e4f50157",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "name",
+                    "capacity",
+                    "version",
+                    "created_at",
+                    "updated_at",
+                    "translation_version"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "0a6171aa161415a33d971b3d9dbfc1fc242f2f18ee1f4d03237629e1e4f50157",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "name",
+                    "capacity",
+                    "version",
+                    "created_at",
+                    "updated_at",
+                    "translation_version"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "fulfillment_receipts": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "sub_order_id",
+                    "admin_id",
+                    "officer_name",
+                    "method",
+                    "received_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "sub_order_id",
+                    "admin_id",
+                    "officer_name",
+                    "method",
+                    "received_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "malls": {
+            "before": {
+                "rows": 3,
+                "sha256": "e7b80230e0c6d030c3d8f14505d3aad1d7c337f5151e2efd58059e65175ebdea",
+                "columns": [
+                    "id",
+                    "name",
+                    "slug",
+                    "city",
+                    "description",
+                    "status",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "cover",
+                    "cover_path",
+                    "version",
+                    "delivery_fee",
+                    "finance_version",
+                    "translation_version"
+                ]
+            },
+            "after": {
+                "rows": 3,
+                "sha256": "e7b80230e0c6d030c3d8f14505d3aad1d7c337f5151e2efd58059e65175ebdea",
+                "columns": [
+                    "id",
+                    "name",
+                    "slug",
+                    "city",
+                    "description",
+                    "status",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "cover",
+                    "cover_path",
+                    "version",
+                    "delivery_fee",
+                    "finance_version",
+                    "translation_version"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "mall_preferences": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "contact",
+                    "low_stock",
+                    "review_offers",
+                    "show_alerts",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "contact",
+                    "low_stock",
+                    "review_offers",
+                    "show_alerts",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "migrations": {
+            "before": {
+                "rows": 26,
+                "sha256": "c807f869f1dff5596c57cc815fdb25e8ab481570f669508a9f4da4fd34029c47",
+                "columns": [
+                    "id",
+                    "migration",
+                    "batch"
+                ]
+            },
+            "after": {
+                "rows": 26,
+                "sha256": "c807f869f1dff5596c57cc815fdb25e8ab481570f669508a9f4da4fd34029c47",
+                "columns": [
+                    "id",
+                    "migration",
+                    "batch"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "offers": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "reference",
+                    "mall_id",
+                    "store_id",
+                    "product_id",
+                    "type",
+                    "value",
+                    "starts_at",
+                    "ends_at",
+                    "enabled",
+                    "version",
+                    "content_version",
+                    "decision",
+                    "reviewed_version",
+                    "requires_review",
+                    "reason",
+                    "creation_token",
+                    "request_hash",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "reference",
+                    "mall_id",
+                    "store_id",
+                    "product_id",
+                    "type",
+                    "value",
+                    "starts_at",
+                    "ends_at",
+                    "enabled",
+                    "version",
+                    "content_version",
+                    "decision",
+                    "reviewed_version",
+                    "requires_review",
+                    "reason",
+                    "creation_token",
+                    "request_hash",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "offer_reviews": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "offer_id",
+                    "content_version",
+                    "decision",
+                    "reason",
+                    "admin_id",
+                    "actor_name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "offer_id",
+                    "content_version",
+                    "decision",
+                    "reason",
+                    "admin_id",
+                    "actor_name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "operation_events": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "source_key",
+                    "kind",
+                    "context",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "source_key",
+                    "kind",
+                    "context",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "orders": {
+            "before": {
+                "rows": 1,
+                "sha256": "a2b33ffeb9325ebe45d46ee43ad600cb364ab423edc39fd22e359470ff7a49f2",
+                "columns": [
+                    "id",
+                    "reference",
+                    "user_id",
+                    "checkout_token",
+                    "request_hash",
+                    "currency",
+                    "method",
+                    "payment_method",
+                    "payment_status",
+                    "status",
+                    "version",
+                    "customer_name",
+                    "customer_phone",
+                    "customer_city",
+                    "customer_area",
+                    "customer_address",
+                    "notes",
+                    "items_total",
+                    "delivery_fee",
+                    "total",
+                    "created_at",
+                    "updated_at",
+                    "assembled_at",
+                    "handoff_at",
+                    "delivered_at",
+                    "cancelled_at",
+                    "cancellation_reason",
+                    "cancellation_actor_name",
+                    "cancelled_by_user_id",
+                    "cancelled_by_admin_id",
+                    "discount_total"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "a2b33ffeb9325ebe45d46ee43ad600cb364ab423edc39fd22e359470ff7a49f2",
+                "columns": [
+                    "id",
+                    "reference",
+                    "user_id",
+                    "checkout_token",
+                    "request_hash",
+                    "currency",
+                    "method",
+                    "payment_method",
+                    "payment_status",
+                    "status",
+                    "version",
+                    "customer_name",
+                    "customer_phone",
+                    "customer_city",
+                    "customer_area",
+                    "customer_address",
+                    "notes",
+                    "items_total",
+                    "delivery_fee",
+                    "total",
+                    "created_at",
+                    "updated_at",
+                    "assembled_at",
+                    "handoff_at",
+                    "delivered_at",
+                    "cancelled_at",
+                    "cancellation_reason",
+                    "cancellation_actor_name",
+                    "cancelled_by_user_id",
+                    "cancelled_by_admin_id",
+                    "discount_total"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "order_cash_receipts": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "order_id",
+                    "reference",
+                    "admin_id",
+                    "officer_name",
+                    "receiver_name",
+                    "amount",
+                    "currency",
+                    "payment_method",
+                    "collected_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "order_id",
+                    "reference",
+                    "admin_id",
+                    "officer_name",
+                    "receiver_name",
+                    "amount",
+                    "currency",
+                    "payment_method",
+                    "collected_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "order_events": {
+            "before": {
+                "rows": 4,
+                "sha256": "1ecbc94450fd4629a84972abf045f32f016737c44f3bc48d55478d4cf56959c7",
+                "columns": [
+                    "id",
+                    "order_id",
+                    "sub_order_id",
+                    "user_id",
+                    "action",
+                    "from_status",
+                    "to_status",
+                    "created_at",
+                    "updated_at",
+                    "admin_id",
+                    "actor_name"
+                ]
+            },
+            "after": {
+                "rows": 4,
+                "sha256": "1ecbc94450fd4629a84972abf045f32f016737c44f3bc48d55478d4cf56959c7",
+                "columns": [
+                    "id",
+                    "order_id",
+                    "sub_order_id",
+                    "user_id",
+                    "action",
+                    "from_status",
+                    "to_status",
+                    "created_at",
+                    "updated_at",
+                    "admin_id",
+                    "actor_name"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "order_items": {
+            "before": {
+                "rows": 1,
+                "sha256": "810109d56cdbad861d96067568b1b7edef632ee0e4cdc3d44d9892a7cb4b04aa",
+                "columns": [
+                    "id",
+                    "sub_order_id",
+                    "product_id",
+                    "product_variant_id",
+                    "name",
+                    "category",
+                    "color_key",
+                    "color_name",
+                    "size",
+                    "image_path",
+                    "image_category",
+                    "unit_price",
+                    "quantity",
+                    "line_total",
+                    "reservation_status",
+                    "created_at",
+                    "updated_at",
+                    "base_unit_price",
+                    "offer_reference"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "810109d56cdbad861d96067568b1b7edef632ee0e4cdc3d44d9892a7cb4b04aa",
+                "columns": [
+                    "id",
+                    "sub_order_id",
+                    "product_id",
+                    "product_variant_id",
+                    "name",
+                    "category",
+                    "color_key",
+                    "color_name",
+                    "size",
+                    "image_path",
+                    "image_category",
+                    "unit_price",
+                    "quantity",
+                    "line_total",
+                    "reservation_status",
+                    "created_at",
+                    "updated_at",
+                    "base_unit_price",
+                    "offer_reference"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "password_reset_tokens": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "email",
+                    "token",
+                    "created_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "email",
+                    "token",
+                    "created_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "platform_preferences": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "version",
+                    "name",
+                    "contact",
+                    "logo_path",
+                    "order",
+                    "show_paused",
+                    "alerts",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "version",
+                    "name",
+                    "contact",
+                    "logo_path",
+                    "order",
+                    "show_paused",
+                    "alerts",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "portal_notices": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "operation_event_id",
+                    "recipient_type",
+                    "recipient_id",
+                    "portal",
+                    "ability",
+                    "mall_id",
+                    "store_id",
+                    "title",
+                    "message",
+                    "destination",
+                    "read_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "operation_event_id",
+                    "recipient_type",
+                    "recipient_id",
+                    "portal",
+                    "ability",
+                    "mall_id",
+                    "store_id",
+                    "title",
+                    "message",
+                    "destination",
+                    "read_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "products": {
+            "before": {
+                "rows": 1,
+                "sha256": "56e2a1adc5b788f8e46cb2bd31b471c1beb5c71f18f426c7a0c75b7606ceee73",
+                "columns": [
+                    "id",
+                    "store_id",
+                    "name",
+                    "category",
+                    "description",
+                    "price",
+                    "status",
+                    "stock",
+                    "sizes",
+                    "image_path",
+                    "version",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "reserved_stock",
+                    "translation_version"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "56e2a1adc5b788f8e46cb2bd31b471c1beb5c71f18f426c7a0c75b7606ceee73",
+                "columns": [
+                    "id",
+                    "store_id",
+                    "name",
+                    "category",
+                    "description",
+                    "price",
+                    "status",
+                    "stock",
+                    "sizes",
+                    "image_path",
+                    "version",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "reserved_stock",
+                    "translation_version"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "product_colors": {
+            "before": {
+                "rows": 3,
+                "sha256": "14f608664b2c51a8067b4eab060cc2b024377d46a9b6434622af9874f767089a",
+                "columns": [
+                    "id",
+                    "product_id",
+                    "public_key",
+                    "name",
+                    "hex",
+                    "position",
+                    "active",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 3,
+                "sha256": "14f608664b2c51a8067b4eab060cc2b024377d46a9b6434622af9874f767089a",
+                "columns": [
+                    "id",
+                    "product_id",
+                    "public_key",
+                    "name",
+                    "hex",
+                    "position",
+                    "active",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "product_variants": {
+            "before": {
+                "rows": 9,
+                "sha256": "923db253d98fe1f70f5cb7ef4ec7b305b14290874642bc41eed78dcd36fff60a",
+                "columns": [
+                    "id",
+                    "product_id",
+                    "color_id",
+                    "size",
+                    "variant_key",
+                    "stock",
+                    "active",
+                    "created_at",
+                    "updated_at",
+                    "reserved_stock"
+                ]
+            },
+            "after": {
+                "rows": 9,
+                "sha256": "923db253d98fe1f70f5cb7ef4ec7b305b14290874642bc41eed78dcd36fff60a",
+                "columns": [
+                    "id",
+                    "product_id",
+                    "color_id",
+                    "size",
+                    "variant_key",
+                    "stock",
+                    "active",
+                    "created_at",
+                    "updated_at",
+                    "reserved_stock"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "roles": {
+            "before": {
+                "rows": 5,
+                "sha256": "73981d500687c5d0f8a258d45865e8a38f8ac754be39048bf74d38a759d84370",
+                "columns": [
+                    "id",
+                    "name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 5,
+                "sha256": "73981d500687c5d0f8a258d45865e8a38f8ac754be39048bf74d38a759d84370",
+                "columns": [
+                    "id",
+                    "name",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "role_abilities": {
+            "before": {
+                "rows": 42,
+                "sha256": "92a45e0087d84e7399bfda30c2e9803b87e776bfa72c00cd3ac11332ed2f4f44",
+                "columns": [
+                    "id",
+                    "role_id",
+                    "ability",
+                    "type"
+                ]
+            },
+            "after": {
+                "rows": 42,
+                "sha256": "92a45e0087d84e7399bfda30c2e9803b87e776bfa72c00cd3ac11332ed2f4f44",
+                "columns": [
+                    "id",
+                    "role_id",
+                    "ability",
+                    "type"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "role_user": {
+            "before": {
+                "rows": 9,
+                "sha256": "79d9a44c514098b9e63ff42174e0531e8aff81acd01804bc2b7bba4c85333987",
+                "columns": [
+                    "id",
+                    "role_id",
+                    "authorizable_type",
+                    "authorizable_id",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 9,
+                "sha256": "79d9a44c514098b9e63ff42174e0531e8aff81acd01804bc2b7bba4c85333987",
+                "columns": [
+                    "id",
+                    "role_id",
+                    "authorizable_type",
+                    "authorizable_id",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "shopping_carts": {
+            "before": {
+                "rows": 6,
+                "sha256": "7ca331c9f1da239e25bf85380f5e0c101422da04be0b30274525a9d2c452dd23",
+                "columns": [
+                    "id",
+                    "user_id",
+                    "visitor_key",
+                    "version",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 6,
+                "sha256": "7ca331c9f1da239e25bf85380f5e0c101422da04be0b30274525a9d2c452dd23",
+                "columns": [
+                    "id",
+                    "user_id",
+                    "visitor_key",
+                    "version",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "shopping_imports": {
+            "before": {
+                "rows": 1,
+                "sha256": "2212b0aa172be4a78a2574d836a1fe696d6d5cb48ea678b688fd3b671204894c",
+                "columns": [
+                    "token",
+                    "shopping_cart_id",
+                    "payload_hash",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "2212b0aa172be4a78a2574d836a1fe696d6d5cb48ea678b688fd3b671204894c",
+                "columns": [
+                    "token",
+                    "shopping_cart_id",
+                    "payload_hash",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "stores": {
+            "before": {
+                "rows": 1,
+                "sha256": "64da5f3cc8460774f708d54fbedee9a5300060a250a1b0fca9a9180e5d94f3f8",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "name",
+                    "slug",
+                    "description",
+                    "status",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "floor_id",
+                    "category",
+                    "unit",
+                    "pending_approval",
+                    "version",
+                    "wallet_version",
+                    "translation_version"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "64da5f3cc8460774f708d54fbedee9a5300060a250a1b0fca9a9180e5d94f3f8",
+                "columns": [
+                    "id",
+                    "mall_id",
+                    "name",
+                    "slug",
+                    "description",
+                    "status",
+                    "created_at",
+                    "updated_at",
+                    "deleted_at",
+                    "floor_id",
+                    "category",
+                    "unit",
+                    "pending_approval",
+                    "version",
+                    "wallet_version",
+                    "translation_version"
+                ]
+            },
+            "preserved": true,
+            "added_columns": [
+                "map_slot"
+            ]
+        },
+        "store_contracts": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "reference",
+                    "mall_id",
+                    "store_id",
+                    "renewed_from_id",
+                    "creation_token",
+                    "request_hash",
+                    "version",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "reference",
+                    "mall_id",
+                    "store_id",
+                    "renewed_from_id",
+                    "creation_token",
+                    "request_hash",
+                    "version",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "store_preferences": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "store_id",
+                    "contact",
+                    "hours",
+                    "compact",
+                    "logo_path",
+                    "hero_path",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "store_id",
+                    "contact",
+                    "hours",
+                    "compact",
+                    "logo_path",
+                    "hero_path",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "sub_orders": {
+            "before": {
+                "rows": 1,
+                "sha256": "ce4714e4d43d7d822887f4b0b44f3f898583b9378264f5afdf5a23d4158bfb34",
+                "columns": [
+                    "id",
+                    "order_id",
+                    "mall_id",
+                    "store_id",
+                    "reference",
+                    "mall_name",
+                    "store_name",
+                    "floor_name",
+                    "unit",
+                    "status",
+                    "version",
+                    "items_total",
+                    "preparing_at",
+                    "prepared_at",
+                    "ready_at",
+                    "created_at",
+                    "updated_at",
+                    "collection_nonce",
+                    "commission_basis_points",
+                    "commission_source",
+                    "commission_captured_at",
+                    "discount_total"
+                ]
+            },
+            "after": {
+                "rows": 1,
+                "sha256": "ce4714e4d43d7d822887f4b0b44f3f898583b9378264f5afdf5a23d4158bfb34",
+                "columns": [
+                    "id",
+                    "order_id",
+                    "mall_id",
+                    "store_id",
+                    "reference",
+                    "mall_name",
+                    "store_name",
+                    "floor_name",
+                    "unit",
+                    "status",
+                    "version",
+                    "items_total",
+                    "preparing_at",
+                    "prepared_at",
+                    "ready_at",
+                    "created_at",
+                    "updated_at",
+                    "collection_nonce",
+                    "commission_basis_points",
+                    "commission_source",
+                    "commission_captured_at",
+                    "discount_total"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "users": {
+            "before": {
+                "rows": 5,
+                "sha256": "19ef03345390d130ee47e1181409c3e30a0d4323ec4ded154df199da590bce7d",
+                "columns": [
+                    "id",
+                    "name",
+                    "email",
+                    "email_verified_at",
+                    "password",
+                    "remember_token",
+                    "created_at",
+                    "updated_at",
+                    "store_id",
+                    "phone",
+                    "status",
+                    "two_factor_secret",
+                    "two_factor_recovery_codes",
+                    "two_factor_confirmed_at",
+                    "deleted_at",
+                    "city",
+                    "area",
+                    "addresses",
+                    "version"
+                ]
+            },
+            "after": {
+                "rows": 5,
+                "sha256": "19ef03345390d130ee47e1181409c3e30a0d4323ec4ded154df199da590bce7d",
+                "columns": [
+                    "id",
+                    "name",
+                    "email",
+                    "email_verified_at",
+                    "password",
+                    "remember_token",
+                    "created_at",
+                    "updated_at",
+                    "store_id",
+                    "phone",
+                    "status",
+                    "two_factor_secret",
+                    "two_factor_recovery_codes",
+                    "two_factor_confirmed_at",
+                    "deleted_at",
+                    "city",
+                    "area",
+                    "addresses",
+                    "version"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "vendor_earnings": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "sub_order_id",
+                    "mall_id",
+                    "store_id",
+                    "order_cash_receipt_id",
+                    "gross",
+                    "basis_points",
+                    "commission",
+                    "net",
+                    "currency",
+                    "rate_source",
+                    "earned_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "sub_order_id",
+                    "mall_id",
+                    "store_id",
+                    "order_cash_receipt_id",
+                    "gross",
+                    "basis_points",
+                    "commission",
+                    "net",
+                    "currency",
+                    "rate_source",
+                    "earned_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        },
+        "vendor_payouts": {
+            "before": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "reference",
+                    "token",
+                    "request_hash",
+                    "mall_id",
+                    "store_id",
+                    "admin_id",
+                    "actor_name",
+                    "amount",
+                    "currency",
+                    "receiver_name",
+                    "payment_reference",
+                    "paid_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "after": {
+                "rows": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "columns": [
+                    "id",
+                    "reference",
+                    "token",
+                    "request_hash",
+                    "mall_id",
+                    "store_id",
+                    "admin_id",
+                    "actor_name",
+                    "amount",
+                    "currency",
+                    "receiver_name",
+                    "payment_reference",
+                    "paid_at",
+                    "created_at",
+                    "updated_at"
+                ]
+            },
+            "preserved": true,
+            "added_columns": []
+        }
+    },
+    "preserved": true,
+    "map_schema_present": true,
+    "map_migration_applied": true
+}

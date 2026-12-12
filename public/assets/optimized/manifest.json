@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "quality": 94,
+  "images": [
+    {
+      "source": "weather-cloud-template.png",
+      "sourceSha256": "8fb7fda30a95728c59a88f8efb5a67429d175a5bd9fc9960d180201be724108d",
+      "originalBytes": 1358179,
+      "originalWidth": 2079,
+      "originalHeight": 756,
+      "variants": [
+        {
+          "file": "weather-cloud-template-640.webp",
+          "width": 640,
+          "height": 233,
+          "bytes": 115892,
+          "sha256": "3e819eb612e9be81112b65ab50ce91d48cf6db7b828ef97029a72a8e6a318dfa"
+        }
+      ]
+    },
+    {
+      "source": "mall-hero.jpg",
+      "sourceSha256": "56e8baff062dd983c0457a24e330f3ec0dd6982a01d822c6e632b6eb86edd355",
+      "originalBytes": 916844,
+      "originalWidth": 2111,
+      "originalHeight": 745,
+      "variants": [
+        {
+          "file": "mall-hero-640.webp",
+          "width": 640,
+          "height": 226,
+          "bytes": 76766,
+          "sha256": "0e9e48492e961604260d5364d3657687df412dd17b1f419dd0a6227085ba922d"
+        },
+        {
+          "file": "mall-hero-1280.webp",
+          "width": 1280,
+          "height": 452,
+          "bytes": 256354,
+          "sha256": "34ba3a9411d4a30723ddd8a05a57ef126076137d76778bcad48e46920687c412"
+        },
+        {
+          "file": "mall-hero-2111.webp",
+          "width": 2111,
+          "height": 745,
+          "bytes": 541958,
+          "sha256": "67c94ff4d8d6d327ee0ab371ea04edd283dd71347bec4244d80b32a597ab6615"
+        }
+      ]
+    },
+    {
+      "source": "mall-discovery-feature.jpg",
+      "sourceSha256": "b346f4c1a91c3af62df3f370fa9e00aed3fac654dc62c2ec244a36a99d393748",
+      "originalBytes": 688572,
+      "originalWidth": 2048,
+      "originalHeight": 2048,
+      "variants": [
+        {
+          "file": "mall-discovery-feature-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 108992,
+          "sha256": "1ec8f5e85e30540f69544cfbbaaa26a22a079bdab91ae225d23d3a3c7c09b1cd"
+        },
+        {
+          "file": "mall-discovery-feature-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 340054,
+          "sha256": "ff292e897a299d1f1bb02ca8f5619fc9aa74a3cbced7c3495c20c3a380be52b2"
+        }
+      ]
+    }
+  ]
+}

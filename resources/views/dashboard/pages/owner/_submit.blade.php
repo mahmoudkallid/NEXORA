@@ -1,0 +1,3 @@
+<button class="submit-btn" id="submitBtn" type="submit">
+ <span class="btn-glow-layer" aria-hidden="true"></span><span class="btn-content"><span class="btn-text">{{ $label }}</span><svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+</button>

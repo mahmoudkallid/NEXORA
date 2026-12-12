@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-26",
+  "checks": [
+    {
+      "file": "app/Models/Order.php",
+      "passed": true,
+      "error": null,
+      "sha256": "dd906dadee75a1d28ca101a426fab2743013a4c6629c3dd018ccc2034d18cf22"
+    },
+    {
+      "file": "app/Models/SubOrder.php",
+      "passed": true,
+      "error": null,
+      "sha256": "c987a7234c6a11ecc810af0f8e99491d1b8c73190ba3165c6592fb478ca23ff4"
+    },
+    {
+      "file": "app/Models/OrderCashReceipt.php",
+      "passed": true,
+      "error": null,
+      "sha256": "1d3d06e22bb874534bbce8fa1ca1e747dfe0f033f5e3bdeab227cd023fe9959a"
+    },
+    {
+      "file": "app/Http/Controllers/Dashboard/FulfillmentController.php",
+      "passed": true,
+      "error": null,
+      "sha256": "2f978d11a0841ec7e40ec3e0adce02d2f0b970a149498e55906d884d5ae417d6"
+    },
+    {
+      "file": "app/Http/Controllers/Dashboard/OrderController.php",
+      "passed": true,
+      "error": null,
+      "sha256": "0714df41380ad3df2c78701062cfd192db18f58b2791a4f9588b38f071f21bda"
+    },
+    {
+      "file": "app/Http/Controllers/Front/OrderController.php",
+      "passed": true,
+      "error": null,
+      "sha256": "bad8aef78641620c1515599803c62c5626131890d5b98aec232427e89b95ef46"
+    },
+    {
+      "file": "app/Http/Controllers/Front/CheckoutController.php",
+      "passed": true,
+      "error": null,
+      "sha256": "ab8484420a7f8d1b05f3d4eb1b5c9a5aa803c5463c2ee28c8181ff9e43a4cb41"
+    },
+    {
+      "file": "routes/fulfillment.php",
+      "passed": true,
+      "error": null,
+      "sha256": "05155e18c8fa2f9f47e733097eebdc3e68e71773b39e52039d6a3f91e36b983a"
+    },
+    {
+      "file": "routes/dashboard.php",
+      "passed": true,
+      "error": null,
+      "sha256": "de8b8caafa40168e4e5e52b07698fbd58205d2e4ba387ecb76f48f35266508f5"
+    },
+    {
+      "file": "routes/customer.php",
+      "passed": true,
+      "error": null,
+      "sha256": "6b5432a9b63ba82610b4a61b77a89a79553b611a89550e901c0d60d7c911af21"
+    },
+    {
+      "file": "config/orders.php",
+      "passed": true,
+      "error": null,
+      "sha256": "df1f78703e8d7bccb56a64bf66b7ef345246de85de44d4a571c938da9c7b5f2a"
+    },
+    {
+      "file": "config/nexora.php",
+      "passed": true,
+      "error": null,
+      "sha256": "e6e653bbbbe2090fd3f4467f867ff29939100ee908213f6997c8970e87a30d85"
+    },
+    {
+      "file": "config/role-permession.php",
+      "passed": true,
+      "error": null,
+      "sha256": "3e3aca5b92d5e4171c447de8b63c405eb8d76b92e5b9aa9e37f4db3a38dba352"
+    },
+    {
+      "file": "tests/Feature/OrderDeliveryTest.php",
+      "passed": true,
+      "error": null,
+      "sha256": "ca8a70256de2d833648e8db51065e99f2b9f93e2e2a897c18053673ceb000b33"
+    },
+    {
+      "file": "tests/Feature/FulfillmentTest.php",
+      "passed": true,
+      "error": null,
+      "sha256": "8a3f20962aedb59721f6e5d0be6020a2fd6110f75df399b1f7d9ca40191627bf"
+    },
+    {
+      "file": "tools/delivery-db-check.php",
+      "passed": true,
+      "error": null,
+      "sha256": "89fe8d7b62c0db207f8c68892f597defc3f5db652928382132f49c5410ecc91c"
+    },
+    {
+      "file": "tools/fulfillment-parity-fixture.php",
+      "passed": true,
+      "error": null,
+      "sha256": "eb20444c0e8c9e6c7656758594638e54704c68af4e13bdc698a32fbe1f655aba"
+    },
+    {
+      "file": "database/migrations/2026_11_26_000013_add_delivery_payments_and_cancellation.php",
+      "passed": true,
+      "error": null,
+      "sha256": "741788590b53108f43ba3439b934c8d40eb515a17ee839a83037f14f9ebb4e02"
+    },
+    {
+      "file": "database/migrations/2026_11_26_000014_add_order_cancellation_ability.php",
+      "passed": true,
+      "error": null,
+      "sha256": "4d13bbc549b8e54718cb1b21d43c9f419e46dd3c364ab97ec5e807fbec0d5dc1"
+    },
+    {
+      "file": "database/migrations/2026_11_26_000015_remove_customer_order_cancellation.php",
+      "passed": true,
+      "error": null,
+      "sha256": "cabe4136fa448137de89a7ded1f45caada8962b86ccc68b5ba60cac942d0ff90"
+    },
+    {
+      "file": "public/admin/metrics.js",
+      "passed": true,
+      "error": null,
+      "sha256": "942034b0759e0030182b6f875a509631d1fc527e6838f0a28cdb8716d3b62581"
+    },
+    {
+      "file": "public/admin/operations.js",
+      "passed": true,
+      "error": null,
+      "sha256": "74ffa9b94e87b6ed25f4f5cc6d6322d3a2e0eb3265c84e0e2b382ab4034392b4"
+    },
+    {
+      "file": "public/customer/model.js",
+      "passed": true,
+      "error": null,
+      "sha256": "c1615d01d11fd1e738b919333f1302b99e662f82bdaf040059d2ea5eb43c4b26"
+    },
+    {
+      "file": "public/customer/orders.js",
+      "passed": true,
+      "error": null,
+      "sha256": "019933b759d9784df83dff40e59ac69244bb437c51936f4813ba99a04cad623b"
+    },
+    {
+      "file": "public/fulfillment/portal.js",
+      "passed": true,
+      "error": null,
+      "sha256": "d5fff2b697cfb771fdbe6d1acc5a58220fb1aeb6bc11c63e1eaa1a02cd9f1c84"
+    },
+    {
+      "file": "public/fulfillment/store.js",
+      "passed": true,
+      "error": null,
+      "sha256": "288c80cb458d93d4e973e153ed03b7bb292d4e987c62c148841e94b83fc36402"
+    },
+    {
+      "file": "public/vendor/analytics.js",
+      "passed": true,
+      "error": null,
+      "sha256": "a0c55db9d1ceacb9b80dab3726bbe32e093cffd577dffeb81ab51994f879e9d5"
+    },
+    {
+      "file": "public/vendor/ledger.js",
+      "passed": true,
+      "error": null,
+      "sha256": "c4828323456d0ccfaa4060269d861c832d1da1b042b21e4577257eef055a942d"
+    },
+    {
+      "file": "tools/delivery-browser-checks.mjs",
+      "passed": true,
+      "error": null,
+      "sha256": "768c95b399d9879c750a2528902ec0b9da64dd3ada368f057efabc7871d2daf1"
+    },
+    {
+      "file": "tools/frontend-parity-checks.mjs",
+      "passed": true,
+      "error": null,
+      "sha256": "085dbec1ff3aa4b97f8324260ab887f0ccd2688ec60280b6d0f4622a0604aff5"
+    }
+  ]
+}

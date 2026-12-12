@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "files": [
+    "app/Http/Controllers/Auth/CustomerPasswordController.php",
+    "app/Http/Controllers/Front/CatalogController.php",
+    "app/Http/Controllers/Front/MallMapController.php",
+    "app/Http/Controllers/Dashboard/StoreMapController.php",
+    "app/Models/Mall.php",
+    "app/Models/Store.php",
+    "app/Models/Concerns/TranslatesContent.php",
+    "app/Providers/AppServiceProvider.php",
+    "routes/auth.php",
+    "routes/catalog.php",
+    "routes/dashboard.php",
+    "config/mall-map.php",
+    "database/migrations/2026_11_28_000021_add_map_slot_to_stores.php",
+    "tests/Feature/CustomerPasswordTest.php",
+    "tests/Feature/FinalIntegrationTest.php",
+    "tests/Feature/StoreMapTest.php",
+    "tools/final-data-check.php",
+    "tools/final-route-check.php"
+  ],
+  "output": "{\"tool\":\"pint\",\"result\":\"passed\"}"
+}

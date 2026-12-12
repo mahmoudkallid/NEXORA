@@ -1,0 +1,3966 @@
+[
+  {
+    "path": "admin/admin.css",
+    "lines": 7,
+    "sha256": "34b1d1d00042785e42a0b54c50d7b85612cf37607858fd797e878fd8f749a612"
+  },
+  {
+    "path": "admin/index.html",
+    "lines": 6,
+    "sha256": "9ee091d12e835a22f44cd0baa21a575ae9b74102fb0690e5bb65856571c7feb2",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 4
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../vendor/vendor.css",
+        "line": 4
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "admin.css",
+        "line": 4
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "panda-login.css",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "registry.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/ledger.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "metrics.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "panda-login.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "shell.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "operations.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "reports.js",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 6
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "admin/metrics.js",
+    "lines": 54,
+    "sha256": "ef49ee525f3173d9452019d1a94f3fe3cf846a1443c60dc045aefdad13c869c8",
+    "functions": [
+      "snapshot",
+      "matches",
+      "finance",
+      "contractState",
+      "events",
+      "csvCell"
+    ],
+    "globals": [
+      "AdminMetrics"
+    ]
+  },
+  {
+    "path": "admin/operations.js",
+    "lines": 52,
+    "sha256": "5ed2b92a674034f022e23a48f1b4386b66e668aa364bef91041e0753278332e7",
+    "functions": [
+      "pair",
+      "row",
+      "contractForm",
+      "saveContract"
+    ],
+    "form_fields": [
+      "${key}"
+    ]
+  },
+  {
+    "path": "admin/panda-login.css",
+    "lines": 269,
+    "sha256": "5be8b33d8b7a8d8abe6eee617665f1920335ab34f2d9b8e054f7089be25f3997"
+  },
+  {
+    "path": "admin/panda-login.js",
+    "lines": 84,
+    "sha256": "09c99ebc8e9fb6310baf6e8b22e8f668e5df5bb2e70de69a166ba0746382b001",
+    "functions": [
+      "mountPandaLogin"
+    ],
+    "globals": [
+      "mountPandaLogin",
+      "unmountPandaLogin"
+    ],
+    "events": [
+      "focus",
+      "click"
+    ]
+  },
+  {
+    "path": "admin/registry.js",
+    "lines": 78,
+    "sha256": "e65a4c289577d87ee51caeef1e6c52cac4baface3afcd3a933039fd2fd98b099",
+    "functions": [
+      "validate",
+      "load",
+      "save",
+      "effective",
+      "identity",
+      "directory"
+    ],
+    "globals": [
+      "MallAdminData",
+      "addEventListener"
+    ],
+    "storage_literals": [
+      "nexora.phase6.mall.v1",
+      "nexora.phase6.admin-session",
+      "nexora.phase5.store."
+    ],
+    "events": [
+      "storage"
+    ]
+  },
+  {
+    "path": "admin/reports.js",
+    "lines": 60,
+    "sha256": "0104a5e44508ce57830437ed84fd71662bfb80bd21643a94489f98044b1cc806",
+    "functions": [
+      "kpi",
+      "ranks",
+      "trend",
+      "showTip",
+      "dateFields",
+      "eventRow"
+    ],
+    "events": [
+      "pointerover",
+      "focusin",
+      "click"
+    ]
+  },
+  {
+    "path": "admin/shell.js",
+    "lines": 104,
+    "sha256": "dd3bb0dab9279b1233f4cde76339d89c6c401b4a69718ea6fd39fcb312594b82",
+    "functions": [
+      "notify",
+      "error",
+      "modal",
+      "commit",
+      "filters",
+      "entry",
+      "render",
+      "tick",
+      "topAction"
+    ],
+    "storage_literals": [
+      "nexora.phase4.orders"
+    ],
+    "form_fields": [
+      "${key}",
+      "username",
+      "password"
+    ],
+    "events": [
+      "click",
+      "submit",
+      "hashchange",
+      "storage",
+      "vendor:refresh",
+      "DOMContentLoaded",
+      "keydown"
+    ]
+  },
+  {
+    "path": "assets/mall-map/index.html",
+    "lines": 2320,
+    "sha256": "6fcc204f55426abe4b215d1cf2df503e3ffb06a108b78cec435f222c1a498d14",
+    "functions": [
+      "initMallScene",
+      "buildGroundFloorArchitecture",
+      "buildIndoorPalmPlanter",
+      "buildFirstFloorArchitecture",
+      "buildDualAnimatedEscalators",
+      "buildAllFiveShops",
+      "buildShopSpecific3DProps",
+      "drawWayfindingPathToShop",
+      "create2DHotspotsAndDirectory",
+      "update2DHotspotsProjection",
+      "handleShopHover",
+      "selectAndFlyToShop",
+      "openStoreDrawer",
+      "setFloorView",
+      "resetCameraToOverview",
+      "applyMallTheme",
+      "bindInteractions",
+      "showToast",
+      "animateMall"
+    ],
+    "globals": [
+      "NexoraAlHamraMall"
+    ],
+    "form_fields": [
+      "viewport"
+    ],
+    "events": [
+      "mouseenter",
+      "mouseleave",
+      "click",
+      "pointermove",
+      "pointerdown",
+      "pointerup",
+      "resize",
+      "load"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.gstatic.com",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap",
+        "line": 11
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdn.tailwindcss.com",
+        "line": 14
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+        "line": 30
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js",
+        "line": 31
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js",
+        "line": 32
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#visit-store",
+        "line": 466
+      }
+    ],
+    "inline_script_count": 2
+  },
+  {
+    "path": "assets/nexora-3d.html",
+    "lines": 2312,
+    "sha256": "51e38eec7680ba33dbfbf0c7b9669e4de17e97dd2aeadd9c6115a5b53c85705c",
+    "functions": [
+      "updateCameraFromSpherical",
+      "createMallFacadeTexture",
+      "buildRegionalMap",
+      "updateRegionalRoute3D",
+      "buildInteriorMallScene",
+      "updateInteriorFloorVisibility",
+      "drawInteriorWayfindingPath",
+      "createFloatingDOMElements",
+      "rebuildInteriorZonePins",
+      "project3DLabels",
+      "getFilteredMalls",
+      "renderMallsSidebar",
+      "renderSelectedMallDetails",
+      "selectMall",
+      "selectInteriorZone",
+      "switchViewMode",
+      "applyThemeVisuals",
+      "animate"
+    ],
+    "form_fields": [
+      "viewport"
+    ],
+    "events": [
+      "click",
+      "dblclick",
+      "pointerdown",
+      "pointermove",
+      "pointerup",
+      "contextmenu",
+      "wheel",
+      "change",
+      "input",
+      "resize",
+      "load"
+    ],
+    "references": [
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdn.tailwindcss.com/3.4.17",
+        "line": 7
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+        "line": 8
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.gstatic.com",
+        "line": 11
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700&display=swap",
+        "line": 12
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://govisitsyria.com/%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%AF%D9%84%D8%A8/",
+        "line": 504
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://govisitsyria.com/%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%AF%D9%84%D8%A8/",
+        "line": 578
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://focusaleppo.com/2025/02/17/%D9%85%D9%88%D9%84%D8%A7%D8%AA-%D8%A5%D8%AF%D9%84%D8%A8/",
+        "line": 590
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://snacksyrian.com/%D9%85%D9%88%D9%84-%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7-%D9%81%D9%8A-%D8%A5%D8%AF%D9%84%D8%A8-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A7%D9%84%D8%A2%D8%AC/",
+        "line": 594
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://en.wikipedia.org/wiki/Al-Dana,_Syria",
+        "line": 604
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://en.wikipedia.org/wiki/Sarmada",
+        "line": 605
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://en.wikipedia.org/wiki/Bab_al-Hawa_Border_Crossing",
+        "line": 606
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://en.wikipedia.org/wiki/Hizano",
+        "line": 607
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://en.wikipedia.org/wiki/Maarrat_Misrin",
+        "line": 608
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://latitude.to/map/sy/syria/cities/idlib",
+        "line": 609
+      }
+    ],
+    "inline_script_count": 1
+  },
+  {
+    "path": "contact-experience/index.html",
+    "lines": 2706,
+    "sha256": "76cd56173725b306beb181e9250e612db98f5025ed0b9507c37d90f22f546e1f",
+    "functions": [
+      "predictVisitorFlow",
+      "initThreeWorld",
+      "setupLighting",
+      "toggleDayNightMode",
+      "buildStudioEnvironment",
+      "buildDeskStructure",
+      "createStationContainer",
+      "registerInteractiveMeshes",
+      "buildStation1Projects",
+      "buildStation2Skills",
+      "buildStation3Experience",
+      "buildStation4About",
+      "buildStation5Contact",
+      "create2DHotspots",
+      "update2DHotspots",
+      "setHoveredStation",
+      "focusOnStation",
+      "resetToOverview",
+      "renderStationDrawer",
+      "openCustomizerModal",
+      "closeCustomizerModal",
+      "showToast",
+      "initEvents",
+      "animate"
+    ],
+    "form_fields": [
+      "viewport"
+    ],
+    "events": [
+      "mouseenter",
+      "mouseleave",
+      "click",
+      "submit",
+      "pointermove",
+      "pointerdown",
+      "pointerup",
+      "resize",
+      "load"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.gstatic.com",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap",
+        "line": 11
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdn.tailwindcss.com",
+        "line": 14
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+        "line": 40
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js",
+        "line": 41
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js",
+        "line": 42
+      }
+    ],
+    "inline_script_count": 2
+  },
+  {
+    "path": "customer/account.html",
+    "lines": 7,
+    "sha256": "e8a5c145dab5e0f4c22090884b245ba9dd1beb40cbb2a119ec0c71e60e7b2d25",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 2
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "customer.css",
+        "line": 2
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "model.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "view.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "account.js",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "cart.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "orders.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "account.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html#stores",
+        "line": 7
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "customer/account.js",
+    "lines": 34,
+    "sha256": "e53e7c7f49568cd4522828e1995232f52c2088be3a4f9737ee078cd22c6c76f8",
+    "functions": [
+      "favorites",
+      "account"
+    ],
+    "events": [
+      "submit",
+      "click",
+      "storage"
+    ]
+  },
+  {
+    "path": "customer/auth-bridge.js",
+    "lines": 86,
+    "sha256": "15f83c85fc15333053b6cd36ecd113c65f29d0d34db60bb0b6524091aa951462",
+    "globals": [
+      "onAuthFlip"
+    ],
+    "events": [
+      "click",
+      "submit"
+    ]
+  },
+  {
+    "path": "customer/auth-template.css",
+    "lines": 450,
+    "sha256": "b41fe84f29b78ecf4271a104660094072151ae6c7fbf91fe20061e31d5a5dcc9"
+  },
+  {
+    "path": "customer/auth-template.js",
+    "lines": 22,
+    "sha256": "e469579e85aa359d4670c5dfe9d1e2b8e21e050e1ac3dcb313159f27db187165",
+    "functions": [
+      "flipCard",
+      "togglePassword"
+    ],
+    "globals": [
+      "onAuthFlip"
+    ]
+  },
+  {
+    "path": "customer/auth.html",
+    "lines": 56,
+    "sha256": "53b5cf2b55a1f34faa8940b8baa79d53b31ad12ce4249eb26ecf67beeb683a3f",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 8
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "auth-template.css",
+        "line": 9
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "model.js",
+        "line": 10
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "auth-template.js",
+        "line": 11
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "auth-bridge.js",
+        "line": 12
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 15
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html",
+        "line": 16
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#",
+        "line": 30
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "customer/cart.html",
+    "lines": 7,
+    "sha256": "7d2f03997cd46a3296ff7c563a6e4e44d97a38ba8434d307f06d42992dd6d59e",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 2
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "customer.css",
+        "line": 2
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "model.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "view.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "shop.js",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "cart.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "orders.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "account.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html#stores",
+        "line": 7
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "customer/checkout.html",
+    "lines": 7,
+    "sha256": "885bc7f36761ae9697b594f43702e2d32233b1757433d3b65851e3c0707fc4fb",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 2
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "customer.css",
+        "line": 2
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "model.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "view.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "shop.js",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "cart.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "orders.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "account.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html#stores",
+        "line": 7
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "customer/customer.css",
+    "lines": 13,
+    "sha256": "8d9ccecc1799477962fd6842a1e498382f34b926b294f9a9143d6c17f4c86b3c"
+  },
+  {
+    "path": "customer/home-count.js",
+    "lines": 6,
+    "sha256": "bce34f13baba1a10ebf02353996592c8fa7314cc0cf8da0738c7a6d69742588d",
+    "functions": [
+      "sync"
+    ],
+    "events": [
+      "pageshow",
+      "nx:state"
+    ]
+  },
+  {
+    "path": "customer/model.js",
+    "lines": 88,
+    "sha256": "5dac45aa371901a3b2748e122844c040fb1994eaeedaa72678d227c5279edbda",
+    "functions": [
+      "saved",
+      "save",
+      "list",
+      "accountRestriction",
+      "requireActiveAccount",
+      "putProfile",
+      "snapshot",
+      "totals",
+      "historyForCustomer",
+      "placeOrder",
+      "commit"
+    ],
+    "storage_literals": [
+      "nexora.phase4.",
+      "nexora.phase8.owner.v1"
+    ],
+    "form_fields": [
+      "AccountRestriction"
+    ]
+  },
+  {
+    "path": "customer/orders.html",
+    "lines": 7,
+    "sha256": "560a2fe4a7750981a02c35c4a87e2f465778b6a130c7470e82ec10679d9b4db8",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 2
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "customer.css",
+        "line": 2
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "model.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "view.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "orders.js",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "cart.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "orders.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "account.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html#stores",
+        "line": 7
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "customer/orders.js",
+    "lines": 25,
+    "sha256": "73bd3ea02901d5ad24542726d963ae8ff2043f9da897f49daed18255a2f48acc",
+    "functions": [
+      "orderInfo",
+      "renderOrders"
+    ],
+    "events": [
+      "storage"
+    ]
+  },
+  {
+    "path": "customer/shop.js",
+    "lines": 63,
+    "sha256": "b03605631d246a3cf354e2b2a93cbd53d9be54fb8554e3eaca51e723c0d9f605",
+    "functions": [
+      "cartPage",
+      "checkout",
+      "validate",
+      "tick",
+      "renderShop"
+    ],
+    "form_fields": [
+      "method"
+    ],
+    "events": [
+      "input",
+      "submit",
+      "click",
+      "nx:state"
+    ]
+  },
+  {
+    "path": "customer/success.html",
+    "lines": 7,
+    "sha256": "6de3e5b11c361a8ccc934fc2fe1e6836f36f51851a159a58347b404d8bf379e5",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 2
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "customer.css",
+        "line": 2
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "model.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "view.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "orders.js",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "cart.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "orders.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "account.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html#stores",
+        "line": 7
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "customer/tracking.html",
+    "lines": 7,
+    "sha256": "d19c3d5304342a6a750c89f9c4e69e04091b2cb80a9473ed4e0cf4d815dffe70",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 2
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "customer.css",
+        "line": 2
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 4
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "model.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "view.js",
+        "line": 5
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "orders.js",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 5
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "cart.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "orders.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "account.html",
+        "line": 6
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../mall/index.html#stores",
+        "line": 7
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "customer/view.js",
+    "lines": 26,
+    "sha256": "01564e1e3d053db6fb771f6d923a747892cf8e2e7ae1391c0f708e8166d96f34",
+    "functions": [
+      "icon",
+      "message",
+      "empty",
+      "groupsView",
+      "summary",
+      "field",
+      "updateCount",
+      "fail"
+    ],
+    "form_fields": [
+      "${key}"
+    ],
+    "events": [
+      "nx:state",
+      "pageshow"
+    ]
+  },
+  {
+    "path": "docs/phase3-state-tests.cjs",
+    "lines": 29,
+    "sha256": "d4e23ac2c0d22fc9d11a8af86a0c59807cd4f6d37a471e567463c1b4d74fb696",
+    "functions": [
+      "setup"
+    ],
+    "storage_literals": [
+      "nexora.phase3.cart.v1",
+      "nexora.phase3.favorites.v1"
+    ]
+  },
+  {
+    "path": "docs/phase4-browser.py",
+    "lines": 63,
+    "sha256": "d897afc692a34cb6f860498522912350e5012e610bb723086063e5ea94551b10",
+    "storage_literals": [
+      "nexora.phase4.orders"
+    ]
+  },
+  {
+    "path": "docs/phase4-orders.test.cjs",
+    "lines": 35,
+    "sha256": "c08ca852f346e7ff04d3df7bf64adad9384847c86713e5e2949945d703b92c0f",
+    "functions": [
+      "browser"
+    ],
+    "storage_literals": [
+      "nexora.phase3.cart.v1"
+    ]
+  },
+  {
+    "path": "docs/phase5-browser.py",
+    "lines": 109,
+    "sha256": "d7383b36daa0cab3dcc59422fa69444ee8b14e56e7dfde530b697444b7343dba",
+    "storage_literals": [
+      "nexora.phase4.orders"
+    ]
+  },
+  {
+    "path": "docs/phase5.test.cjs",
+    "lines": 45,
+    "sha256": "46a505024a92a2d3cbf41bab1b2c3ab71980dccb07298ac642eab3458e5caa32",
+    "functions": [
+      "storage",
+      "fixture",
+      "buy"
+    ],
+    "storage_literals": [
+      "nexora.phase4.orders",
+      "nexora.phase4.session"
+    ],
+    "form_fields": [
+      "تجربة",
+      "قديم",
+      "متجر"
+    ]
+  },
+  {
+    "path": "docs/phase6-browser.py",
+    "lines": 97,
+    "sha256": "bc8bfd4fcee89ea8642bf341e203a7429d15701cbceb4cb823a362e7db6d5eb0",
+    "storage_literals": [
+      "nexora.phase4.orders"
+    ],
+    "form_fields": [
+      "{k}",
+      "بوابة إدارة المول",
+      "العودة للرئيسية",
+      "زبون تجريبي"
+    ]
+  },
+  {
+    "path": "docs/phase6.test.cjs",
+    "lines": 41,
+    "sha256": "ec8c725e61047505459b177dc05921e84cd750f2901d0d334d2a812a403c92c4",
+    "functions": [
+      "storage",
+      "start"
+    ],
+    "storage_literals": [
+      "nexora.phase4.orders"
+    ],
+    "form_fields": [
+      "مول",
+      "قديم"
+    ]
+  },
+  {
+    "path": "docs/phase7-browser.py",
+    "lines": 96,
+    "sha256": "6b4da91a90d36326cf632c06eb26525c6726fbc58af754baee3b1a84bb80968c",
+    "storage_literals": [
+      "nexora.phase4.orders"
+    ]
+  },
+  {
+    "path": "docs/phase7-view-checks.py",
+    "lines": 25,
+    "sha256": "74170f75390aaa42b50db8df6bd919a7cbb882892b20df7c78880170a75ad7b0"
+  },
+  {
+    "path": "docs/phase7.test.cjs",
+    "lines": 63,
+    "sha256": "5ef80c3322a85f76751cee0dd940e195109ff44ac83556c052617dddf5abeabc",
+    "functions": [
+      "demo",
+      "cameraEnv"
+    ],
+    "form_fields": [
+      "موظف",
+      "NotAllowedError"
+    ]
+  },
+  {
+    "path": "docs/phase8-browser.py",
+    "lines": 92,
+    "sha256": "59a1e8d2525380d1f423a7a62b66ad316f3eedf5e0fcd88db2b75e00e345d215",
+    "storage_literals": [
+      "nexora.phase4.session",
+      "nexora.phase4.orders"
+    ]
+  },
+  {
+    "path": "docs/phase8.test.cjs",
+    "lines": 44,
+    "sha256": "2a1c60be1fc65ea616fbde3d1e9f101a31b90ce007c92633c39b36a850eddf36",
+    "functions": [
+      "demo"
+    ],
+    "storage_literals": [
+      "nexora.phase4.orders",
+      "nexora.phase4.profiles"
+    ]
+  },
+  {
+    "path": "docs/verify-original-files.py",
+    "lines": 44,
+    "sha256": "3a2e7a6aeb80d7ded304680d6ed21c9c816bf14420ead0a85f0ca6719cc926a0"
+  },
+  {
+    "path": "docs/verify-phase3-preservation.py",
+    "lines": 28,
+    "sha256": "408a3f19c13b478284e9e1fb2b606e1af736fa1b1375c22f532e1dadd0950194"
+  },
+  {
+    "path": "fulfillment/camera.js",
+    "lines": 37,
+    "sha256": "bff02c7c119128cf5deef40e25a5bb7245aa81c9a344aa319f1d5aab2e29842d",
+    "functions": [
+      "stop",
+      "start",
+      "frame"
+    ],
+    "globals": [
+      "ScannerCamera"
+    ],
+    "events": [
+      "pagehide",
+      "visibilitychange"
+    ]
+  },
+  {
+    "path": "fulfillment/index.html",
+    "lines": 1,
+    "sha256": "ae8f82f5986f4fccb18cc6ffba244b9e1123925b6a9333f2cef941c698ef3a34",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 1
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "portal.css",
+        "line": 1
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "login-template.css",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/ledger.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "store.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "camera.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "portal.js",
+        "line": 1
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 1
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "fulfillment/login-template.css",
+    "lines": 158,
+    "sha256": "7e74cae96b371ba1a2d753eab8a8d0dbc8bf1fd4a8642294494b410c0f00782a"
+  },
+  {
+    "path": "fulfillment/portal.css",
+    "lines": 9,
+    "sha256": "6e13d94c23f906e678586d1eb4cd9313d0a31c463fead95174c674a21b15d0ab"
+  },
+  {
+    "path": "fulfillment/portal.js",
+    "lines": 196,
+    "sha256": "2ff1b0ece3c8bde49af3ecafe79d16d5583f12f0b716f73044cc7a36b24d678d",
+    "functions": [
+      "toast",
+      "artwork",
+      "login",
+      "shell",
+      "timeline",
+      "home",
+      "record",
+      "orders",
+      "picker",
+      "action",
+      "scanner",
+      "progress",
+      "assembly",
+      "handoff",
+      "events",
+      "render",
+      "operate"
+    ],
+    "form_fields": [
+      "officer",
+      "credential",
+      "q",
+      "date",
+      "raw"
+    ],
+    "events": [
+      "submit",
+      "change",
+      "click",
+      "close",
+      "hashchange",
+      "storage"
+    ]
+  },
+  {
+    "path": "fulfillment/store.js",
+    "lines": 80,
+    "sha256": "0af14d3b2cfd86694829700caff83554afea53ddc7cf7f036b842e5584d97d7e",
+    "functions": [
+      "problem",
+      "state",
+      "parseScan",
+      "change",
+      "commit"
+    ],
+    "globals": [
+      "Fulfillment"
+    ],
+    "storage_literals": [
+      "nexora.phase4.orders",
+      "nexora.phase7.officer",
+      "nexora.phase4.checkout"
+    ]
+  },
+  {
+    "path": "how-it-works.js",
+    "lines": 36,
+    "sha256": "69474670346ad8762f8d09a4831a611ed91e2dd0455eca3d49a437a06c0aa4a3",
+    "events": [
+      "pointermove",
+      "pointerleave"
+    ]
+  },
+  {
+    "path": "index.html",
+    "lines": 1021,
+    "sha256": "9eb9ba2d50536c4937c9cfda0c325665ac6a61aa7437bd2179b8af987b2a76c2",
+    "functions": [
+      "openMallMap",
+      "closeMallMap"
+    ],
+    "form_fields": [
+      "viewport",
+      "theme-color",
+      "Home Style",
+      "Tech Zone",
+      "Luxe Fashion",
+      "Beauty House"
+    ],
+    "events": [
+      "pointermove",
+      "pointerleave",
+      "click",
+      "keydown"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com",
+        "line": 8
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.gstatic.com",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "styles.css",
+        "line": 11
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "nexora-polish.css",
+        "line": 83
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#",
+        "line": 221
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#home",
+        "line": 228
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#malls",
+        "line": 229
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#categories",
+        "line": 230
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#offers",
+        "line": 231
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#map",
+        "line": 232
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#about",
+        "line": 233
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#contact",
+        "line": 234
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "vendor/index.html",
+        "line": 239
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/weather-cloud-template.png",
+        "line": 264
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/weather-cloud-template.png",
+        "line": 265
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/weather-cloud-template.png",
+        "line": 266
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/weather-cloud-template.png",
+        "line": 267
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#categories",
+        "line": 334
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#malls",
+        "line": 335
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/mall-hero.jpg",
+        "line": 340
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#malls",
+        "line": 359
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#products",
+        "line": 393
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/category-fashion.jpg",
+        "line": 404
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#products",
+        "line": 409
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/category-electronics.jpg",
+        "line": 420
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#products",
+        "line": 425
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/category-beauty.jpg",
+        "line": 436
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#products",
+        "line": 441
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/category-home.jpg",
+        "line": 452
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#products",
+        "line": 457
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/category-kids.jpg",
+        "line": 468
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#products",
+        "line": 473
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/category-food.jpg",
+        "line": 484
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#contact",
+        "line": 500
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "mall/index.html",
+        "line": 514
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#featured-stores",
+        "line": 515
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/mall-discovery-feature.jpg",
+        "line": 519
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/store-home.jpg",
+        "line": 559
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/store-tech.jpg",
+        "line": 572
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/store-fashion.jpg",
+        "line": 585
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/store-beauty.jpg",
+        "line": 598
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/how-to-shop-nexora-art.jpg",
+        "line": 623
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "assets/about-nexora-mall-art.jpg",
+        "line": 839
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#categories",
+        "line": 898
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#home",
+        "line": 909
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "owner/index.html",
+        "line": 912
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#home",
+        "line": 916
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#malls",
+        "line": 916
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#categories",
+        "line": 916
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#offers",
+        "line": 916
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#about",
+        "line": 920
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#how-it-works",
+        "line": 920
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "contact-experience/index.html",
+        "line": 920
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#contact",
+        "line": 920
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "admin/index.html",
+        "line": 920
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "fulfillment/index.html",
+        "line": 920
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#home",
+        "line": 930
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#categories",
+        "line": 935
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "script.js",
+        "line": 941
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall-showcase-animation.js",
+        "line": 942
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "how-it-works.js",
+        "line": 943
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall-statistics.js",
+        "line": 944
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://unpkg.co/gsap@3/dist/gsap.min.js",
+        "line": 945
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/MorphSVGPlugin3.min.js",
+        "line": 946
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "navbar-animation.js",
+        "line": 947
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "language-switch-animation.js",
+        "line": 948
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "venom-button.js",
+        "line": 949
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "nexora-cart-animation.js",
+        "line": 950
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "thunder-text-animation.js",
+        "line": 951
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall/mall-data.js",
+        "line": 1014
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "admin/registry.js",
+        "line": 1015
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "store-experience/data/catalog.js",
+        "line": 1016
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "vendor/adapter.js",
+        "line": 1017
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "store-experience/js/state.js",
+        "line": 1018
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "customer/home-count.js",
+        "line": 1019
+      }
+    ],
+    "inline_script_count": 2
+  },
+  {
+    "path": "language-switch-animation.js",
+    "lines": 34,
+    "sha256": "397f1c0dfae38316163fdadcd1018a577b172c3c37e76e119a4168daaf355439",
+    "events": [
+      "click"
+    ]
+  },
+  {
+    "path": "mall/glowing-store-cards.css",
+    "lines": 238,
+    "sha256": "d7a6849276abf20b46687b4aeb4d9d37939635161f12d7de187b64bd9246aba7"
+  },
+  {
+    "path": "mall/glowing-template/index.html",
+    "lines": 25,
+    "sha256": "345f95f78b677435a7d3c1da7487017d2e2a99c4ae3d16f9eadb0f66b84a2662",
+    "form_fields": [
+      "viewport"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "style.css",
+        "line": 8
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "logo.png",
+        "line": 14
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "bottle.png",
+        "line": 16
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#",
+        "line": 20
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "mall/glowing-template/style.css",
+    "lines": 139,
+    "sha256": "75d68c9ae34f29d692723f6524c89f12f12c3cd79586490fd0935b4f6c4cd3cb"
+  },
+  {
+    "path": "mall/index.html",
+    "lines": 173,
+    "sha256": "c8ea1cd43aecc3ae88503c2c1c2000228fb144db575a69606ea4d963074c32cf",
+    "form_fields": [
+      "viewport",
+      "theme-color",
+      "description",
+      "q",
+      "sort",
+      "category",
+      "floor",
+      "status",
+      "offers"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.gstatic.com",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap",
+        "line": 11
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "mall.css",
+        "line": 12
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "mall-effects.css",
+        "line": 13
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "mall-polish.css",
+        "line": 14
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "glowing-store-cards.css",
+        "line": 15
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "offers-original-parallax.css",
+        "line": 16
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall-data.js",
+        "line": 17
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 18
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js",
+        "line": 19
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall.js",
+        "line": 20
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall-effects.js",
+        "line": 21
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall-polish.js",
+        "line": 22
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "offers-original-parallax.js",
+        "line": 23
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/mall-bridge.js",
+        "line": 25
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#nx-mall-main",
+        "line": 29
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 49
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#overview",
+        "line": 55
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#stores",
+        "line": 56
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#mall-map",
+        "line": 57
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#offers",
+        "line": 58
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#visit",
+        "line": 59
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 62
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-home",
+        "line": 62
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 70
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html#malls",
+        "line": 70
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-pin",
+        "line": 74
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#stores",
+        "line": 78
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-arrow",
+        "line": 78
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#mall-map",
+        "line": 79
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-map",
+        "line": 79
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-spark",
+        "line": 81
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "../assets/mall_alhamra.png",
+        "line": 86
+      },
+      {
+        "tag": "textpath",
+        "attribute": "href",
+        "value": "#nx-mall-seal-path",
+        "line": 93
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#mall-map",
+        "line": 95
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-map",
+        "line": 95
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-arrow",
+        "line": 95
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#mall-map",
+        "line": 103
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-arrow",
+        "line": 103
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-spark",
+        "line": 120
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-search",
+        "line": 122
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-search",
+        "line": 124
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-tag",
+        "line": 131
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-search",
+        "line": 137
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-arrow",
+        "line": 137
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-map",
+        "line": 144
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../assets/mall-map/index.html",
+        "line": 144
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-external",
+        "line": 144
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "../assets/mall-discovery-feature.jpg",
+        "line": 149
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-map",
+        "line": 150
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../assets/mall-map/index.html",
+        "line": 150
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-external",
+        "line": 150
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-arrow",
+        "line": 160
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "../assets/mall-discovery-feature.jpg",
+        "line": 166
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-pin",
+        "line": 166
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-layers",
+        "line": 166
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#stores",
+        "line": 166
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-arrow",
+        "line": 166
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 169
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 169
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#stores",
+        "line": 169
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#mall-map",
+        "line": 169
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../contact-experience/index.html ",
+        "line": 169
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#overview",
+        "line": 169
+      },
+      {
+        "tag": "use",
+        "attribute": "href",
+        "value": "#nx-icon-close",
+        "line": 170
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "mall/mall-data.js",
+    "lines": 91,
+    "sha256": "23bc8d9302717b7383a2f398f16218f4ecd8a4030723105dd28f0fc4bf6e91b5",
+    "globals": [
+      "NexoraMallData"
+    ]
+  },
+  {
+    "path": "mall/mall-effects.css",
+    "lines": 403,
+    "sha256": "224a76143dbc90cab7322f48e49eedc5d3de119a6a90b0683abd96aa397ba1c9"
+  },
+  {
+    "path": "mall/mall-effects.js",
+    "lines": 352,
+    "sha256": "955f783e5777ec96105a922402bb0f5026a034dbf28f0de51f0a951fa0006d94",
+    "functions": [
+      "animate",
+      "appear",
+      "playIntro",
+      "captureCards",
+      "clearPointer",
+      "sizeAtmosphere",
+      "drawAtmosphere",
+      "syncAtmosphere",
+      "updateScroll",
+      "queueScroll",
+      "setMotion"
+    ],
+    "events": [
+      "finish",
+      "cancel",
+      "popstate",
+      "pointermove",
+      "pointerleave",
+      "blur",
+      "change",
+      "click",
+      "resize",
+      "scroll",
+      "visibilitychange",
+      "pagehide",
+      "pageshow"
+    ]
+  },
+  {
+    "path": "mall/mall-polish.css",
+    "lines": 211,
+    "sha256": "ef16d525afce88f4249a39d53bd748b3dee8ecfdb35f5657693ba432c2cc4182"
+  },
+  {
+    "path": "mall/mall-polish.js",
+    "lines": 121,
+    "sha256": "f3da64e4d6bfa27eeb078a36ee9d8255c8d98ca4361e07f518de67d6f485506c",
+    "functions": [
+      "finish",
+      "tick"
+    ],
+    "events": [
+      "error",
+      "click",
+      "resize",
+      "pagehide"
+    ]
+  },
+  {
+    "path": "mall/mall.css",
+    "lines": 481,
+    "sha256": "1a7e39055041b88c1e35db5d60c025c9b06595b349f48451c2c2fbc8feff25fa"
+  },
+  {
+    "path": "mall/mall.js",
+    "lines": 386,
+    "sha256": "a5b4b9a7442d1331ebcc2fe1acfa78bd7d8e9e9e8760d8fb41b1ca4e8ff793e0",
+    "functions": [
+      "closeMenu",
+      "closeDialog",
+      "showMapUnavailable",
+      "requestMap",
+      "setMapMessage",
+      "checkMap",
+      "startMapCheck",
+      "selectShopOnMap",
+      "getState",
+      "syncUrl",
+      "loadUrl",
+      "renderStores",
+      "resetFilters",
+      "openStore"
+    ],
+    "events": [
+      "click",
+      "keydown",
+      "change",
+      "close",
+      "error",
+      "load",
+      "pagehide",
+      "pageshow",
+      "submit",
+      "input",
+      "reset",
+      "popstate"
+    ]
+  },
+  {
+    "path": "mall/offers-original-parallax.css",
+    "lines": 281,
+    "sha256": "66632839deb8ee1ad6c091015ccd07f9ace2a8cc1548181b4a3fd8e8d0888c30"
+  },
+  {
+    "path": "mall/offers-original-parallax.js",
+    "lines": 43,
+    "sha256": "fe24e2c27d9867ad757c4b05b7d360f20feba820d3626433cc01bda56a0193ca",
+    "events": [
+      "pointermove",
+      "pointerleave",
+      "blur",
+      "click"
+    ]
+  },
+  {
+    "path": "mall/parallax-template-original/index.html",
+    "lines": 44,
+    "sha256": "a575c76e8ce3845e612b9bc5566047f19b4671b387f3006f23b2c4d261c701df",
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "./style.css",
+        "line": 7
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://codepen.io/krautgti",
+        "line": 21
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "https://assets.codepen.io/7773162/green.png",
+        "line": 23
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "https://codepen.io/krautgti",
+        "line": 27
+      },
+      {
+        "tag": "img",
+        "attribute": "src",
+        "value": "https://assets.codepen.io/7773162/blue.png",
+        "line": 29
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js",
+        "line": 31
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "./script.js",
+        "line": 40
+      }
+    ],
+    "inline_script_count": 1
+  },
+  {
+    "path": "mall/parallax-template-original/script.js",
+    "lines": 8,
+    "sha256": "54fb101dacae85b489cbe57075d81d20626473ef96903fa9768551f88e0c97b8",
+    "events": [
+      "DOMContentLoaded",
+      "click"
+    ]
+  },
+  {
+    "path": "mall/parallax-template-original/style.css",
+    "lines": 231,
+    "sha256": "f40ad22ba15d3cf51c5d88a5aade004488bf15929c70621667af078891d33a0c"
+  },
+  {
+    "path": "mall/product.html",
+    "lines": 29,
+    "sha256": "d9bbeab125716ce45f6c4483b241470737129c99f29d24c56ffc3bdaea0f41ca",
+    "form_fields": [
+      "viewport",
+      "theme-color",
+      "description"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/css/experience.css",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/css/experience-v2.css",
+        "line": 11
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall-data.js",
+        "line": 12
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 13
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 14
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 15
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 16
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/ui.js",
+        "line": 17
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/product.js",
+        "line": 18
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/motion.js",
+        "line": 19
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/experience-v2.js",
+        "line": 20
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#nxp-main",
+        "line": 23
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "index.html",
+        "line": 26
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "mall/store.html",
+    "lines": 29,
+    "sha256": "488177a7b1e574c8270a4b3fde2ebf7683fbfcef226223e2cbe9701bbbecea9a",
+    "form_fields": [
+      "viewport",
+      "theme-color",
+      "description"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/css/experience.css",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/css/experience-v2.css",
+        "line": 11
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "mall-data.js",
+        "line": 12
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 13
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 14
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/adapter.js",
+        "line": 15
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/state.js",
+        "line": 16
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/ui.js",
+        "line": 17
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/store.js",
+        "line": 18
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/motion.js",
+        "line": 19
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/js/experience-v2.js",
+        "line": 20
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#nxp-main",
+        "line": 23
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "index.html",
+        "line": 26
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "mall-showcase-animation.js",
+    "lines": 52,
+    "sha256": "0144a33e680e5fa2d7e111413e09e0ea58ecd9d885e3b283badbd15e75e95746",
+    "events": [
+      "click",
+      "scroll",
+      "resize"
+    ]
+  },
+  {
+    "path": "mall-statistics.js",
+    "lines": 46,
+    "sha256": "630bb9ce15f6c7e409a97d47e51fd59ebc68f3b04e5521471ed3034578af330b"
+  },
+  {
+    "path": "navbar-animation.js",
+    "lines": 106,
+    "sha256": "d12c020164e47ca968210913e9591224713d91147d670ea079a124c358d9ebbb",
+    "functions": [
+      "createSVG"
+    ],
+    "events": [
+      "click",
+      "resize"
+    ]
+  },
+  {
+    "path": "nexora-cart-animation.js",
+    "lines": 64,
+    "sha256": "a6d421412b92df5d3157c1bdd4efedc7a946cdedc55f4d4f60b2825ef180ced8",
+    "events": [
+      "pointerdown",
+      "click"
+    ]
+  },
+  {
+    "path": "nexora-polish.css",
+    "lines": 54,
+    "sha256": "f44d7c3a658b1b6c2ba921865f0ac92b9cbb32e2eaa872ba1577c414f8a4f13f"
+  },
+  {
+    "path": "owner/analytics.js",
+    "lines": 29,
+    "sha256": "a54a82684f7cf2a9d403aca79a34813a7142921ff103b6ecc71dcc6cf955c714",
+    "functions": [
+      "period",
+      "report",
+      "csv"
+    ],
+    "globals": [
+      "OwnerAnalytics"
+    ]
+  },
+  {
+    "path": "owner/app.js",
+    "lines": 152,
+    "sha256": "dc3726484407da1d26e5b69a0df1422218d21fe0afed1f441acbf59a73646aa6",
+    "functions": [
+      "show",
+      "brand",
+      "login",
+      "content",
+      "render",
+      "modal",
+      "edit",
+      "photo",
+      "confirmState",
+      "customer",
+      "detail",
+      "error"
+    ],
+    "form_fields": [
+      "NEXORA",
+      "description"
+    ],
+    "events": [
+      "message",
+      "click",
+      "submit",
+      "input",
+      "pointermove",
+      "change",
+      "hashchange",
+      "storage",
+      "close",
+      "keydown"
+    ]
+  },
+  {
+    "path": "owner/data.js",
+    "lines": 82,
+    "sha256": "4f2219188e29c4eb37d26b9ffd634b612b5512221edb9524ff9b7538d572a0b1",
+    "functions": [
+      "validate",
+      "load",
+      "profiles",
+      "snapshot",
+      "write",
+      "mall",
+      "state"
+    ],
+    "globals": [
+      "PlatformOwner"
+    ],
+    "storage_literals": [
+      "nexora.phase8.owner.v1",
+      "nexora.phase8.owner-session",
+      "nexora.phase4.profiles"
+    ]
+  },
+  {
+    "path": "owner/index.html",
+    "lines": 1,
+    "sha256": "e8a46ddd71f4be5dfd00895ba068f48a563df168b9bf4fbdb6fc7bf34c141d95",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 1
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "owner.css",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../vendor/ledger.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "data.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "analytics.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "views.js",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "app.js",
+        "line": 1
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 1
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "owner/neon-lamp.css",
+    "lines": 1054,
+    "sha256": "88313a3a8d9f4b0479b4b20b634d331fd21d47c247e74cb9f10ce97c37dec5a7"
+  },
+  {
+    "path": "owner/neon-lamp.js",
+    "lines": 208,
+    "sha256": "b61df0bcd737f2e9310944fb409487863dc2cc8e52cb2fa86208877d6b62a50e",
+    "functions": [
+      "initAudio",
+      "tone",
+      "pluck",
+      "renderCord",
+      "light",
+      "rebound",
+      "release",
+      "toSvgCoords",
+      "resize",
+      "draw"
+    ],
+    "events": [
+      "DOMContentLoaded",
+      "click",
+      "pointerdown",
+      "pointermove",
+      "pointerup",
+      "pointercancel",
+      "keydown",
+      "resize",
+      "pointerleave",
+      "submit",
+      "message"
+    ]
+  },
+  {
+    "path": "owner/neon-login.html",
+    "lines": 272,
+    "sha256": "dd9b6f5873bf873fa6d2fd88123bf820ed0c6e07066ea78328fc8ed3f557ee91",
+    "form_fields": [
+      "viewport",
+      "theme-color",
+      "user",
+      "pin"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 8
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com",
+        "line": 9
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap",
+        "line": 10
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "neon-lamp.css",
+        "line": 11
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "neon-lamp.js",
+        "line": 12
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "../index.html",
+        "line": 266
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "owner/owner.css",
+    "lines": 16,
+    "sha256": "3f8a36540985dcc495bf970f2fa8379431c417e4f8049f3070fa029601d11b2d"
+  },
+  {
+    "path": "owner/views.js",
+    "lines": 69,
+    "sha256": "da4190d1be2bf2c969cf01226ae714a7f1268fd5ca70b13e4c93c6ac4d386bf5",
+    "functions": [
+      "chart",
+      "overview",
+      "mallActions",
+      "listMalls",
+      "customerFacts",
+      "customers",
+      "stores",
+      "orders",
+      "reports",
+      "settings"
+    ],
+    "globals": [
+      "OwnerViews"
+    ],
+    "form_fields": [
+      "removeLogo",
+      "showPaused",
+      "alerts"
+    ]
+  },
+  {
+    "path": "script.js",
+    "lines": 99,
+    "sha256": "9d9f4ed68b4b3c46d201c466a8d8628d3b81894044758b750760cc9fa4801122",
+    "functions": [
+      "showToast",
+      "searchSite"
+    ],
+    "events": [
+      "click",
+      "keydown",
+      "pointermove"
+    ]
+  },
+  {
+    "path": "START-HERE.html",
+    "lines": 4,
+    "sha256": "44349b66e069eb7c902b2e4b1bb65cc7fb7a5dd2fe42d8838d7589f8c205f468",
+    "form_fields": [
+      "viewport"
+    ],
+    "references": [
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "index.html",
+        "line": 4
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "mall/index.html",
+        "line": 4
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "vendor/index.html",
+        "line": 4
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "admin/index.html",
+        "line": 4
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "fulfillment/index.html",
+        "line": 4
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "README-ALHAMRA.md",
+        "line": 4
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "docs/MERGE_REPORT.md",
+        "line": 4
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "store-experience/css/experience-v2.css",
+    "lines": 514,
+    "sha256": "17ffa6ed060caf4e35337157cfca841a42a39704a66d5041f72e6d32b843701f"
+  },
+  {
+    "path": "store-experience/css/experience.css",
+    "lines": 21,
+    "sha256": "bacf93e4c3ccf478efcbfd1b7bc1c582549639611537ab6c1a28e011295e9e0f"
+  },
+  {
+    "path": "store-experience/data/catalog.js",
+    "lines": 78,
+    "sha256": "1a365a88eb6ae21db8841c3bfd8ab36f5f40308425d0edac05a16f33a5fc3f5b",
+    "functions": [
+      "add"
+    ],
+    "globals": [
+      "NexoraCatalog"
+    ]
+  },
+  {
+    "path": "store-experience/js/experience-v2.js",
+    "lines": 126,
+    "sha256": "3b91a86c3fd24571e38640705ac2d7298e24249d49aa5662a72921c3b70a32f7",
+    "functions": [
+      "progress"
+    ],
+    "events": [
+      "scroll",
+      "resize",
+      "pointermove",
+      "pointerleave",
+      "nx:state"
+    ]
+  },
+  {
+    "path": "store-experience/js/mall-bridge.js",
+    "lines": 42,
+    "sha256": "505833a87776fef23f3257dfef1dcec633adc0dc6507891eba7f65092633e27c",
+    "functions": [
+      "attachStoreLink"
+    ],
+    "events": [
+      "load",
+      "click"
+    ]
+  },
+  {
+    "path": "store-experience/js/motion.js",
+    "lines": 34,
+    "sha256": "7f6cccca0b8a8678d4a4e6405e312f8315ce8cc06059495ff2d50b2e6303cea3",
+    "functions": [
+      "refresh",
+      "fly"
+    ],
+    "globals": [
+      "NexoraMotion"
+    ],
+    "events": [
+      "pointermove",
+      "pointerout",
+      "scroll",
+      "change",
+      "pageshow",
+      "click"
+    ]
+  },
+  {
+    "path": "store-experience/js/product.js",
+    "lines": 10,
+    "sha256": "48e57ce1cdfb00766f3afa7c80f5c7f8b6254b85f8c9befa096fba95a3d7f9c0"
+  },
+  {
+    "path": "store-experience/js/state.js",
+    "lines": 55,
+    "sha256": "f0073a5044baa2e1979b69ff7727428683995f58f3da90570b85c33300c74bf9",
+    "functions": [
+      "read",
+      "write",
+      "valid",
+      "stock",
+      "sanitize",
+      "emit",
+      "persist"
+    ],
+    "globals": [
+      "NexoraState"
+    ],
+    "storage_literals": [
+      "nexora.phase3.cart.v1",
+      "nexora.phase3.favorites.v1"
+    ],
+    "events": [
+      "storage"
+    ]
+  },
+  {
+    "path": "store-experience/js/store.js",
+    "lines": 44,
+    "sha256": "5d1666c350974f0ff56b87b83f10119ae499a48304f33963d01d7c5d21751a17",
+    "functions": [
+      "render",
+      "reset"
+    ],
+    "form_fields": [
+      "q",
+      "sort",
+      "min",
+      "max",
+      "range",
+      "sale",
+      "favorites",
+      "available"
+    ],
+    "events": [
+      "submit",
+      "reset",
+      "input",
+      "click",
+      "nx:state"
+    ]
+  },
+  {
+    "path": "store-experience/js/ui.js",
+    "lines": 94,
+    "sha256": "a43ba5b98ae61bb08f5a5aa93087085e5e2f717d7028a5cfd526f507b0be6272",
+    "functions": [
+      "toast",
+      "favoriteButton",
+      "card",
+      "shell",
+      "openDialog",
+      "renderCart",
+      "renderFavorites",
+      "syncState",
+      "openCart",
+      "view",
+      "bindView",
+      "imageAt",
+      "availability",
+      "quick",
+      "missing"
+    ],
+    "globals": [
+      "NexoraUI"
+    ],
+    "form_fields": [
+      "color",
+      "size",
+      "quantity"
+    ],
+    "events": [
+      "change",
+      "click",
+      "close",
+      "nx:state",
+      "keydown",
+      "pointerdown",
+      "pointerup",
+      "pointercancel",
+      "pointermove",
+      "input",
+      "submit"
+    ]
+  },
+  {
+    "path": "styles.css",
+    "lines": 4024,
+    "sha256": "c0a0f15089f5ed24b8b9d25556919cb79a9633deadf2313436699c0648dc9619"
+  },
+  {
+    "path": "thunder-text-animation.js",
+    "lines": 168,
+    "sha256": "85035a1fb12b2a5c7b0957ab896d12cc4fc080afd3ed6f46470ec066866365e0",
+    "functions": [
+      "resize",
+      "Bolt",
+      "Spark",
+      "update",
+      "render",
+      "loop"
+    ],
+    "events": [
+      "resize"
+    ]
+  },
+  {
+    "path": "vendor/adapter.js",
+    "lines": 91,
+    "sha256": "cc44230274ba2944c5edf7463d4109ef378e2ffaeae02ad8afbd101d04887a33",
+    "functions": [
+      "validate",
+      "load",
+      "write",
+      "amount",
+      "inventory",
+      "settings",
+      "refresh"
+    ],
+    "globals": [
+      "NexoraCatalog",
+      "VendorData"
+    ],
+    "storage_literals": [
+      "nexora.phase5.store.",
+      "nexora.phase5.vendor-session"
+    ],
+    "events": [
+      "storage",
+      "pageshow"
+    ]
+  },
+  {
+    "path": "vendor/analytics.js",
+    "lines": 64,
+    "sha256": "3ce60d84679ed6908c1683f83174f9e68ba7dcf8000bab3ef397f4694d7e678c",
+    "functions": [
+      "stat",
+      "chart",
+      "detailChart",
+      "ranking",
+      "statusChart",
+      "row"
+    ],
+    "events": [
+      "focusin",
+      "pointerover",
+      "click",
+      "change"
+    ]
+  },
+  {
+    "path": "vendor/animated-login.css",
+    "lines": 170,
+    "sha256": "f032af9b665e482def96589e3ce6fa07136aaf6a346f4586fe909aa31a31530e",
+    "form_fields": [
+      "password"
+    ]
+  },
+  {
+    "path": "vendor/app.js",
+    "lines": 106,
+    "sha256": "1efd5bf76eec0700845852b15960ce4dc8e86dedd6fc51e0d65a9dfdf39a44ef",
+    "functions": [
+      "toast",
+      "issue",
+      "modal",
+      "mutate",
+      "showEntry",
+      "render",
+      "animate",
+      "frame",
+      "action"
+    ],
+    "storage_literals": [
+      "nexora.phase5.merchant",
+      "nexora.phase4.orders"
+    ],
+    "form_fields": [
+      "${name}",
+      "store",
+      "merchant",
+      "password"
+    ],
+    "events": [
+      "click",
+      "submit",
+      "hashchange",
+      "storage",
+      "vendor:refresh",
+      "DOMContentLoaded",
+      "keydown"
+    ]
+  },
+  {
+    "path": "vendor/index.html",
+    "lines": 4,
+    "sha256": "ed42ce78ab0e8ab117d513a3841954e75ae5c4ed6f9b141e3a9ddf25e66f7d2c",
+    "form_fields": [
+      "viewport",
+      "theme-color"
+    ],
+    "references": [
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "../store-experience/assets/favicon.svg",
+        "line": 1
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "vendor.css",
+        "line": 1
+      },
+      {
+        "tag": "link",
+        "attribute": "href",
+        "value": "animated-login.css",
+        "line": 1
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../mall/mall-data.js",
+        "line": 2
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../admin/registry.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "../store-experience/data/catalog.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "adapter.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "ledger.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "qr.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "app.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "manage.js",
+        "line": 3
+      },
+      {
+        "tag": "script",
+        "attribute": "src",
+        "value": "analytics.js",
+        "line": 3
+      },
+      {
+        "tag": "a",
+        "attribute": "href",
+        "value": "#main",
+        "line": 4
+      }
+    ],
+    "inline_script_count": 0
+  },
+  {
+    "path": "vendor/ledger.js",
+    "lines": 43,
+    "sha256": "5cc423bf8f4182f417f8e7a45bd0bc9e3bfdf205ed837920e52f323b496faf83",
+    "functions": [
+      "current",
+      "login",
+      "read",
+      "rows",
+      "advance",
+      "rateAt",
+      "wallet",
+      "payload"
+    ],
+    "globals": [
+      "VendorOrders"
+    ],
+    "storage_literals": [
+      "nexora.phase4.orders",
+      "nexora.phase5.vendor-session",
+      "nexora.phase4.checkout"
+    ]
+  },
+  {
+    "path": "vendor/manage.js",
+    "lines": 99,
+    "sha256": "019bf358fd027dcb26d366c974ed8bc605e4a064450bf30b8dd49db0934a6a88",
+    "functions": [
+      "patchOf",
+      "picks",
+      "productRows",
+      "imageFile",
+      "showSwatches",
+      "previewOffer"
+    ],
+    "form_fields": [
+      "${name}",
+      "description"
+    ],
+    "events": [
+      "input"
+    ]
+  },
+  {
+    "path": "vendor/qr.js",
+    "lines": 1256,
+    "sha256": "aafa2c0b81808e6ef0ff9727d4ec55a81f55f4cd80955fec73735c663a6373b9",
+    "functions": [
+      "QR8bitByte",
+      "QRBitBuffer",
+      "QRPolynomial",
+      "QRRSBlock",
+      "QRCode",
+      "load"
+    ],
+    "globals": [
+      "VendorQR"
+    ]
+  },
+  {
+    "path": "vendor/vendor.css",
+    "lines": 27,
+    "sha256": "c3c554ff3adab34e57a89ee9c1db7bc2ac5b736e9b8314680e854df12ca1633f"
+  },
+  {
+    "path": "venom-button.js",
+    "lines": 1864,
+    "sha256": "6045d78893d9fe52fa7ff31699ad8695651ddca032a3def4d049d87759131a67",
+    "functions": [
+      "spring",
+      "compile",
+      "program",
+      "buildIcon",
+      "makeGBuffer",
+      "uploadLabel",
+      "setLabel",
+      "setLabelText",
+      "geo",
+      "pillEdge",
+      "anchorFor",
+      "addRipple",
+      "newStrand",
+      "spawnReach",
+      "handToWorld",
+      "coilPoint",
+      "coilStart",
+      "spawnMicro",
+      "outlineAt",
+      "spawnProbe",
+      "truncate",
+      "resample",
+      "split",
+      "releaseAll",
+      "stepStrand",
+      "stepCrawler",
+      "step",
+      "render",
+      "layoutButton",
+      "resize",
+      "frame",
+      "insidePill",
+      "setOver",
+      "press",
+      "flashHint",
+      "togglePanel"
+    ],
+    "globals": [
+      "VenomButton"
+    ],
+    "events": [
+      "resize",
+      "scroll",
+      "pointermove",
+      "pointerrawupdate",
+      "pointerleave",
+      "blur",
+      "pointerdown",
+      "pointerup",
+      "keydown",
+      "keyup",
+      "click",
+      "dragover",
+      "drop",
+      "paste",
+      "input"
+    ]
+  }
+]

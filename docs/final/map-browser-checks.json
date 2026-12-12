@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-28",
+  "database": "disposable SQLite",
+  "browser_contexts": 2,
+  "original_webgl_rendered": true,
+  "renderer": {
+    "width": 1171,
+    "height": 678,
+    "renderer": "WebKit WebGL",
+    "nodes": 5,
+    "name": "متجر السعادة",
+    "price": "منتج الطلب89.10 USDمتوفر"
+  },
+  "checks": [
+    "manager assigns a fixed 3D site through the existing store editor without losing its unsaved Arabic fields",
+    "the supplied WebGL renderer runs its five original locations and displays the assigned SQL store with real product prices",
+    "an unassigned location offers no fabricated products, ratings or store navigation",
+    "the original mobile map controls still select a location, and Visit Store opens its real SQL storefront",
+    "removing an assignment removes its public binding without changing the mesh document"
+  ],
+  "exceptions": []
+}

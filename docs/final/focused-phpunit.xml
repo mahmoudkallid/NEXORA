@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\phpunit.xml" tests="10" assertions="74" errors="0" failures="0" skipped="0" time="19.676254">
+    <testsuite name="Feature" tests="10" assertions="74" errors="0" failures="0" skipped="0" time="19.676254">
+      <testsuite name="Tests\Feature\CustomerPasswordTest" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\CustomerPasswordTest.php" tests="6" assertions="47" errors="0" failures="0" skipped="0" time="18.206271">
+        <testcase name="test_link_request_is_generic_and_never_returns_the_secret" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\CustomerPasswordTest.php" line="38" class="Tests\Feature\CustomerPasswordTest" classname="Tests.Feature.CustomerPasswordTest" assertions="8" time="12.814333"/>
+        <testcase name="test_inactive_deleted_vendor_and_hybrid_accounts_receive_no_customer_reset" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\CustomerPasswordTest.php" line="54" class="Tests\Feature\CustomerPasswordTest" classname="Tests.Feature.CustomerPasswordTest" assertions="6" time="0.975274"/>
+        <testcase name="test_reset_is_single_use_revokes_old_sessions_and_preserves_two_factor" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\CustomerPasswordTest.php" line="70" class="Tests\Feature\CustomerPasswordTest" classname="Tests.Feature.CustomerPasswordTest" assertions="12" time="0.941479"/>
+        <testcase name="test_expired_invalid_foreign_and_blocked_tokens_cannot_change_password" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\CustomerPasswordTest.php" line="92" class="Tests\Feature\CustomerPasswordTest" classname="Tests.Feature.CustomerPasswordTest" assertions="5" time="0.919702"/>
+        <testcase name="test_validation_does_not_consume_a_good_token_and_forms_keep_secrets_private" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\CustomerPasswordTest.php" line="105" class="Tests\Feature\CustomerPasswordTest" classname="Tests.Feature.CustomerPasswordTest" assertions="12" time="1.258103"/>
+        <testcase name="test_failed_reset_event_rolls_back_password_version_and_token_consumption" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\CustomerPasswordTest.php" line="116" class="Tests\Feature\CustomerPasswordTest" classname="Tests.Feature.CustomerPasswordTest" assertions="4" time="1.297381"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\FinalIntegrationTest" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FinalIntegrationTest.php" tests="4" assertions="27" errors="0" failures="0" skipped="0" time="1.469983">
+        <testcase name="test_mall_promotions_use_effective_published_prices_without_cross_mall_or_duplicate_offers" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FinalIntegrationTest.php" line="37" class="Tests\Feature\FinalIntegrationTest" classname="Tests.Feature.FinalIntegrationTest" assertions="7" time="0.898707"/>
+        <testcase name="test_expired_pending_inactive_and_unpublished_promotions_are_not_advertised" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FinalIntegrationTest.php" line="54" class="Tests\Feature\FinalIntegrationTest" classname="Tests.Feature.FinalIntegrationTest" assertions="4" time="0.074304"/>
+        <testcase name="test_english_search_matches_only_current_scoped_translations_and_keeps_category_filters" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FinalIntegrationTest.php" line="68" class="Tests\Feature\FinalIntegrationTest" classname="Tests.Feature.FinalIntegrationTest" assertions="12" time="0.441072"/>
+        <testcase name="test_mall_metadata_uses_its_own_city_instead_of_the_original_case_study_city" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FinalIntegrationTest.php" line="86" class="Tests\Feature\FinalIntegrationTest" classname="Tests.Feature.FinalIntegrationTest" assertions="4" time="0.055900"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-25",
+  "phpunit": {
+    "tests": 97,
+    "assertions": 1143,
+    "failures": 0,
+    "errors": 0
+  },
+  "vendor_browser_checks": 17,
+  "uncaught_browser_exceptions": 0,
+  "visual_cases": 70,
+  "measured_visual_differences": 0,
+  "stable_owner_off_remeasurement_recorded": true,
+  "original_css_files_unchanged": 21,
+  "external_frontend_source_files_unchanged": 198,
+  "course_composer_lock_unchanged": true,
+  "route_cache_tested_and_cleared": true,
+  "mysql_additive_migration_applied": true,
+  "mysql_previous_rows_preserved_during_migration": true,
+  "real_mysql_fixture_accounts_or_stores_created": false,
+  "manager_vendor_accounts_connected": true,
+  "vendor_auth_and_mandatory_two_factor_connected": true,
+  "vendor_session_and_pending_challenge_revision_checks": true,
+  "customer_and_manager_optional_two_factor_policy_preserved": true,
+  "vendor_commerce_mutations_connected": false,
+  "public_catalog_connected": false,
+  "legacy_demo_storage_preserved": true,
+  "test_database": "isolated SQLite"
+}

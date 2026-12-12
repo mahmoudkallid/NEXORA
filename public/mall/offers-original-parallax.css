@@ -1,0 +1,289 @@
+/* Exact Animated Parallax Card CSS ported from the user-supplied source.
+   Original layout, transitions, transform distances, geometry and tilt settings
+   remain unchanged. Only selectors are scoped to the offers section, colors
+   and visible text adapted to NEXORA. Original source preserved alongside. */
+
+#nx-mall-offer-grid * {
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", "Poppins", sans-serif;
+}
+
+#nx-mall-offer-grid.nx-parallax-light {
+  --main-bg: #f8f8f8;
+  --box-bg: #fffaf3;
+  --name-color: #301e20;
+  --card-bg-text: #482c30;
+}
+
+#nx-mall-offer-grid {
+  --main-bg: #fffbf7;
+  --box-bg: #2c191d;
+  --name-color: #fff8ef;
+  --card-bg-text: #ffffff;
+}
+
+#nx-mall-offer-grid {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 1200px;
+  transform-style: preserve-3d;
+}
+
+#nx-mall-offer-grid .box {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  margin: 40px;
+  border-radius: 20px;
+  transform-style: preserve-3d;
+}
+
+#nx-mall-offer-grid .box::before {
+  content: "NEXORA";
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 6em;
+  font-weight: 900;
+  color: var(--card-bg-text);
+  font-style: italic;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+#nx-mall-offer-grid .box::after {
+  content: "OFFERS";
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-size: 4.5em;
+  font-weight: 900;
+  color: var(--card-bg-text);
+  font-style: italic;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+#nx-mall-offer-grid .box:hover::after,
+#nx-mall-offer-grid .box:hover::before {
+  opacity: 0.04;
+}
+
+#nx-mall-offer-grid .box .name {
+  position: absolute;
+  top: 0;
+  left: 0;
+  text-align: center;
+  color: var(--name-color);
+  width: 100%;
+  transform-style: preserve-3d;
+  transform: translate3d(0, 0, 75px);
+  transition: 0.5s;
+  opacity: 0;
+  z-index: 10;
+}
+
+#nx-mall-offer-grid .box:hover .name {
+  top: 40px;
+  opacity: 1;
+}
+
+#nx-mall-offer-grid .box .buy {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform-style: preserve-3d;
+  transform: translate3d(0, 0, 75px);
+  color: #fff;
+  background: #b91c2d;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.5s;
+  opacity: 0;
+  z-index: 10;
+}
+
+#nx-mall-offer-grid .box:hover .buy {
+  bottom: 30px;
+  opacity: 1;
+}
+
+#nx-mall-offer-grid .box .circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  transition: 0.5s;
+  background: #ffffff;
+  transform-style: preserve-3d;
+  z-index: 10;
+  opacity: 1;
+  transform: translate3d(-50%, -50%, 0px);
+}
+
+#nx-mall-offer-grid .box:hover .circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  transition: 0.5s;
+  background: #ffffff;
+  transform-style: preserve-3d;
+  z-index: 10;
+  opacity: 1;
+  transform: translate3d(-50%, -50%, 35px);
+}
+
+#nx-mall-offer-grid .box .product {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 300px;
+  transition: 0.5s;
+  z-index: 11;
+  transition: 0.5s;
+  transform-style: preserve-3d;
+  transform: translate3d(-50%, -50%, 0px) rotate(-15deg);
+}
+
+#nx-mall-offer-grid .box:hover .product {
+  transform: translate3d(-50%, -50%, 100px) rotate(-15deg);
+}
+
+#nx-mall-offer-grid .box:nth-child(1) .circle,
+#nx-mall-offer-grid .box:nth-child(1) .buy {
+  background: #c41f35;
+}
+
+#nx-mall-offer-grid .box:nth-child(2) .circle,
+#nx-mall-offer-grid .box:nth-child(2) .buy {
+  background: #d1a15a;
+}
+
+#nx-mall-offer-grid .box:nth-child(3) .circle,
+#nx-mall-offer-grid .box:nth-child(3) .buy {
+  background: #a91b2a;
+}
+
+#nx-mall-parallax-mode-switch {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  color: var(--name-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#nx-mall-parallax-mode-switch.active .moon {
+  fill: var(--name-color);
+}
+
+#nx-mall-offer-grid .box::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 2.25rem;
+  z-index: -1;
+  border: 0.155rem solid transparent;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+}
+
+#nx-mall-offer-grid .blue {
+  background: radial-gradient(ellipse at right top, #d1a15aed 0%, var(--box-bg) 47%, var(--box-bg) 100%);
+}
+
+#nx-mall-offer-grid .blue:before {
+  background: linear-gradient(45deg, var(--box-bg), var(--box-bg), var(--box-bg), var(--box-bg), #d1a15a) border-box;
+}
+
+#nx-mall-offer-grid .red {
+  background: radial-gradient(ellipse at right top, #a91b2aed 0%, var(--box-bg) 47%, var(--box-bg) 100%);
+}
+
+#nx-mall-offer-grid .red:before {
+  background: linear-gradient(45deg, var(--box-bg), var(--box-bg), var(--box-bg), var(--box-bg), #a91b2a) border-box;
+}
+
+#nx-mall-offer-grid .green {
+  background: radial-gradient(ellipse at right top, #c41f35ed 0%, var(--box-bg) 47%, var(--box-bg) 100%);
+}
+
+#nx-mall-offer-grid .green:before {
+  background: linear-gradient(45deg, var(--box-bg), var(--box-bg), var(--box-bg), var(--box-bg), #c41f35) border-box;
+}
+
+
+/* Only integration/responsiveness; original desktop card remains exactly 300x400. */
+#nx-mall-offer-grid.nx-mall-offer-grid { 
+  position: relative; display: flex; justify-content: center; align-items: center;
+  flex-wrap: wrap; width: 100%; gap: 0; direction: ltr;
+  perspective: 1200px; overflow: visible;
+}
+#nx-mall-offer-grid .box { isolation: isolate; cursor: pointer; flex: none; }
+#nx-mall-offer-grid .box .name {
+  direction: rtl; font-family: "Cairo", sans-serif;
+  font-size: 21px; font-weight: 900; line-height: 1.4;
+  padding-inline: 10px; box-sizing: border-box;
+}
+#nx-mall-offer-grid .box .buy {
+  border: 0; font-family: "Cairo", sans-serif;
+  font-size: 13px; font-weight: 900; white-space: nowrap;
+  cursor: pointer; direction: rtl;
+  /* original source's translate3d(0,0,75px) is preserved (no x recenter). */
+}
+#nx-mall-offer-grid .box:not(:hover):not(:focus-within) .buy {
+  pointer-events: none;
+}
+#nx-mall-offer-grid .box:focus-within .name { top: 40px; opacity: 1; }
+#nx-mall-offer-grid .box:focus-within .buy { bottom: 30px; opacity: 1; pointer-events: auto; }
+#nx-mall-offer-grid .box:focus-within .circle { transform: translate3d(-50%,-50%,35px); }
+#nx-mall-offer-grid .box:focus-within .product { transform: translate3d(-50%,-50%,100px) rotate(-15deg); }
+#nx-mall-offer-grid .box:focus-within::after { opacity: .04; }
+/* Transparent generated shoes preserve the original template image geometry. */
+#nx-mall-offer-grid .box .product { width: auto; height: auto; max-width: 300px; }
+#nx-mall-offer-grid .box .circle { pointer-events: none; }
+#nx-mall-offer-grid .box .product { pointer-events: none; }
+/* Source's generic .box::before decorative rim is preserved without spillover. */
+#nx-mall-offer-grid .box::before { box-sizing: border-box; }
+#nx-mall-offer-grid .box.green { background-color: #2c191d; }
+#nx-mall-offer-grid .box.blue  { background-color: #2c191d; }
+#nx-mall-offer-grid .box.red   { background-color: #2c191d; }
+.nx-mall-parallax-toolbar { display: flex; justify-content: flex-start; margin: 2px 0 0; }
+#nx-mall-parallax-mode-switch { border: 1px solid #e2c9b2; border-radius: 8px; padding: 7px; color: #a61a2a; cursor:pointer; }
+#nx-mall-parallax-mode-switch svg { width: 23px; height: 23px; }
+@media (max-width: 750px) {
+  #nx-mall-offer-grid .box { margin: 22px 14px; }
+  #nx-mall-offer-grid .box .name { font-size: 19px; }
+}
+@media (hover: none) {
+  #nx-mall-offer-grid .box .name { top: 40px; opacity: 1; }
+  #nx-mall-offer-grid .box .buy { bottom: 30px; opacity: 1; pointer-events: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #nx-mall-offer-grid .box, #nx-mall-offer-grid .box * { transition-duration: 0.01ms !important; animation: none !important; }
+}
+.nx-mall-motion-paused #nx-mall-offer-grid .box,
+.nx-mall-motion-paused #nx-mall-offer-grid .box * { transition-duration: 0.01ms !important; animation: none !important; }
+
+/* Uploaded catalog photos keep their proportions inside the original parallax card. */
+#nx-mall-offer-grid .box .product.nx-offer-product-photo {
+  width: 240px;
+  height: 210px;
+  max-width: calc(100% - 40px);
+  object-fit: contain;
+  border-radius: 12px;
+}

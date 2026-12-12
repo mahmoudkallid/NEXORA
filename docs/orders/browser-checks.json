@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-26",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch",
+  "browser_contexts": 5,
+  "checks": [
+    "single mall checkout retains its original four-step interface without an extra selector",
+    "changed delivery fee rejects confirmation and requires another explicit review",
+    "lost successful reply recovers the saved order on reload even with an empty cart",
+    "a duplicate confirmation returns the same order without reserving stock twice",
+    "customer confirmation, history, detail and tracking render at desktop and mobile widths",
+    "SQL history ignores legacy orders while preserving their bytes",
+    "selected mall order preserves all other malls cart items",
+    "another customer cannot see the first customer orders",
+    "vendor advances only its store branch and does not issue an unverified fulfillment QR",
+    "second store preparation permits the parent order to advance only when every store is ready",
+    "manager edits own delivery fee and reads real scoped mall orders",
+    "saved order keeps its delivery fee after manager changes future fees",
+    "no uncaught browser errors across real checkout, order and preparation journeys"
+  ],
+  "exceptions": []
+}

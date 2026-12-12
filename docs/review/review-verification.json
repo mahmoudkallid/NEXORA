@@ -1,0 +1,46 @@
+{
+  "review_date": "2026-11-23",
+  "frontend_files_compared": 198,
+  "frontend_changed_files": [],
+  "frontend_added_files": [],
+  "syntax_passed": 229,
+  "syntax_total": 229,
+  "frontend_node_tests": {
+    "command": "node --test <frontend>/docs/*.cjs",
+    "exit_code": 0,
+    "files": [
+      "phase3-state-tests.cjs",
+      "phase4-orders.test.cjs",
+      "phase5.test.cjs",
+      "phase6.test.cjs",
+      "phase7.test.cjs",
+      "phase8.test.cjs"
+    ],
+    "summary": [
+      "✔ archiving both entities retains order bytes and reverses cleanly (5.7804ms)",
+      "✔ bad owner records, stale forms and invalid writes never overwrite committed values (5.9664ms)",
+      "✔ failed persistent write leaves previous revision intact (5.1129ms)",
+      "✔ range boundaries, malformed ranges and CSV quoting (54.4818ms)",
+      "ℹ tests 44",
+      "ℹ suites 0",
+      "ℹ pass 44",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 650.858"
+    ]
+  },
+  "source_inputs": {
+    "balqis-main.zip": {
+      "path": "C:\\Users\\MAHMOUD\\Desktop\\ملفاتي\\balqis-main.zip",
+      "bytes": 76935675,
+      "sha256": "60fc669fbfa01f0d9a9ad26e9eb13c0526a1663fd1f2f4940803d4db57dbaf4d"
+    },
+    "Project_Proposal_MultiVendor_Mall.pdf": {
+      "path": "C:\\Users\\MAHMOUD\\Desktop\\ملفاتي\\Project_Proposal_MultiVendor_Mall.pdf",
+      "bytes": 296221,
+      "sha256": "fbac01b86e93ddee29670d4aa71abb1d84aff96e8604262068b80ddd8acd2433"
+    }
+  }
+}

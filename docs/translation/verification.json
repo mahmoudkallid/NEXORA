@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-27",
+  "stage": 3,
+  "status": "complete",
+  "main_stages_remaining": 1,
+  "laravel": {
+    "tests": 277,
+    "assertions": 2883,
+    "errors": 0,
+    "failures": 0,
+    "report": "full-phpunit.xml",
+    "translation_tests": 17,
+    "translation_assertions": 88,
+    "final_focused_tests": 21,
+    "final_focused_assertions": 377
+  },
+  "browser": {
+    "checks": 21,
+    "contexts": 8,
+    "isolated_database": "SQLite",
+    "real_local_cpu_ai": true,
+    "uncaught_exceptions": [],
+    "reports": [
+      "browser-checks.json",
+      "export-browser-checks.json"
+    ]
+  },
+  "geometry": {
+    "executions": 32,
+    "unique_kind_width_pairs": 20,
+    "widths": [
+      1365,
+      390
+    ],
+    "differences": 0,
+    "reports": [
+      "../visual-parity/translation-comparison.json",
+      "../visual-parity/translation-final-comparison.json"
+    ],
+    "limits": "Measured existing elements and computed styles with equal Arabic content/fonts; not whole-site pixel equality. New translation dialogs have no original counterpart. Previously empty vendor action width excluded; field positions retained."
+  },
+  "preservation": {
+    "original_source_files": 198,
+    "original_css_files": 21,
+    "source_changes": [],
+    "css_changes": [],
+    "course_composer_lock_identical": true,
+    "mysql_existing_tables": 33,
+    "mysql_existing_rows_and_columns_preserved": true,
+    "translation_schema_present": true,
+    "role_abilities_unchanged": 42
+  },
+  "local_ai": {
+    "runtime": "@huggingface/transformers 3.8.1",
+    "model": "onnx-community/opus-mt-ar-en",
+    "device": "CPU",
+    "dtype": "q8",
+    "model_files": 6,
+    "bytes": 246236785,
+    "sha256_verified": true,
+    "normal_inference_remote_models_disabled": true,
+    "api_key_required": false,
+    "cloud_per_request_fee": false,
+    "human_review_before_publish": true
+  },
+  "ui_dictionary": {
+    "source_segments": 2159,
+    "reviewed_phrases": 764,
+    "published_phrases": 2298,
+    "missing": [],
+    "manual_overrides_take_priority": true
+  },
+  "pint": "passed",
+  "syntax_files": 61,
+  "qa_scratch_cleaned": true,
+  "runtime_and_private_model_retained": true,
+  "limits": [
+    "AI suggestions require human review; tokenizer approximation warning remains documented.",
+    "Original records without a valid English translation fall back to source.",
+    "Final whole-project integration, presentation and handover are stage 4 and remain outstanding."
+  ],
+  "qa_scratch_directories_removed": [
+    ".cache/translation-browser",
+    ".cache/frontend-parity",
+    ".cache/translation-npm"
+  ]
+}

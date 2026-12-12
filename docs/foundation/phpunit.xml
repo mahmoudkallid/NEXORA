@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\phpunit.xml" tests="4" assertions="284" errors="0" failures="0" skipped="0" time="0.863978">
+    <testsuite name="Feature" tests="4" assertions="284" errors="0" failures="0" skipped="0" time="0.863978">
+      <testsuite name="Tests\Feature\FoundationTest" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FoundationTest.php" tests="4" assertions="284" errors="0" failures="0" skipped="0" time="0.863978">
+        <testcase name="test_laravel_renders_the_original_homepage_markup" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FoundationTest.php" line="9" class="Tests\Feature\FoundationTest" classname="Tests.Feature.FoundationTest" assertions="2" time="0.582001"/>
+        <testcase name="test_frontend_assets_and_prototype_pages_remain_unchanged" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FoundationTest.php" line="24" class="Tests\Feature\FoundationTest" classname="Tests.Feature.FoundationTest" assertions="278" time="0.205767"/>
+        <testcase name="test_existing_homepage_links_redirect_to_the_laravel_homepage" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FoundationTest.php" line="34" class="Tests\Feature\FoundationTest" classname="Tests.Feature.FoundationTest" assertions="2" time="0.031147"/>
+        <testcase name="test_unconfigured_package_write_routes_are_not_exposed" file="C:\Users\MAHMOUD\Desktop\ملفاتي\Nexora\tests\Feature\FoundationTest.php" line="39" class="Tests\Feature\FoundationTest" classname="Tests.Feature.FoundationTest" assertions="2" time="0.045063"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

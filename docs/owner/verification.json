@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-24",
+  "phpunit": {
+    "tests": 42,
+    "assertions": 586,
+    "errors": 0,
+    "failures": 0
+  },
+  "owner_browser_checks": 17,
+  "visual_parity_cases": 20,
+  "visual_differences": 0,
+  "all_original_css_unchanged": true,
+  "external_frontend_files_unchanged": 198,
+  "composer_lock_matches_course": true,
+  "route_cache_checked": true,
+  "owner_business_crud_connected": false,
+  "mysql_mutations_this_step": false,
+  "owner_cli_windows": {
+    "tested_in_actual_terminal": true,
+    "arabic_workspace_path": true,
+    "arabic_name_stored_exactly": true,
+    "password_and_confirmation_hidden": true,
+    "password_hash_verified": true,
+    "owner_role_and_super_admin_verified": true,
+    "php_codepage_after": 65001,
+    "database": "disposable_sqlite",
+    "frontend_changes_for_cli_fix": false
+  }
+}

@@ -1,0 +1,242 @@
+/* NEXORA / Al-Hamra — DIRECT PORT of the supplied Glowing Product Card.
+ * Reference files are kept unmodified at mall/glowing-template/{index.html,style.css}.
+ * Geometry, delays, rotations and reveal flow are from ORIGINAL template CSS.
+ * Differences: selector scoping (protects the rest of NEXORA), red/gold palette,
+ * Arabic text/button, bounded uploaded images, and a 2-column directory + mobile fallback.
+ */
+
+/* Existing approved filter-arrow fix, preserved unchanged. */
+.nx-mall-edition .nx-mall-filter-row .nx-mall-field select {
+  -webkit-appearance: none;
+  appearance: none;
+  direction: rtl;
+  text-align: right;
+  padding-right: 15px;
+  padding-left: 52px;
+  background-color: #fffdfb;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='19' height='19' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='m6 9 6 6 6-6' stroke='%23843A31' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 19px 19px;
+  background-position: 19px center;
+}
+
+/* Two roomy fixed tracks; each independently accommodates the full 600px
+ * original hover width, without hiding a neighbour's card or clipping. */
+.nx-mall-edition .nx-mall-store-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 44px 16px;
+  align-items: center;
+  justify-items: center;
+  overflow: visible;
+}
+
+.nx-mall-edition .nx-mall-store-card.nx-template-store-card,
+.nx-mall-edition .nx-mall-store-card.nx-template-store-card:hover,
+.nx-mall-edition .nx-mall-store-card.nx-template-store-card:focus-within {
+  box-sizing: border-box;
+  position: relative;
+  width: 300px;
+  height: 350px;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+  transform: none;
+  isolation: isolate;
+  transition: width 0.5s;
+  transition-delay: 0.5s;
+}
+.nx-mall-edition .nx-template-store-card::before { display: none !important; }
+.nx-mall-edition .nx-mall-store-card.nx-template-store-card:hover,
+.nx-mall-edition .nx-mall-store-card.nx-template-store-card:focus-within {
+  width: 600px;
+  z-index: 4;
+  transition-delay: 0.5s;
+}
+
+/* ORIGINAL: .card .circle */
+.nx-template-store-card .circle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+/* ORIGINAL: .card .circle::before, with explicit centring to avoid the
+ * template's invalid unitless "top:30" and "left:2" declaration. */
+.nx-template-store-card .circle::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 38%, #2c2124 0%, #23191b 58%, #1b1415 100%);
+  border: 8px solid var(--nx-template-color, #a71920);
+  transition: 0.5s, background 0.5s;
+  transition-delay: 0.75s, 1s;
+  filter: drop-shadow(0 0 6px rgba(167, 25, 32, 0.16)) drop-shadow(0 14px 24px rgba(70, 28, 18, 0.14));
+}
+.nx-template-store-card:hover .circle::before,
+.nx-template-store-card:focus-within .circle::before {
+  transition-delay: 0.5s;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--nx-template-color, #a71920) 88%, #221719 12%);
+}
+/* Uploaded logos use a circular viewport, regardless of the original image shape. */
+.nx-template-store-card .circle .logo {
+  position: relative;
+  width: 275px;
+  height: 275px;
+  max-width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  transition: 0.5s;
+  transition-delay: 0.5s;
+}
+.nx-template-store-card:hover .circle .logo,
+.nx-template-store-card:focus-within .circle .logo {
+  transform: scale(0);
+  transition-delay: 0s;
+}
+/* ORIGINAL: .card .product_img — precisely the source spin from 315deg
+ * to 15deg, plus the same reverse rotation when the hover is released. */
+.nx-mall-edition .nx-template-store-card .product_img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0) rotate(315deg);
+  height: 300px;
+  width: 240px;
+  max-width: 40%;
+  object-fit: contain;
+  object-position: center;
+  transition: 0.5s ease-in-out;
+  transition-delay: 0s;
+  pointer-events: none;
+}
+.nx-mall-edition .nx-template-store-card:hover .product_img,
+.nx-mall-edition .nx-template-store-card:focus-within .product_img {
+  transition-delay: 0.75s;
+  top: 25%;
+  left: 80%;
+  height: 340px;
+  transform: translate(-50%, -50%) scale(1) rotate(15deg);
+}
+/* ORIGINAL: .card .content */
+.nx-template-store-card .content {
+  position: absolute;
+  width: 50%;
+  left: 20%;
+  padding: 20px;
+  opacity: 0;
+  transition: 0.5s;
+  visibility: hidden;
+  pointer-events: none;
+  text-align: right;
+}
+.nx-template-store-card:hover .content,
+.nx-template-store-card:focus-within .content {
+  transition-delay: 0.75s;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  left: 20px;
+}
+/* ORIGINAL: .card .content h2 / p / a: only typography + colors changed */
+.nx-template-store-card .content h2 {
+  color: #fff;
+  font: 900 25px/1.4 'Cairo', Tahoma, sans-serif;
+  margin: 0 0 14px;
+}
+.nx-template-store-card .content p {
+  color: #fff;
+  font: 600 12px/2 'Cairo', Tahoma, sans-serif;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+}
+.nx-mall-edition .nx-template-store-card .content .nx-mall-card-open {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+  background: #d52b1e;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 10px;
+  text-decoration: none;
+  font: 800 12px/1.6 'Cairo', Tahoma, sans-serif !important;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.nx-mall-edition .nx-template-store-card .content .nx-mall-card-open::after { display: none; }
+.nx-template-store-card:focus-visible { outline: 3px solid #bc893e; outline-offset: 32px; }
+.nx-template-store-card .nx-mall-card-open:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* Full source geometry (600px) only in two-column layouts with >= 1200px
+ * available card space. Below that, use one track to prevent overlap. */
+@media (max-width: 1330px) {
+  .nx-mall-edition .nx-mall-store-grid { grid-template-columns: 1fr; }
+}
+/* Touch devices cannot hover: show full product card and readable action. */
+@media (max-width: 680px), (hover: none) and (pointer: coarse) {
+  .nx-mall-edition .nx-mall-store-grid { grid-template-columns: 1fr; gap: 30px; }
+  .nx-mall-edition .nx-mall-store-card.nx-template-store-card,
+  .nx-mall-edition .nx-mall-store-card.nx-template-store-card:hover,
+  .nx-mall-edition .nx-mall-store-card.nx-template-store-card:focus-within {
+    width: 100%;
+    height: 320px;
+    transition: none;
+  }
+  .nx-template-store-card .circle::before,
+  .nx-template-store-card:hover .circle::before,
+  .nx-template-store-card:focus-within .circle::before {
+    width: 100%; height: 100%; border-radius: 20px;
+    background: color-mix(in srgb, var(--nx-template-color, #a71920) 88%, #221719 12%);
+    transition: none;
+  }
+  .nx-template-store-card .circle .logo { display: none; }
+  .nx-mall-edition .nx-template-store-card .product_img,
+  .nx-mall-edition .nx-template-store-card:hover .product_img,
+  .nx-mall-edition .nx-template-store-card:focus-within .product_img {
+    top: 51%; left: 80%; height: min(220px, 48vw); width: 32%;
+    max-width: 130px;
+    transform: translate(-50%, -50%) scale(1) rotate(15deg);
+    transition: none;
+  }
+  .nx-template-store-card .content,
+  .nx-template-store-card:hover .content,
+  .nx-template-store-card:focus-within .content {
+    width: 52%; left: 10px; top: 55%;
+    padding: 5px 7px;
+    transform: translateY(-50%);
+    opacity: 1; visibility: visible; pointer-events: auto;
+    transition: none;
+  }
+  .nx-template-store-card .content h2 { font-size: clamp(14px, 4vw, 19px); margin-bottom: 6px; }
+  .nx-template-store-card .content p { font-size: 10px; line-height: 1.65; -webkit-line-clamp: 4; }
+  .nx-mall-edition .nx-template-store-card .content .nx-mall-card-open { font-size: 11px !important; padding: 8px 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nx-template-store-card, .nx-template-store-card *, .nx-template-store-card *::before { transition-duration: 0s !important; transition-delay: 0s !important; }
+}
+.nx-mall-motion-paused .nx-template-store-card,
+.nx-mall-motion-paused .nx-template-store-card *,
+.nx-mall-motion-paused .nx-template-store-card *::before { transition-duration: 0s !important; transition-delay: 0s !important; }

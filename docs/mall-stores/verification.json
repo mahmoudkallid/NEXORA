@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-25",
+  "phpunit": {
+    "tests": 82,
+    "assertions": 996,
+    "failures": 0,
+    "errors": 0
+  },
+  "browser_checks": 15,
+  "uncaught_browser_exceptions": 0,
+  "visual_comparison_cases": 54,
+  "measured_visual_differences": 0,
+  "original_css_files_unchanged": 21,
+  "external_frontend_files_unchanged": 198,
+  "course_composer_lock_unchanged": true,
+  "route_cache_tested_and_cleared": true,
+  "mysql_additive_migration_applied": true,
+  "mysql_existing_rows_unchanged_during_migration": true,
+  "real_mysql_fixture_accounts_or_stores_created": false,
+  "floors_and_stores_connected": true,
+  "manager_two_factor_enrollment_optional": true,
+  "public_catalog_or_static_map_connected": false,
+  "vendor_accounts_connected": false,
+  "legacy_browser_prototype_bytes_preserved": true,
+  "test_database": "disposable SQLite",
+  "concurrent_mysql_stress_test_performed": false
+}

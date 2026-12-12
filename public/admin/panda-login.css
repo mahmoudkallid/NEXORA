@@ -1,0 +1,269 @@
+/* Original Panda Login Form CSS, scoped to the admin login only.
+   Layout / sizes / panda geometry / focus motion remain the source template.
+   Palette adapted for NEXORA; namespacing prevents site-wide CSS collisions. */
+.panda-login {position:relative; min-height:100dvh; overflow:hidden; direction:ltr; background-color:#f7f0e7;}
+.panda-login * {padding:0; margin:0; box-sizing:border-box; font-family:"Cairo",Tahoma,Arial,sans-serif;}
+.panda-login .container {font-size:16px;}
+.panda-login * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.panda-login {
+  background-color: #d1a45b;
+}
+.panda-login .container {
+  height: 31.25em;
+  width: 31.25em;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+}
+.panda-login form {
+  width: 23.75em;
+  height: 18.75em;
+  background-color: #fffdf8;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: calc(50% + 3.1em);
+  left: 50%;
+  padding: 0 3.1em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 0.5em;
+}
+.panda-login form label {
+  display: block;
+  margin-bottom: 0.2em;
+  font-weight: 600;
+  color: #4b1b30;
+}
+.panda-login form input {
+  font-size: 0.95em;
+  font-weight: 400;
+  color: #55263b;
+  padding: 0.3em;
+  border: none;
+  border-bottom: 0.12em solid #55263b;
+  outline: none;
+}
+.panda-login form input:focus {
+  border-color: #d1a45b;
+}
+.panda-login form input:not(:last-child) {
+  margin-bottom: 0.9em;
+}
+.panda-login form button {
+  font-size: 0.95em;
+  padding: 0.8em 0;
+  border-radius: 2em;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  background-color: #d1a45b;
+  color: #4b1b30;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  margin-top: 0.8em;
+  transition: 0.5s ;
+}
+.panda-login .panda-face {
+  height: 7.5em;
+  width: 8.4em;
+  background-color: #fffdf8;
+  border: 0.18em solid #4b1b30;
+  border-radius: 7.5em 7.5em 5.62em 5.62em;
+  position: absolute;
+  top: 2em;
+  margin: auto;
+  left: 0;
+  right: 0;
+}
+.panda-login .ear-l, .panda-login .ear-r {
+  background-color: #55263b;
+  height: 2.5em;
+  width: 2.81em;
+  border: 0.18em solid #4b1b30;
+  border-radius: 2.5em 2.5em 0 0;
+  top: 1.75em;
+  position: absolute;
+}
+.panda-login .ear-l {
+  transform: rotate(-38deg);
+  left: 10.75em;
+}
+.panda-login .ear-r {
+  transform: rotate(38deg);
+  right: 10.75em;
+}
+.panda-login .blush-l, .panda-login .blush-r {
+  background-color: #d8909f;
+  height: 1em;
+  width: 1.37em;
+  border-radius: 50%;
+  position: absolute;
+  top: 4em;
+}
+.panda-login .blush-l {
+  transform: rotate(25deg);
+  left: 1em;
+}
+.panda-login .blush-r {
+  transform: rotate(-25deg);
+  right: 1em;
+}
+.panda-login .eye-l, .panda-login .eye-r {
+  background-color: #55263b;
+  height: 2.18em;
+  width: 2em;
+  border-radius: 2em;
+  position: absolute;
+  top: 2.18em;
+}
+.panda-login .eye-l {
+  left: 1.37em;
+  transform: rotate(-20deg);
+}
+.panda-login .eye-r {
+  right: 1.37em;
+  transform: rotate(20deg);
+}
+.panda-login .eyeball-l, .panda-login .eyeball-r {
+  height: 0.6em;
+  width: 0.6em;
+  background-color: #fffdf8;
+  border-radius: 50%;
+  position: absolute;
+  left: 0.6em;
+  top: 0.6em;
+  transition: 1s all;
+}
+.panda-login .eyeball-l {
+  transform: rotate(20deg);
+}
+.panda-login .eyeball-r {
+  transform: rotate(-20deg);
+}
+.panda-login .nose {
+  height: 1em;
+  width: 1em;
+  background-color: #55263b;
+  position: absolute;
+  top: 4.37em;
+  margin: auto;
+  left: 0;
+  right: 0;
+  border-radius: 1.2em 0 0 0.25em;
+  transform: rotate(45deg);
+}
+.panda-login .nose:before {
+  content: "";
+  position: absolute;
+  background-color: #55263b;
+  height: 0.6em;
+  width: 0.1em;
+  transform: rotate(-45deg);
+  top: 0.75em;
+  left: 1em;
+}
+.panda-login .mouth, .panda-login .mouth:before {
+  height: 0.75em;
+  width: 0.93em;
+  background-color: transparent;
+  position: absolute;
+  border-radius: 50%;
+  box-shadow: 0 0.18em #55263b;
+}
+.panda-login .mouth {
+  top: 5.31em;
+  left: 3.12em;
+}
+.panda-login .mouth:before {
+  content: "";
+  position: absolute;
+  left: 0.87em;
+}
+.panda-login .hand-l, .panda-login .hand-r {
+  background-color: #55263b;
+  height: 2.81em;
+  width: 2.5em;
+  border: 0.18em solid #4b1b30;
+  border-radius: 0.6em 0.6em 2.18em 2.18em;
+  transition: 1s all;
+  position: absolute;
+  top: 8.4em;
+}
+.panda-login .hand-l {
+  left: 7.5em;
+}
+.panda-login .hand-r {
+  right: 7.5em;
+}
+.panda-login .paw-l, .panda-login .paw-r {
+  background-color: #55263b;
+  height: 3.12em;
+  width: 3.12em;
+  border: 0.18em solid #4b1b30;
+  border-radius: 2.5em 2.5em 1.2em 1.2em;
+  position: absolute;
+  top: 26.56em;
+}
+.panda-login .paw-l {
+  left: 10em;
+}
+.panda-login .paw-r {
+  right: 10em;
+}
+.panda-login .paw-l:before, .panda-login .paw-r:before {
+  position: absolute;
+  content: "";
+  background-color: #fffdf8;
+  height: 1.37em;
+  width: 1.75em;
+  top: 1.12em;
+  left: 0.55em;
+  border-radius: 1.56em 1.56em 0.6em 0.6em;
+}
+.panda-login .paw-l:after, .panda-login .paw-r:after {
+  position: absolute;
+  content: "";
+  background-color: #fffdf8;
+  height: 0.5em;
+  width: 0.5em;
+  border-radius: 50%;
+  top: 0.31em;
+  left: 1.12em;
+  box-shadow: 0.87em 0.37em #fffdf8, -0.87em 0.37em #fffdf8;
+}
+@media  screen and (max-width: 500px) {
+.panda-login .container {
+    font-size: 14px;
+  }
+}
+
+/* Preserve the original template proportions on smaller phones. */
+@media screen and (max-width:500px) {
+  .panda-login .container {font-size:min(14px,3.15vw);}
+}
+/* Keep the template's bottom border focus effect, not a second static outline. */
+.panda-login form input:focus-visible {outline:0;}
+.panda-login .panda-return {position:absolute;z-index:4;top:18px;right:clamp(14px,3vw,40px);font:700 13px/1.6 "Cairo",Tahoma,Arial,sans-serif;color:#55263b;text-decoration:none;direction:rtl;}
+.panda-login .panda-return:hover {color:#a71920;text-decoration:underline;}
+.panda-login .panda-return:focus-visible {outline:2px solid #a71920;outline-offset:4px;}
+.panda-login form input {width:100%; min-width:0; background:transparent; direction:rtl;}
+.panda-login form label {direction:rtl; text-align:right;}
+.panda-login form button {direction:rtl;}
+.panda-login form .panda-warning {position:absolute;inset:auto 0 -46px;line-height:1.5;text-align:center;color:#704958;font-size:11px;font-weight:600;direction:rtl;}
+.panda-login form .panda-error {position:absolute;inset:auto 0 -24px;text-align:center;color:#a71920;font-size:12px;font-weight:700;direction:rtl;}
+.panda-login form .panda-error[hidden]{display:none;}
+@media (prefers-reduced-motion:reduce) {
+  .panda-login .eyeball-l,.panda-login .eyeball-r,.panda-login .hand-l,.panda-login .hand-r {transition-duration:.01ms;}
+}
+/* NEXORA backdrop replaces the template's vivid yellow without changing layout. */
+.panda-login {background-color:#f1dfcb;}
+/* Cairo supports Arabic UI while retaining the template's exact sizes and geometry. */
+.panda-login * {font-family:"Cairo",Tahoma,Arial,sans-serif;}

@@ -1,0 +1,15 @@
+{
+    "driver": "mysql",
+    "host": "127.0.0.1",
+    "database": "nexora",
+    "migration_count": 9,
+    "table_count": 16,
+    "customer_profile_columns": true,
+    "records": {
+        "users": 0,
+        "admins": 0,
+        "malls": 1,
+        "stores": 0,
+        "roles": 5
+    }
+}

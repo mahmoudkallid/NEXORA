@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-01",
+  "runtime": "local MySQL; existing data preserved",
+  "browser": [
+    {
+      "before": {
+        "page": "home",
+        "cache": "cold",
+        "ttfb": 337,
+        "dom": 11016,
+        "load": 11018,
+        "ready": "complete",
+        "categoriesLoaded": 11,
+        "categoriesTotal": 11,
+        "bytes": 6066650,
+        "external": [
+          {
+            "url": "https://unpkg.com/gsap@3.15.1/dist/gsap.min.js",
+            "ms": 214,
+            "pending": false
+          },
+          {
+            "url": "https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/MorphSVGPlugin3.min.js",
+            "ms": 1352,
+            "pending": false
+          }
+        ],
+        "longTaskTotal": 8966
+      },
+      "after": {
+        "page": "home",
+        "cache": "cold",
+        "ttfb": 184,
+        "dom": 1091,
+        "load": 1092,
+        "ready": "complete",
+        "categoriesLoaded": 11,
+        "categoriesTotal": 11,
+        "bytes": 6120678,
+        "external": [],
+        "longTaskTotal": 1004
+      }
+    },
+    {
+      "before": {
+        "page": "home",
+        "cache": "warm",
+        "ttfb": 280,
+        "dom": 1018,
+        "load": 5133,
+        "ready": "complete",
+        "categoriesLoaded": 11,
+        "categoriesTotal": 11,
+        "bytes": 5150823,
+        "external": [
+          {
+            "url": "https://unpkg.com/gsap@3.15.1/dist/gsap.min.js",
+            "ms": 1,
+            "pending": false
+          },
+          {
+            "url": "https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/MorphSVGPlugin3.min.js",
+            "ms": 0,
+            "pending": false
+          }
+        ],
+        "longTaskTotal": 728
+      },
+      "after": {
+        "page": "home",
+        "cache": "warm",
+        "ttfb": 86,
+        "dom": 317,
+        "load": 1409,
+        "ready": "complete",
+        "categoriesLoaded": 11,
+        "categoriesTotal": 11,
+        "bytes": 170569,
+        "external": [],
+        "longTaskTotal": 285
+      }
+    },
+    {
+      "before": {
+        "page": "mall",
+        "cache": "cold",
+        "ttfb": 268,
+        "dom": 840,
+        "load": 3345,
+        "ready": "complete",
+        "categoriesLoaded": 22,
+        "categoriesTotal": 22,
+        "bytes": 3142893,
+        "external": [
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js",
+            "ms": 552,
+            "pending": false
+          },
+          {
+            "url": "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,900;1,900&display=swap",
+            "ms": 149,
+            "pending": false
+          }
+        ],
+        "longTaskTotal": 0
+      },
+      "after": {
+        "page": "mall",
+        "cache": "cold",
+        "ttfb": 104,
+        "dom": 224,
+        "load": 817,
+        "ready": "complete",
+        "categoriesLoaded": 22,
+        "categoriesTotal": 22,
+        "bytes": 3878963,
+        "external": [],
+        "longTaskTotal": 0
+      }
+    },
+    {
+      "before": {
+        "page": "mall",
+        "cache": "warm",
+        "ttfb": 245,
+        "dom": 512,
+        "load": 4632,
+        "ready": "complete",
+        "categoriesLoaded": 22,
+        "categoriesTotal": 22,
+        "bytes": 1673413,
+        "external": [
+          {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js",
+            "ms": 0,
+            "pending": false
+          },
+          {
+            "url": "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,900;1,900&display=swap",
+            "ms": 0,
+            "pending": false
+          }
+        ],
+        "longTaskTotal": 0
+      },
+      "after": {
+        "page": "mall",
+        "cache": "warm",
+        "ttfb": 89,
+        "dom": 163,
+        "load": 1406,
+        "ready": "complete",
+        "categoriesLoaded": 22,
+        "categoriesTotal": 22,
+        "bytes": 62885,
+        "external": [],
+        "longTaskTotal": 0
+      }
+    }
+  ],
+  "focusedTests": {
+    "passed": 34,
+    "assertions": 238
+  },
+  "finalHomeChecks": [
+    {
+      "width": 1365,
+      "overflow": false,
+      "fonts": "loaded",
+      "family": "Cairo, Tahoma, sans-serif",
+      "categories": [
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        }
+      ],
+      "gsap": true,
+      "morph": true,
+      "tilt": false,
+      "venomReady": true,
+      "webgl": true,
+      "fallback": false,
+      "longTasks": [
+        {
+          "start": 113,
+          "ms": 171
+        },
+        {
+          "start": 316,
+          "ms": 2028
+        },
+        {
+          "start": 2345,
+          "ms": 71
+        },
+        {
+          "start": 2954,
+          "ms": 122
+        },
+        {
+          "start": 14653,
+          "ms": 74
+        }
+      ],
+      "contact": [
+        {
+          "url": "http://127.0.0.1:8000/contact-experience/index.html",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "url": "http://127.0.0.1:8000/contact-experience/index.html",
+          "target": "_blank",
+          "rel": ""
+        }
+      ],
+      "name": "home",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "fonts": "loaded",
+      "family": "Cairo, Tahoma, sans-serif",
+      "categories": [
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        }
+      ],
+      "gsap": true,
+      "morph": true,
+      "tilt": false,
+      "venomReady": true,
+      "webgl": true,
+      "fallback": false,
+      "longTasks": [
+        {
+          "start": 310,
+          "ms": 637
+        }
+      ],
+      "contact": [
+        {
+          "url": "http://127.0.0.1:8000/contact-experience/index.html",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "url": "http://127.0.0.1:8000/contact-experience/index.html",
+          "target": "_blank",
+          "rel": ""
+        }
+      ],
+      "name": "home",
+      "errors": []
+    }
+  ],
+  "launcher": {
+    "started": true,
+    "homepage": 200,
+    "noPhpStartupErrors": true
+  },
+  "limitations": [
+    "Single-machine individual timings, no concurrency or all-write benchmark",
+    "Cold artwork bytes unchanged",
+    "WebGL context creation retains a device-dependent startup cost",
+    "Old-laptop source folder unavailable for geometry baseline"
+  ]
+}

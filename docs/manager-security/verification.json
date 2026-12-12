@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-25",
+  "phpunit": {
+    "tests": 69,
+    "assertions": 854,
+    "errors": 0,
+    "failures": 0
+  },
+  "manager_browser_checks": 20,
+  "visual_comparison_cases": 40,
+  "measured_visual_differences": 0,
+  "original_css_files_unchanged": 21,
+  "external_frontend_files_unchanged": 198,
+  "manager_enrollment_optional": true,
+  "enabled_accounts_still_challenged": true,
+  "owner_requirement_preserved_across_portals": true,
+  "owner_wrong_portal_handled": true,
+  "old_owner_recovery_codes_not_consumed_by_manager_challenges": true,
+  "mysql_mutations_this_step": false,
+  "real_account_secrets_automatically_reset": false,
+  "floors_and_stores_mutations_connected": false
+}

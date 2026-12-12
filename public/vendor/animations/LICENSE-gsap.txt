@@ -1,0 +1,4 @@
+GSAP 3.15.1 and MorphSVGPlugin 3.15.1
+Copyright information and proprietary notices are retained in the distributed JavaScript headers.
+Standard No Charge GSAP License: https://gsap.com/standard-license/
+Official installation and plugin distribution: https://gsap.com/docs/v3/Installation/

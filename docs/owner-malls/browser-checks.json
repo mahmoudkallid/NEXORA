@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-24",
+  "browser": "Chrome headless",
+  "database": "disposable SQLite; real MySQL records untouched",
+  "checks": [
+    "mall directory uses server records and ignores legacy local mall overrides",
+    "existing add form saves Arabic mall fields to SQL and fits the phone viewport",
+    "existing name and city search filters the server-backed mall list",
+    "duplicate name and city are rejected without closing the form or losing input",
+    "editing uploads a real PNG and displays its protected server cover",
+    "editing other fields preserves the previously uploaded cover",
+    "stale modal edits receive a conflict and preserve the draft instead of overwriting newer data",
+    "pause and the existing Undo button both update the server state",
+    "archive filtering and restoration retain the same SQL record and uploaded cover",
+    "mall changes survive browser storage removal and a fresh server-rendered page",
+    "real HTTP rejects a mall write without a CSRF token",
+    "mall cards and details render at desktop width without horizontal overflow"
+  ]
+}

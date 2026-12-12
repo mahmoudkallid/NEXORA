@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-10",
+  "database": "isolated fixture; runtime MySQL unchanged",
+  "checks": [
+    {
+      "width": 1365,
+      "locale": "ar",
+      "drawn": {
+        "text": "ابدأ التسوق الآن",
+        "direction": "rtl"
+      },
+      "aria": "ابدأ التسوق الآن",
+      "text": "ابدأ التسوق الآن",
+      "href": "#categories",
+      "box": {
+        "width": 163.5,
+        "height": 47
+      },
+      "webgl": true,
+      "overflow": false
+    },
+    {
+      "width": 1365,
+      "locale": "en",
+      "drawn": {
+        "text": "Start shopping",
+        "direction": "ltr"
+      },
+      "aria": "Start shopping",
+      "text": "Start shopping",
+      "href": "#categories",
+      "box": {
+        "width": 151.96875,
+        "height": 47
+      },
+      "webgl": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "drawn": {
+        "text": "Start shopping",
+        "direction": "ltr"
+      },
+      "aria": "Start shopping",
+      "text": "Start shopping",
+      "href": "#categories",
+      "box": {
+        "width": 151.96875,
+        "height": 47
+      },
+      "webgl": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "locale": "ar",
+      "drawn": {
+        "text": "ابدأ التسوق الآن",
+        "direction": "rtl"
+      },
+      "aria": "ابدأ التسوق الآن",
+      "text": "ابدأ التسوق الآن",
+      "href": "#categories",
+      "box": {
+        "width": 141.125,
+        "height": 42
+      },
+      "webgl": true,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "syntax": "node --check passed",
+  "localeFeatureTest": "1 passed; 11 assertions",
+  "visualCheck": "English Start shopping visible on actual WebGL after locale switch and settled animation",
+  "baselineLimit": "Original laptop frontend folder is missing; full geometry harness returns Not found. Native current-page AR/EN checks passed at 1365/390.",
+  "scratchCleanup": "Temporary browser/SQL fixtures and newly generated parity cache removed"
+}

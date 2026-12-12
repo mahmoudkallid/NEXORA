@@ -1,0 +1,158 @@
+/* Original "Login Page Backgrounds" template, scoped to fulfillment sign-in only.
+   Structure, wallpaper (bg9.jpg), glass panel, input proportions and layout follow
+   the attached source. Only brand colors, Arabic typography and form labels differ. */
+.fulfillment-template-login,
+.fulfillment-template-login * { box-sizing: border-box; }
+.fulfillment-template-login {
+  margin: 0;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  background: url("./login-bg9.jpg") no-repeat center;
+  background-size: cover;
+  color: #fff;
+  font-family: "Cairo", Tahoma, Arial, sans-serif;
+}
+.fulfillment-template-login .fulfillment-glass-wrapper {
+  width: 420px;
+  max-width: 100%;
+  background: transparent;
+  border: 2px solid rgba(242, 215, 166, .58);
+  backdrop-filter: blur(11px);
+  -webkit-backdrop-filter: blur(11px);
+  color: #fff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 16px 44px rgba(20, 6, 16, .2);
+}
+.fulfillment-template-login h1 {
+  font-size: 32px;
+  line-height: 1.55;
+  text-align: center;
+  color: #fff9ee;
+  letter-spacing: 0;
+  margin: 0;
+}
+.fulfillment-template-login .fulfillment-login-subtitle {
+  margin: 0;
+  text-align: center;
+  color: #f3d6a8;
+  font-size: 12px;
+  font-weight: 700;
+}
+.fulfillment-template-login .input-box {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 30px 0;
+}
+.fulfillment-template-login .input-box input {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  background: transparent;
+  border: 2px solid rgba(255,255,255,.35);
+  outline: none;
+  border-radius: 40px;
+  font-size: 15px;
+  color: #fff;
+  padding: 10px 20px 10px 48px;
+  font-weight: 600;
+  box-shadow: none;
+  transition: border-color .2s ease;
+}
+.fulfillment-template-login .input-box input::placeholder { color: #fff8f1; opacity: .96; }
+.fulfillment-template-login .input-box input:focus { border-color: #e8c184; }
+.fulfillment-template-login .input-box svg {
+  position: absolute;
+  left: 19px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 19px;
+  height: 19px;
+  color: #f7dec1;
+  pointer-events: none;
+}
+.fulfillment-template-login .remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  margin: -15px 0 15px;
+}
+.fulfillment-template-login .remember-forgot label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+}
+.fulfillment-template-login .remember-forgot label input {
+  width: 14px;
+  height: 14px;
+  min-height: 0;
+  accent-color: #d1a45b;
+  margin: 0;
+}
+.fulfillment-template-login .remember-forgot a,
+.fulfillment-template-login .register-link a {
+  color: #ffe4ba;
+  text-decoration: none;
+}
+.fulfillment-template-login .remember-forgot a:hover { text-decoration: underline; }
+.fulfillment-template-login .btn {
+  width: 100%;
+  height: 45px;
+  min-height: 45px;
+  background: #f4d9aa;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
+  cursor: pointer;
+  font-size: 15px;
+  color: #641b32;
+  font-weight: 800;
+  padding: 0 12px;
+  display: block;
+  transition: background-color .2s ease, color .2s ease;
+}
+.fulfillment-template-login .btn:hover { background: #fff0d1; color: #651d36; transform: none; }
+.fulfillment-template-login .register-link {
+  font-size: 13px;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+.fulfillment-template-login .register-link p {
+  margin: 0;
+  color: #fff8eb;
+}
+.fulfillment-template-login .register-link strong { color: #ffdc9e; }
+.fulfillment-template-login .fulfillment-login-error:not([hidden]) {
+  background: rgba(96,12,31,.88);
+  color: white;
+  border: 1px solid #ffacb8;
+  border-radius: 6px;
+  margin: -5px 0 12px;
+  padding: 6px 10px;
+  text-align: center;
+  font-size: 12px;
+}
+@media(max-width: 460px){
+  .fulfillment-template-login { padding: 14px; }
+  .fulfillment-template-login .fulfillment-glass-wrapper { padding: 26px 24px; }
+  .fulfillment-template-login h1 { font-size: 27px; }
+}
+@media(max-width: 340px){
+  .fulfillment-template-login .fulfillment-glass-wrapper { padding: 24px 17px; }
+  .fulfillment-template-login .remember-forgot { font-size: 11px; }
+}
+@media(prefers-reduced-motion: reduce){
+  .fulfillment-template-login * { transition: none!important; }
+}

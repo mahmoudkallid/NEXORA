@@ -1,0 +1,239 @@
+{
+  "moved_pages": {
+    "customer/auth.html": "front/customer/auth.blade.php",
+    "customer/account.html": "front/customer/account.blade.php",
+    "customer/cart.html": "front/customer/cart.blade.php",
+    "customer/checkout.html": "front/customer/checkout.blade.php",
+    "customer/orders.html": "front/customer/orders.blade.php",
+    "customer/tracking.html": "front/customer/tracking.blade.php",
+    "customer/success.html": "front/customer/success.blade.php",
+    "owner/index.html": "dashboard/pages/owner/index.blade.php",
+    "owner/neon-login.html": "dashboard/pages/owner/login.blade.php",
+    "admin/index.html": "dashboard/pages/admin/index.blade.php",
+    "vendor/index.html": "user/pages/vendor/index.blade.php",
+    "mall/index.html": "front/catalog/mall.blade.php",
+    "mall/store.html": "front/catalog/store.blade.php",
+    "mall/product.html": "front/catalog/product.blade.php",
+    "fulfillment/index.html": "dashboard/pages/fulfillment/index.blade.php"
+  },
+  "updated_scripts": {
+    "customer/auth-bridge.js": {
+      "sha256": "a3fab9f15fbb31ea18bab25fe44715dd26e7d88aeae3dfeadfdaa34fe0ba3a69",
+      "original_sha256": "15f83c85fc15333053b6cd36ecd113c65f29d0d34db60bb0b6524091aa951462",
+      "reason": "Final integrated catalog, scoped map navigation and recovery; original CSS, assets, layout and motion retained."
+    },
+    "customer/account.js": {
+      "sha256": "d06f791d08423bc5098dda1a846ec0a872ff9906b8f3a97d1d1ec81bde30b9f5",
+      "original_sha256": "e53e7c7f49568cd4522828e1995232f52c2088be3a4f9737ee078cd22c6c76f8",
+      "reason": "Persist cart/favorites through Laravel sessions and account-scoped SQL; await successful server writes, retain existing components, CSS and motion, and preserve legacy prototype storage."
+    },
+    "customer/model.js": {
+      "sha256": "c1615d01d11fd1e738b919333f1302b99e662f82bdaf040059d2ea5eb43c4b26",
+      "original_sha256": "5dac45aa371901a3b2748e122844c040fb1994eaeedaa72678d227c5279edbda",
+      "reason": "Server delivery and exact cash collection, manager-only cancellation, terminal stock reservations and honest pending financial reporting; original CSS and motion preserved."
+    },
+    "script.js": {
+      "sha256": "7523aa84c0f6cb589150a218ad41b1d1b3a394f2ca18973d4e26c6a87eb83bf0",
+      "original_sha256": "9d9f4ed68b4b3c46d201c466a8d8628d3b81894044758b750760cc9fa4801122",
+      "reason": "Persist cart/favorites through Laravel sessions and account-scoped SQL; await successful server writes, retain existing components, CSS and motion, and preserve legacy prototype storage."
+    },
+    "owner/app.js": {
+      "sha256": "87ab35d2480cb586b1a4e6b25c3e6c59a91a475bb64a09557654064a79c66a21",
+      "original_sha256": "dc3726484407da1d26e5b69a0df1422218d21fe0afed1f441acbf59a73646aa6",
+      "reason": "Owner manager controls reflect optional manager 2FA; the existing owner/mall integration and layout are preserved.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained.",
+      "translation_integration": "Localized text inputs only; retain original animation algorithm/colors and preserve source names. No CSS changes."
+    },
+    "owner/neon-lamp.js": {
+      "sha256": "7cb2ded970db341df9ee53e8bacbde82e2ed4d9323a3f0e29e10464a81e42ff8",
+      "original_sha256": "b61df0bcd737f2e9310944fb409487863dc2cc8e52cb2fa86208877d6b62a50e",
+      "reason": "Replace demo owner login/session checks with Laravel authentication; original animation and styling logic is retained."
+    },
+    "owner/data.js": {
+      "sha256": "49b9248503014f6612cb7a4397444463a6cea8c02e65ffa706467233131e3e4c",
+      "original_sha256": "4f2219188e29c4eb37d26b9ffd634b612b5512221edb9524ff9b7538d572a0b1",
+      "reason": "Real owner mall records remain usable when unrelated legacy demo registers are invalid. Prototype bytes are preserved; no SQL data is replaced.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained."
+    },
+    "owner/views.js": {
+      "sha256": "c1b5d8834c73a69a167e14799d1204e6c2b0b0e183742a08b93d5d2ad70abc5d",
+      "original_sha256": "da4190d1be2bf2c969cf01226ae714a7f1268fd5ca70b13e4c93c6ac4d386bf5",
+      "reason": "Connect mall manager account creation, Laravel admin sessions and mandatory 2FA; scope dashboard records to the manager mall; rename recoverable deletion labels. Preserve original CSS and Panda motion.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained."
+    },
+    "owner/analytics.js": {
+      "sha256": "14fca4f9c4a4bd7e9ba39d0050a36cd6d0142104c743156e5f135f451dd564dc",
+      "original_sha256": "a54a82684f7cf2a9d403aca79a34813a7142921ff103b6ecc71dcc6cf955c714",
+      "reason": "Connect mall manager account creation, Laravel admin sessions and mandatory 2FA; scope dashboard records to the manager mall; rename recoverable deletion labels. Preserve original CSS and Panda motion.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained.",
+      "translation_integration": "Localize static CSV report headers/status labels only; preserve original record names, money values and formula escaping."
+    },
+    "admin/shell.js": {
+      "sha256": "a82e76493d332c25082a205c1270204eaf8e0867a25e67b86710eb44cb58de64",
+      "original_sha256": "dd3bb0dab9279b1233f4cde76339d89c6c401b4a69718ea6fd39fcb312594b82",
+      "reason": "Connect SQL checkout, customer order snapshots, store preparation and mall delivery settings; preserve approved markup, CSS and motion.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained.",
+      "translation_integration": "Localized text inputs only; retain original animation algorithm/colors and preserve source names. No CSS changes."
+    },
+    "admin/registry.js": {
+      "sha256": "e8b96f40a0320bffa5add47fc07b3e21bc57f646f80763aaa89df4b00f756553",
+      "original_sha256": "e65a4c289577d87ee51caeef1e6c52cac4baface3afcd3a933039fd2fd98b099",
+      "reason": "SQL contracts, immutable commission snapshots, delivered vendor earnings and scoped cash payout history; preserve original CSS, component structure and motion."
+    },
+    "admin/metrics.js": {
+      "sha256": "0e2cbb3f29acd844da4b27743efbb1840bb4064b26f1b0b746e8511141aa801e",
+      "original_sha256": "ef49ee525f3173d9452019d1a94f3fe3cf846a1443c60dc045aefdad13c869c8",
+      "reason": "SQL contracts, immutable commission snapshots, delivered vendor earnings and scoped cash payout history; preserve original CSS, component structure and motion.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained."
+    },
+    "admin/reports.js": {
+      "sha256": "5eb9cefdb03e744c1fa1a151574fcd2f98f9254b3b1e0ee804a3e0ce0befc26c",
+      "original_sha256": "0104a5e44508ce57830437ed84fd71662bfb80bd21643a94489f98044b1cc806",
+      "reason": "SQL contracts, immutable commission snapshots, delivered vendor earnings and scoped cash payout history; preserve original CSS, component structure and motion.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained.",
+      "translation_integration": "Localize static CSV report headers/status labels only; preserve original record names, money values and formula escaping."
+    },
+    "admin/operations.js": {
+      "original_sha256": "5ed2b92a674034f022e23a48f1b4386b66e668aa364bef91041e0753278332e7",
+      "sha256": "c25c7e0134bcb326332bb870f2430f8e01c438334a9bfad402bc9437901c1c93",
+      "reason": "SQL contracts, immutable commission snapshots, delivered vendor earnings and scoped cash payout history; preserve original CSS, component structure and motion.",
+      "translation_integration": "Preserve source record names in administrative forms and lists; UI labels and published content have separate translations. No CSS changes."
+    },
+    "vendor/app.js": {
+      "original_sha256": "1efd5bf76eec0700845852b15960ce4dc8e86dedd6fc51e0d65a9dfdf39a44ef",
+      "sha256": "05a53ac726ce9478057a33f1a61962289f6a0ab3981dc05ffa76e2e1b00ca17e",
+      "reason": "Connect SQL checkout, customer order snapshots, store preparation and mall delivery settings; preserve approved markup, CSS and motion.",
+      "translation_integration": "Preserve source record names in administrative forms and lists; UI labels and published content have separate translations. No CSS changes."
+    },
+    "vendor/adapter.js": {
+      "sha256": "629ab91c2dc99cc1d3add159176fe4e3b951c7145eaba82c59f6c2e478b33389",
+      "original_sha256": "cc44230274ba2944c5edf7463d4109ef378e2ffaeae02ad8afbd101d04887a33",
+      "reason": "Publish active SQL malls, stores and products through the approved catalog components; bypass local demo overlays, preserve CSS and animation logic. Draft cart/favorites remain local and cannot create SQL orders.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained."
+    },
+    "vendor/ledger.js": {
+      "original_sha256": "5cc423bf8f4182f417f8e7a45bd0bc9e3bfdf205ed837920e52f323b496faf83",
+      "sha256": "f05171536f5120f20052d6143759e8095fb79ba36735c2abf636df72c2a227ad",
+      "reason": "SQL contracts, immutable commission snapshots, delivered vendor earnings and scoped cash payout history; preserve original CSS, component structure and motion."
+    },
+    "vendor/analytics.js": {
+      "original_sha256": "3ce60d84679ed6908c1683f83174f9e68ba7dcf8000bab3ef397f4694d7e678c",
+      "sha256": "d5542a7660d667e666057c024310979befc696486f8ad719c6d4c07bfb7080ce",
+      "reason": "SQL contracts, immutable commission snapshots, delivered vendor earnings and scoped cash payout history; preserve original CSS, component structure and motion."
+    },
+    "vendor/manage.js": {
+      "original_sha256": "019bf358fd027dcb26d366c974ed8bc605e4a064450bf30b8dd49db0934a6a88",
+      "sha256": "7a6255abc0784738cf65bf6011c774ba263f9df00594a1ffcb0c63e4da10a7e8",
+      "reason": "Scoped SQL products, option inventory, validated private image uploads and permission controls in existing vendor forms. Original CSS and animations preserved.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained.",
+      "translation_integration": "Preserve source record names in administrative forms and lists; UI labels and published content have separate translations. No CSS changes."
+    },
+    "mall/mall-data.js": {
+      "sha256": "939b4e91921f5a44c43252ce2b31c06fef9dbd0ae26a9bfd335c98ca39d24b9b",
+      "original_sha256": "23bc8d9302717b7383a2f398f16218f4ecd8a4030723105dd28f0fc4bf6e91b5",
+      "reason": "Publish active SQL malls, stores and products through the approved catalog components; bypass local demo overlays, preserve CSS and animation logic. Draft cart/favorites remain local and cannot create SQL orders."
+    },
+    "mall/mall.js": {
+      "sha256": "6ea8c4746e4b4a8b7b2bb3ca258d6a92564577f8b1d164ae7ded32dc0ae79649",
+      "original_sha256": "a5b4b9a7442d1331ebcc2fe1acfa78bd7d8e9e9e8760d8fb41b1ca4e8ff793e0",
+      "reason": "Final integrated catalog, scoped map navigation and recovery; original CSS, assets, layout and motion retained.",
+      "translation_integration": "Keep SQL content names/descriptions out of global UI-word substitution; per-record translations come from Laravel. No CSS changes."
+    },
+    "store-experience/data/catalog.js": {
+      "sha256": "8f3dc61c20e8de1089327602b68b3019e2df5e4da59482f69140a01ed91a0c97",
+      "original_sha256": "1a365a88eb6ae21db8841c3bfd8ab36f5f40308425d0edac05a16f33a5fc3f5b",
+      "reason": "Publish active SQL malls, stores and products through the approved catalog components; bypass local demo overlays, preserve CSS and animation logic. Draft cart/favorites remain local and cannot create SQL orders.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained."
+    },
+    "store-experience/js/experience-v2.js": {
+      "sha256": "647e517f8aa2ff5640a966e02b2a9d7e94d2ba1ca522c86b72fa91bd43348a6e",
+      "original_sha256": "3b91a86c3fd24571e38640705ac2d7298e24249d49aa5662a72921c3b70a32f7",
+      "reason": "Connect published SQL catalog records and navigation with approved markup, CSS and animation behavior preserved."
+    },
+    "store-experience/js/mall-bridge.js": {
+      "sha256": "22a3b75a70c6e2143b57d8ed36317e0b4494b3cdc1913ed62397598a7f52d638",
+      "original_sha256": "505833a87776fef23f3257dfef1dcec633adc0dc6507891eba7f65092633e27c",
+      "reason": "Final integrated catalog, scoped map navigation and recovery; original CSS, assets, layout and motion retained."
+    },
+    "store-experience/js/product.js": {
+      "sha256": "59b588af5a1f59617abc9352089f39317a2a1ac2b1c5e9887f9e99d117e2e2a5",
+      "original_sha256": "48e57ce1cdfb00766f3afa7c80f5c7f8b6254b85f8c9befa096fba95a3d7f9c0",
+      "reason": "Publish active SQL malls, stores and products through the approved catalog components; bypass local demo overlays, preserve CSS and animation logic. Draft cart/favorites remain local and cannot create SQL orders.",
+      "translation_integration": "Scoped content translation display and preservation of original editable source values; no CSS changes."
+    },
+    "store-experience/js/state.js": {
+      "sha256": "7c1d72e90d68e26af8d6b4dcf7340487e03248152e44630eb7927721f332bc00",
+      "original_sha256": "f0073a5044baa2e1979b69ff7727428683995f58f3da90570b85c33300c74bf9",
+      "reason": "Connect SQL checkout, customer order snapshots, store preparation and mall delivery settings; preserve approved markup, CSS and motion."
+    },
+    "store-experience/js/store.js": {
+      "sha256": "92c8ebb877fb5d7de37e111f2d3795030964eb4c088a30d716ab9697a5ac7b8d",
+      "original_sha256": "5d1666c350974f0ff56b87b83f10119ae499a48304f33963d01d7c5d21751a17",
+      "reason": "Connect published SQL catalog records and navigation with approved markup, CSS and animation behavior preserved.",
+      "translation_integration": "Scoped content translation display and preservation of original editable source values; no CSS changes."
+    },
+    "store-experience/js/ui.js": {
+      "sha256": "9b93035ede95a853c33eeb7170202f871af345b85265bedb5fe65a5727ec66e2",
+      "original_sha256": "a43ba5b98ae61bb08f5a5aa93087085e5e2f717d7028a5cfd526f507b0be6272",
+      "reason": "Final integrated catalog, scoped map navigation and recovery; original CSS, assets, layout and motion retained.",
+      "translation_integration": "Keep SQL content names/descriptions out of global UI-word substitution; per-record translations come from Laravel. No CSS changes."
+    },
+    "customer/view.js": {
+      "sha256": "92eb028a98101b7911c1803b9d93e25aed715952490abe7c2e32476acae611d8",
+      "original_sha256": "01564e1e3d053db6fb771f6d923a747892cf8e2e7ae1391c0f708e8166d96f34",
+      "reason": "Connect SQL checkout, customer order snapshots, store preparation and mall delivery settings; preserve approved markup, CSS and motion."
+    },
+    "venom-button.js": {
+      "sha256": "e5cbf9e275f379cc4c4dfc2e824787fd9dea88d43e46c66d5d64a9c3893d83bd",
+      "original_sha256": "6045d78893d9fe52fa7ff31699ad8695651ddca032a3def4d049d87759131a67",
+      "reason": "Initialize existing label dimensions before the no-WebGL fallback calls layoutButton; no numeric values or animation behavior changed."
+    },
+    "customer/shop.js": {
+      "sha256": "bb5ad187ad4bbf8a40f74fd83c8fcedf988020a681655cfd390969926ff3d75a",
+      "original_sha256": "b03605631d246a3cf354e2b2a93cbd53d9be54fb8554e3eaca51e723c0d9f605",
+      "reason": "Connect SQL checkout, customer order snapshots, store preparation and mall delivery settings; preserve approved markup, CSS and motion."
+    },
+    "customer/orders.js": {
+      "original_sha256": "73bd3ea02901d5ad24542726d963ae8ff2043f9da897f49daed18255a2f48acc",
+      "reason": "Server delivery and exact cash collection, manager-only cancellation, terminal stock reservations and honest pending financial reporting; original CSS and motion preserved.",
+      "sha256": "019933b759d9784df83dff40e59ac69244bb437c51936f4813ba99a04cad623b"
+    },
+    "fulfillment/portal.js": {
+      "original_sha256": "2ff1b0ece3c8bde49af3ecafe79d16d5583f12f0b716f73044cc7a36b24d678d",
+      "sha256": "4b1f30322e591c6da971c815acb0dd6443d21e4e34446fed5bdb52146b6b1911",
+      "reason": "Server delivery and exact cash collection, manager-only cancellation, terminal stock reservations and honest pending financial reporting; original CSS and motion preserved.",
+      "operations_integration": "Stage 2: SQL offers, scoped notices, administrative settings and operational reports; existing CSS retained."
+    },
+    "fulfillment/store.js": {
+      "original_sha256": "0af14d3b2cfd86694829700caff83554afea53ddc7cf7f036b842e5584d97d7e",
+      "sha256": "288c80cb458d93d4e973e153ed03b7bb292d4e987c62c148841e94b83fc36402",
+      "reason": "Server delivery and exact cash collection, manager-only cancellation, terminal stock reservations and honest pending financial reporting; original CSS and motion preserved."
+    },
+    "thunder-text-animation.js": {
+      "sha256": "30aef2ccfc3fce684b02e8c61ceab4b97b5d390f50adb533573803ceba944ffa",
+      "translation_integration": "Localized text inputs only; retain original animation algorithm/colors and preserve source names. No CSS changes."
+    }
+  },
+  "reason": "Move customer pages behind Laravel routes; replace browser demo identity with server sessions and persist profile updates. All original CSS and animation scripts are unchanged.",
+  "updated_views": {
+    "resources/views/front/pages/index.blade.php": "a537266afe7969aebe10045856e1426dcf3cebfc4f4ff30c5fbcf8ced8885770",
+    "resources/views/layouts/website/front.blade.php": "3d33be3599b20da2b825d3b8fd49a3eb1390037072747d64467c2a6ff5cb2614",
+    "resources/views/layouts/website/customer.blade.php": "27828bee738fa59df9cfd423f75487d23158bc240731973f8fd9b47d99dc0d48",
+    "resources/views/front/catalog/mall.blade.php": "43efc432ebc8fc6d24d624947c7f622f14bcd16ad03db3fcb210a10bc4167511",
+    "resources/views/front/catalog/store.blade.php": "fcf28efc8c4377263c838ede2ce66fa63018fa2809fe7f051dccc7682366c136",
+    "resources/views/front/catalog/product.blade.php": "38c5f773ed0908e20e2ba7390f82d0b2dea7247c4aa555a1f56bbdbb8c1c205c",
+    "resources/views/front/catalog/search.blade.php": "697ebdc46f796378f63a027d3c36d6ab8665d89b22d00684039cbfe0098f5fcc",
+    "resources/views/front/catalog/_state.blade.php": "ccc4d4e2392b8ea581a34e04e3bd4b710bcabb6cf7acf2d56ea0bae18d50b3b7",
+    "resources/views/components/shopping-state.blade.php": "17f668029d442319988865ed757d95f433ea09f42d09f347de953f6bbfcc56a1",
+    "resources/views/front/customer/cart.blade.php": "8ffaf89f52f11176e392ad2651ef9aed24a2af37b1088abbb0b7fdf38dfad1bd",
+    "resources/views/front/customer/orders.blade.php": "230c432a83ea2a15b71efe13a8b700df794dee1a199470a78b8d932f1d60f728",
+    "resources/views/layouts/dashboard/admin.blade.php": "c7dc56a75bd97493554920e8ccf35ab9918bfc75bf7bc552b3c6f5a7b010b006"
+  },
+  "operations_new_script": "public/notices.js: authenticated persisted notices, actor-scoped polling; no prototype identities.",
+  "translation_script": "public/localization.js: session locale, UI dictionary and scoped reviewed AI/editor; identifiers, input values, prices and inventory remain authoritative.",
+  "final_new_script": "public/customer/password.js: scoped customer recovery forms; native Laravel tokens and existing animated template.",
+  "final_map_scripts": [
+    "public/admin/map-assignments.js",
+    "public/mall/map-records.js"
+  ]
+}

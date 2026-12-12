@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "database": "disposable SQLite",
+  "contexts": 5,
+  "real_local_ai": true,
+  "suggestion": "Demand product.",
+  "checks": [
+    "existing homepage language switch saves English through Laravel and preserves its animation control",
+    "English preference survives customer login without changing form identifiers",
+    "English customer account remains within a 390px viewport",
+    "translation editor opens above the original product form and retains Arabic input values",
+    "real offline neural inference returns an editable English suggestion through the protected Laravel endpoint",
+    "reviewed suggestion saves independently without overwriting the Arabic product form",
+    "English catalog reads the published per-record translation with the original numeric price",
+    "favorite accessibility labels remain English after live state updates",
+    "English storefront, settings and translation dialog fit the mobile viewport",
+    "a second vendor cannot open another store product translation",
+    "mall manager floor translation uses the existing scoped editor",
+    "English manager settings remain within desktop and mobile viewports",
+    "owner mall translations remain behind owner permissions and verified 2FA",
+    "English owner settings preserve the template and fit both viewports",
+    "English CSV localizes report headings and statuses while retaining SQL names and numeric values",
+    "changing the Arabic source prevents serving an outdated English translation or substituting UI words inside a content name",
+    "switching back restores original Arabic direction and source values",
+    "no uncaught JavaScript exceptions across five independent browser contexts"
+  ],
+  "exceptions": []
+}

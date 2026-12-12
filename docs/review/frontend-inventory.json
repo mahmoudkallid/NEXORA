@@ -1,0 +1,1338 @@
+{
+  "root": "C:\\Users\\MAHMOUD\\Desktop\\ملفاتي\\فرونت\\NEXORA-PHASE8-OWNER-NEON-LAMP-LOGIN-INTEGRATED\\NEXORA-PHASE4-AUTH-MOVING-BORDER-ONLY-FIX\\NEXORA-PHASE3-IMAGES-FULLY-VISIBLE-FIXED\\NEXORA-PHASE3\\nexora-frontend",
+  "hash_source": "filesystem",
+  "files": [
+    {
+      "path": "admin/admin.css",
+      "bytes": 4903,
+      "sha256": "34b1d1d00042785e42a0b54c50d7b85612cf37607858fd797e878fd8f749a612",
+      "category": "frontend-source",
+      "lines": 7
+    },
+    {
+      "path": "admin/index.html",
+      "bytes": 1245,
+      "sha256": "9ee091d12e835a22f44cd0baa21a575ae9b74102fb0690e5bb65856571c7feb2",
+      "category": "frontend-source",
+      "lines": 6
+    },
+    {
+      "path": "admin/metrics.js",
+      "bytes": 3738,
+      "sha256": "ef49ee525f3173d9452019d1a94f3fe3cf846a1443c60dc045aefdad13c869c8",
+      "category": "frontend-source",
+      "lines": 54
+    },
+    {
+      "path": "admin/operations.js",
+      "bytes": 11881,
+      "sha256": "5ed2b92a674034f022e23a48f1b4386b66e668aa364bef91041e0753278332e7",
+      "category": "frontend-source",
+      "lines": 52
+    },
+    {
+      "path": "admin/panda-login.css",
+      "bytes": 6944,
+      "sha256": "5be8b33d8b7a8d8abe6eee617665f1920335ab34f2d9b8e054f7089be25f3997",
+      "category": "frontend-source",
+      "lines": 269
+    },
+    {
+      "path": "admin/panda-login.js",
+      "bytes": 2501,
+      "sha256": "09c99ebc8e9fb6310baf6e8b22e8f668e5df5bb2e70de69a166ba0746382b001",
+      "category": "frontend-source",
+      "lines": 84
+    },
+    {
+      "path": "admin/registry.js",
+      "bytes": 6361,
+      "sha256": "e65a4c289577d87ee51caeef1e6c52cac4baface3afcd3a933039fd2fd98b099",
+      "category": "frontend-source",
+      "lines": 78
+    },
+    {
+      "path": "admin/reports.js",
+      "bytes": 13599,
+      "sha256": "0104a5e44508ce57830437ed84fd71662bfb80bd21643a94489f98044b1cc806",
+      "category": "frontend-source",
+      "lines": 60
+    },
+    {
+      "path": "admin/shell.js",
+      "bytes": 10657,
+      "sha256": "dd3bb0dab9279b1233f4cde76339d89c6c401b4a69718ea6fd39fcb312594b82",
+      "category": "frontend-source",
+      "lines": 104
+    },
+    {
+      "path": "assets/about-nexora-mall-art.jpg",
+      "bytes": 112608,
+      "sha256": "8a3918d4ca6acb134ba51d10cf9abf187119026d8a082368294b0f1972e3fe34",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-beauty-foreground.png",
+      "bytes": 356459,
+      "sha256": "ab8f64297c02b1936098b41636c8870157aea19ed01486030d131c20d49b1992",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-beauty.jpg",
+      "bytes": 67988,
+      "sha256": "d90c5f138a6b0dd4c2d08bba7b839924e1101a2a2b6e7a61d499ae97ca7ffa5a",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-electronics-foreground.png",
+      "bytes": 401038,
+      "sha256": "8362255ba16a87eca66bb9b98f1452265358b637f8912b3943ec2e3d888cb476",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-electronics.jpg",
+      "bytes": 72483,
+      "sha256": "2934f75c3be291e2e33774f1b8166aba1a362f53cb9d0f73dc7cd628f8790a30",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-fashion-foreground.png",
+      "bytes": 368091,
+      "sha256": "42814f33fd22a0bb966baeca43179a3c07b62c54442f649581d5db2dc4ca998a",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-fashion.jpg",
+      "bytes": 66228,
+      "sha256": "bd40937c3d62513c57663f2077abc1b58d89e8e2f3df32dacce83635b8b9bb90",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-food-foreground.png",
+      "bytes": 432411,
+      "sha256": "753d99f85111e84378cebcebb0ad9bef70b105a8a58503dbfc01e1883abe540e",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-food.jpg",
+      "bytes": 76716,
+      "sha256": "3e0d78a9f238478bbe61591753cb0f37124d9e8b00c6b138cfa5f40408734931",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-home-foreground.png",
+      "bytes": 378102,
+      "sha256": "c8610454d1d2b5bf7f47d1699de4fa60936aaaecc4985c5bc0eab9438f00fb2e",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-home.jpg",
+      "bytes": 69424,
+      "sha256": "70cb1a576f3b1f24e7accb00b42e834a4f9a82be33ad937a6c2ce5d02d316f52",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-kids-foreground.png",
+      "bytes": 521170,
+      "sha256": "39f27a85f0f922ec1d057338081654b292aa78719ca65b9959bce42e5ea2ebee",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/category-kids.jpg",
+      "bytes": 88126,
+      "sha256": "dda204abd43ab5c84682753f62d983818361c0357bdc8fa2648341f31560d06f",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/how-to-shop-nexora-art.jpg",
+      "bytes": 86661,
+      "sha256": "8ce78deea8f4f1666e0acd0315944dda7cf9b6701512e172c1d69cb189d59b22",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/mall-discovery-feature.jpg",
+      "bytes": 688572,
+      "sha256": "b346f4c1a91c3af62df3f370fa9e00aed3fac654dc62c2ec244a36a99d393748",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/mall-discovery.jpg",
+      "bytes": 1053293,
+      "sha256": "759666fd59898f902e79bee7073c062bb5e91a4722f66146c097b0034b190f4b",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/mall-hero.jpg",
+      "bytes": 916844,
+      "sha256": "56e8baff062dd983c0457a24e330f3ec0dd6982a01d822c6e632b6eb86edd355",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/mall-map/index.html",
+      "bytes": 103416,
+      "sha256": "6fcc204f55426abe4b215d1cf2df503e3ffb06a108b78cec435f222c1a498d14",
+      "category": "frontend-source",
+      "lines": 2320
+    },
+    {
+      "path": "assets/mall-statistics-atrium.jpg",
+      "bytes": 112313,
+      "sha256": "e45577da67cc0cc2f4af61e3411cb75c97bbc3955de7f8a258aea1efb98635b1",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/mall_alhamra.png",
+      "bytes": 3029188,
+      "sha256": "f0596dc0ef912677c8fa95b10ca113c08d0a89912299fcb38c60ec0ac1fa4062",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/nexora-3d.html",
+      "bytes": 115601,
+      "sha256": "51e38eec7680ba33dbfbf0c7b9669e4de17e97dd2aeadd9c6115a5b53c85705c",
+      "category": "frontend-source",
+      "lines": 2312
+    },
+    {
+      "path": "assets/nexora-cursor.png",
+      "bytes": 3003,
+      "sha256": "28cb7106cab77999d58a3216a5f83417cfe6c9e4281100cb91e60c9a8a1af6ef",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/store-beauty.jpg",
+      "bytes": 126240,
+      "sha256": "7530d4f4273d0946b78e09c5fcd187ab331b9a588c3aad64012feb827f4993ba",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/store-fashion.jpg",
+      "bytes": 275004,
+      "sha256": "2a5e037920176f2f12fac179bcafe09708de7a12988ab35fd7a686e5a57b75ee",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/store-home.jpg",
+      "bytes": 137198,
+      "sha256": "dcb0ed2afdc51f9b644fc7bf9bda45e5877f851c544c50a849db88db7e83fcdf",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/store-tech.jpg",
+      "bytes": 51211,
+      "sha256": "22bff8804f2157641819a4879b925f4007b6dc258b2bc9f528f30fd3a24282b9",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/weather-cloud-soft.png",
+      "bytes": 1358179,
+      "sha256": "8fb7fda30a95728c59a88f8efb5a67429d175a5bd9fc9960d180201be724108d",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/weather-cloud-template.png",
+      "bytes": 1358179,
+      "sha256": "8fb7fda30a95728c59a88f8efb5a67429d175a5bd9fc9960d180201be724108d",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "assets/weather-cloud.png",
+      "bytes": 855302,
+      "sha256": "8030ddca897fc8457e645e78b5b8c38c3915b8a97488ba03e99f6d30bea4244f",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "contact-experience/index.html",
+      "bytes": 123480,
+      "sha256": "76cd56173725b306beb181e9250e612db98f5025ed0b9507c37d90f22f546e1f",
+      "category": "frontend-source",
+      "lines": 2706
+    },
+    {
+      "path": "customer/account.html",
+      "bytes": 1754,
+      "sha256": "e8a5c145dab5e0f4c22090884b245ba9dd1beb40cbb2a119ec0c71e60e7b2d25",
+      "category": "frontend-source",
+      "lines": 7
+    },
+    {
+      "path": "customer/account.js",
+      "bytes": 3545,
+      "sha256": "e53e7c7f49568cd4522828e1995232f52c2088be3a4f9737ee078cd22c6c76f8",
+      "category": "frontend-source",
+      "lines": 34
+    },
+    {
+      "path": "customer/auth-bridge.js",
+      "bytes": 4708,
+      "sha256": "15f83c85fc15333053b6cd36ecd113c65f29d0d34db60bb0b6524091aa951462",
+      "category": "frontend-source",
+      "lines": 86
+    },
+    {
+      "path": "customer/auth-template.css",
+      "bytes": 12461,
+      "sha256": "b41fe84f29b78ecf4271a104660094072151ae6c7fbf91fe20061e31d5a5dcc9",
+      "category": "frontend-source",
+      "lines": 450
+    },
+    {
+      "path": "customer/auth-template.js",
+      "bytes": 1039,
+      "sha256": "e469579e85aa359d4670c5dfe9d1e2b8e21e050e1ac3dcb313159f27db187165",
+      "category": "frontend-source",
+      "lines": 22
+    },
+    {
+      "path": "customer/auth.html",
+      "bytes": 6171,
+      "sha256": "53b5cf2b55a1f34faa8940b8baa79d53b31ad12ce4249eb26ecf67beeb683a3f",
+      "category": "frontend-source",
+      "lines": 56
+    },
+    {
+      "path": "customer/cart.html",
+      "bytes": 1758,
+      "sha256": "7d2f03997cd46a3296ff7c563a6e4e44d97a38ba8434d307f06d42992dd6d59e",
+      "category": "frontend-source",
+      "lines": 7
+    },
+    {
+      "path": "customer/checkout.html",
+      "bytes": 1752,
+      "sha256": "885bc7f36761ae9697b594f43702e2d32233b1757433d3b65851e3c0707fc4fb",
+      "category": "frontend-source",
+      "lines": 7
+    },
+    {
+      "path": "customer/customer.css",
+      "bytes": 9321,
+      "sha256": "8d9ccecc1799477962fd6842a1e498382f34b926b294f9a9143d6c17f4c86b3c",
+      "category": "frontend-source",
+      "lines": 13
+    },
+    {
+      "path": "customer/home-count.js",
+      "bytes": 209,
+      "sha256": "bce34f13baba1a10ebf02353996592c8fa7314cc0cf8da0738c7a6d69742588d",
+      "category": "frontend-source",
+      "lines": 6
+    },
+    {
+      "path": "customer/model.js",
+      "bytes": 5179,
+      "sha256": "5dac45aa371901a3b2748e122844c040fb1994eaeedaa72678d227c5279edbda",
+      "category": "frontend-source",
+      "lines": 88
+    },
+    {
+      "path": "customer/orders.html",
+      "bytes": 1760,
+      "sha256": "560a2fe4a7750981a02c35c4a87e2f465778b6a130c7470e82ec10679d9b4db8",
+      "category": "frontend-source",
+      "lines": 7
+    },
+    {
+      "path": "customer/orders.js",
+      "bytes": 3515,
+      "sha256": "73bd3ea02901d5ad24542726d963ae8ff2043f9da897f49daed18255a2f48acc",
+      "category": "frontend-source",
+      "lines": 25
+    },
+    {
+      "path": "customer/shop.js",
+      "bytes": 6985,
+      "sha256": "b03605631d246a3cf354e2b2a93cbd53d9be54fb8554e3eaca51e723c0d9f605",
+      "category": "frontend-source",
+      "lines": 63
+    },
+    {
+      "path": "customer/success.html",
+      "bytes": 1747,
+      "sha256": "6de3e5b11c361a8ccc934fc2fe1e6836f36f51851a159a58347b404d8bf379e5",
+      "category": "frontend-source",
+      "lines": 7
+    },
+    {
+      "path": "customer/tracking.html",
+      "bytes": 1755,
+      "sha256": "d19c3d5304342a6a750c89f9c4e69e04091b2cb80a9473ed4e0cf4d815dffe70",
+      "category": "frontend-source",
+      "lines": 7
+    },
+    {
+      "path": "customer/view.js",
+      "bytes": 4573,
+      "sha256": "01564e1e3d053db6fb771f6d923a747892cf8e2e7ae1391c0f708e8166d96f34",
+      "category": "frontend-source",
+      "lines": 26
+    },
+    {
+      "path": "docs/AUTH_INTEGRATION_QA.json",
+      "bytes": 1027,
+      "sha256": "ebc89e17cc28b74426c980f3b47a2f1aaefd21281d17def4df96439e0715cd21",
+      "category": "frontend-document-or-asset",
+      "lines": 20
+    },
+    {
+      "path": "docs/AUTH_TEMPLATE_INTEGRATION.md",
+      "bytes": 2678,
+      "sha256": "099201ebb3ed2e3a28a26a0d96796532fcb3e91df2b69524b00d4992ac09596e",
+      "category": "frontend-document-or-asset",
+      "lines": 29
+    },
+    {
+      "path": "docs/HOME_LINK_ADDITION.txt",
+      "bytes": 368,
+      "sha256": "7d907f91ed17abe268fe53b36c554b433d3e38f45bea26002bcde82ec7b7cba3",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/HOME_POLISH_AFTER.txt",
+      "bytes": 614,
+      "sha256": "fbea49999ab52b62f1827a0d3f5b3b9dc86685bd75ff43955e55f8802a9233f2",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/HOME_POLISH_BEFORE.txt",
+      "bytes": 488,
+      "sha256": "ccce78e70347c5efd9370bb9a520bb9bf886dab543ccf57a372a38cb7876ac65",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/INDEX_NAVIGATION.diff",
+      "bytes": 777,
+      "sha256": "b25e7c42e47a8d9edea1111eeee8d2a9f5004113a5560aa2aa4b15cb10fb7b89",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/MERGE_REPORT.md",
+      "bytes": 17965,
+      "sha256": "6658a3cfcd1c297bf946873b8d9a0053320ad636c166cdbf813f7a63ee7a60f4",
+      "category": "frontend-document-or-asset",
+      "lines": 150
+    },
+    {
+      "path": "docs/NEW_3D_MAP_INTEGRATION.md",
+      "bytes": 1250,
+      "sha256": "4cf2ca8d67fbb1281554eca16981cc124966eb907333e2f4a6b02d70fda57270",
+      "category": "frontend-document-or-asset",
+      "lines": 21
+    },
+    {
+      "path": "docs/OFFERS_ORIGINAL_PARALLAX_LOCAL_IMAGES.md",
+      "bytes": 1155,
+      "sha256": "bc70400181f9076e7bf8cd5bea40008c28525289ccf69fe2f129bf4ef2eb1d96",
+      "category": "frontend-document-or-asset",
+      "lines": 8
+    },
+    {
+      "path": "docs/ORIGINAL_SHA256.json",
+      "bytes": 3312,
+      "sha256": "9aa670ec39e9730d56f5fbbe5a018058efddd88263be5322c6be8cac6a92eba8",
+      "category": "frontend-document-or-asset",
+      "lines": 36
+    },
+    {
+      "path": "docs/phase3-state-tests.cjs",
+      "bytes": 5681,
+      "sha256": "d4e23ac2c0d22fc9d11a8af86a0c59807cd4f6d37a471e567463c1b4d74fb696",
+      "category": "frontend-source",
+      "lines": 29
+    },
+    {
+      "path": "docs/PHASE3_ASSETS.md",
+      "bytes": 5521,
+      "sha256": "df97048aaf219b284527c0f9e8b65e9e0289ac25b0975705307d4ed1eaa567b1",
+      "category": "frontend-document-or-asset",
+      "lines": 83
+    },
+    {
+      "path": "docs/PHASE3_IMAGE_INTEGRITY_FIX.md",
+      "bytes": 1437,
+      "sha256": "c25f1c96ca9a732e3edcf0aaebeb37d3e44d7e59ba87b75c9728ab6369059fbe",
+      "category": "frontend-document-or-asset",
+      "lines": 23
+    },
+    {
+      "path": "docs/PHASE3_INTEGRITY.json",
+      "bytes": 829,
+      "sha256": "6ba8a22818d39721159fab2938587f7012b3d2a6ac63a99e6a54c44c8bf74648",
+      "category": "frontend-document-or-asset",
+      "lines": 24
+    },
+    {
+      "path": "docs/PHASE3_MALL_NAVIGATION.diff",
+      "bytes": 552,
+      "sha256": "a6b67966752b80618e53befab02254d8e9817e1d644db5894d0a5e91681fcabc",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/PHASE3_ORIGINAL_SHA256.json",
+      "bytes": 8132,
+      "sha256": "5d863706275b789126ff2af071f269ee80f832e8413de8eff40ac1a45bb4af0d",
+      "category": "frontend-document-or-asset",
+      "lines": 83
+    },
+    {
+      "path": "docs/PHASE3_REDESIGN_QA_RESULTS.json",
+      "bytes": 944,
+      "sha256": "ee8044c5d4c3996fada0cc02f426661801359e02b3b62b1a5d5a8157b72d037b",
+      "category": "frontend-document-or-asset",
+      "lines": 48
+    },
+    {
+      "path": "docs/PHASE3_REDESIGN_REPORT.md",
+      "bytes": 4826,
+      "sha256": "fdec039ffeb9c9929b1deda3b2f7c24c21d3a50104a4bef5111329aef55f34dc",
+      "category": "frontend-document-or-asset",
+      "lines": 47
+    },
+    {
+      "path": "docs/PHASE3_STATE_TEST_RESULTS.txt",
+      "bytes": 1227,
+      "sha256": "296c9e8444ea2ca15a4665a76c8110c85994aee6961c226b1f28fd59e77ca604",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/phase4-browser.py",
+      "bytes": 6177,
+      "sha256": "d897afc692a34cb6f860498522912350e5012e610bb723086063e5ea94551b10",
+      "category": "frontend-source",
+      "lines": 63
+    },
+    {
+      "path": "docs/phase4-orders.test.cjs",
+      "bytes": 2401,
+      "sha256": "c08ca852f346e7ff04d3df7bf64adad9384847c86713e5e2949945d703b92c0f",
+      "category": "frontend-source",
+      "lines": 35
+    },
+    {
+      "path": "docs/phase5-browser.py",
+      "bytes": 10318,
+      "sha256": "d7383b36daa0cab3dcc59422fa69444ee8b14e56e7dfde530b697444b7343dba",
+      "category": "frontend-source",
+      "lines": 109
+    },
+    {
+      "path": "docs/phase5.test.cjs",
+      "bytes": 4946,
+      "sha256": "46a505024a92a2d3cbf41bab1b2c3ab71980dccb07298ac642eab3458e5caa32",
+      "category": "frontend-source",
+      "lines": 45
+    },
+    {
+      "path": "docs/PHASE5_SHA256.json",
+      "bytes": 48151,
+      "sha256": "147ba0808dabb4e17d98b3026c56ae27292a66d1ca8938995ebdf18939640684",
+      "category": "frontend-document-or-asset",
+      "lines": 728
+    },
+    {
+      "path": "docs/phase6-browser.py",
+      "bytes": 8689,
+      "sha256": "bc8bfd4fcee89ea8642bf341e203a7429d15701cbceb4cb823a362e7db6d5eb0",
+      "category": "frontend-source",
+      "lines": 97
+    },
+    {
+      "path": "docs/phase6.test.cjs",
+      "bytes": 4451,
+      "sha256": "ec8c725e61047505459b177dc05921e84cd750f2901d0d334d2a812a403c92c4",
+      "category": "frontend-source",
+      "lines": 41
+    },
+    {
+      "path": "docs/PHASE6_PANDA_ADMIN_LOGIN_REPORT.md",
+      "bytes": 2292,
+      "sha256": "7dba3154f2689d3ce2d607c61752f4568cc09e58dbee8a4fe4fb5bd97df91aec",
+      "category": "frontend-document-or-asset",
+      "lines": 40
+    },
+    {
+      "path": "docs/PHASE6_SHA256.json",
+      "bytes": 53708,
+      "sha256": "ed5485ede1be0740d0833e880533fc5d9e76176546c749986fa1177052f24c72",
+      "category": "frontend-document-or-asset",
+      "lines": 803
+    },
+    {
+      "path": "docs/phase7-browser.py",
+      "bytes": 7485,
+      "sha256": "6b4da91a90d36326cf632c06eb26525c6726fbc58af754baee3b1a84bb80968c",
+      "category": "frontend-source",
+      "lines": 96
+    },
+    {
+      "path": "docs/phase7-view-checks.py",
+      "bytes": 2108,
+      "sha256": "74170f75390aaa42b50db8df6bd919a7cbb882892b20df7c78880170a75ad7b0",
+      "category": "frontend-source",
+      "lines": 25
+    },
+    {
+      "path": "docs/phase7.test.cjs",
+      "bytes": 4596,
+      "sha256": "5ef80c3322a85f76751cee0dd940e195109ff44ac83556c052617dddf5abeabc",
+      "category": "frontend-source",
+      "lines": 63
+    },
+    {
+      "path": "docs/PHASE7_FULFILLMENT_LOGIN_TEMPLATE_REPORT.md",
+      "bytes": 2488,
+      "sha256": "34348f91e5636b744b18e97949f0e3c0d81520b19a68629b27442f96de466def",
+      "category": "frontend-document-or-asset",
+      "lines": 26
+    },
+    {
+      "path": "docs/PHASE7_SHA256.json",
+      "bytes": 58679,
+      "sha256": "6c441d6bed878e6829b112e28ebe0b0bf3712669853d679fb644e4ef1b2e3748",
+      "category": "frontend-document-or-asset",
+      "lines": 868
+    },
+    {
+      "path": "docs/phase8-browser.py",
+      "bytes": 9386,
+      "sha256": "59a1e8d2525380d1f423a7a62b66ad316f3eedf5e0fcd88db2b75e00e345d215",
+      "category": "frontend-source",
+      "lines": 92
+    },
+    {
+      "path": "docs/phase8-previews/overview-desktop.png",
+      "bytes": 382962,
+      "sha256": "56ba890fd6c26286f5cf10a4ab98b65020ba278f0340aa6b5c7fd1265142ac5a",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/phase8-previews/overview-mobile.png",
+      "bytes": 109925,
+      "sha256": "a44cff746014dd4ce00688b81da2932c4ad54fdb11daa932275a8c1900e740e8",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "docs/phase8.test.cjs",
+      "bytes": 3347,
+      "sha256": "2a1c60be1fc65ea616fbde3d1e9f101a31b90ce007c92633c39b36a850eddf36",
+      "category": "frontend-source",
+      "lines": 44
+    },
+    {
+      "path": "docs/PHASE8_SHA256.json",
+      "bytes": 63871,
+      "sha256": "dd783f1a19106514c44cc367916c7da6f62ee1e917bdc5cb53dfac87161d3d79",
+      "category": "frontend-document-or-asset",
+      "lines": 939
+    },
+    {
+      "path": "docs/ROUND2_GLOWING_CARDS_REPORT.md",
+      "bytes": 3107,
+      "sha256": "988fb415eb7e29382e56a2c5da9e9b1a652f9919916203cfd5001f59bdac7f60",
+      "category": "frontend-document-or-asset",
+      "lines": 35
+    },
+    {
+      "path": "docs/ROUND3_TEMPLATE_MATCH_REPORT.md",
+      "bytes": 2396,
+      "sha256": "c195249a9031d1dee0b24ced9f4d7f6b6dcebdb9a1473af3b2868b05e547f6b5",
+      "category": "frontend-document-or-asset",
+      "lines": 29
+    },
+    {
+      "path": "docs/ROUND4_EXACT_ORIGINAL_TEMPLATE.md",
+      "bytes": 2911,
+      "sha256": "f74833f1797d5f52a36d5286151e164c97767188ab27143689e40a95e57c5d5f",
+      "category": "frontend-document-or-asset",
+      "lines": 27
+    },
+    {
+      "path": "docs/ROUND6_EXACT_PARALLAX_SOURCE.md",
+      "bytes": 1854,
+      "sha256": "631e3bca07da4b30becd7691c91218c0e8c6561c2e114d54623370152f3fa428",
+      "category": "frontend-document-or-asset",
+      "lines": 10
+    },
+    {
+      "path": "docs/ROUND8_SHADOW_AND_MAP_BUTTON_FIX.md",
+      "bytes": 566,
+      "sha256": "898e18a83fc5ddafaa1848b3f222c37af80a1634176485c0c900fd724ac198bd",
+      "category": "frontend-document-or-asset",
+      "lines": 7
+    },
+    {
+      "path": "docs/UI_POLISH_REPORT.md",
+      "bytes": 5995,
+      "sha256": "2448784345a1e840ed7b039bbf829cc06264824556b97c73e0dd366759831c2a",
+      "category": "frontend-document-or-asset",
+      "lines": 48
+    },
+    {
+      "path": "docs/VENDOR_ANIMATED_LOGIN_INTEGRATION_REPORT.md",
+      "bytes": 2597,
+      "sha256": "a24d4a83a87cf19132bd9176aa6b8b4f231489142c30e6359bb04b88afef739b",
+      "category": "frontend-document-or-asset",
+      "lines": 28
+    },
+    {
+      "path": "docs/verify-original-files.py",
+      "bytes": 2047,
+      "sha256": "3a2e7a6aeb80d7ded304680d6ed21c9c816bf14420ead0a85f0ca6719cc926a0",
+      "category": "frontend-source",
+      "lines": 44
+    },
+    {
+      "path": "docs/verify-phase3-preservation.py",
+      "bytes": 1099,
+      "sha256": "408a3f19c13b478284e9e1fb2b606e1af736fa1b1375c22f532e1dadd0950194",
+      "category": "frontend-source",
+      "lines": 28
+    },
+    {
+      "path": "fulfillment/camera.js",
+      "bytes": 2253,
+      "sha256": "bff02c7c119128cf5deef40e25a5bb7245aa81c9a344aa319f1d5aab2e29842d",
+      "category": "frontend-source",
+      "lines": 37
+    },
+    {
+      "path": "fulfillment/index.html",
+      "bytes": 813,
+      "sha256": "ae8f82f5986f4fccb18cc6ffba244b9e1123925b6a9333f2cef941c698ef3a34",
+      "category": "frontend-source",
+      "lines": 1
+    },
+    {
+      "path": "fulfillment/login-bg9.jpg",
+      "bytes": 2642003,
+      "sha256": "c6a11f326efd49b62eb454f7329dfe79dacfcc8c44bf377783caede6c80c7698",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "fulfillment/login-template.css",
+      "bytes": 4359,
+      "sha256": "7e74cae96b371ba1a2d753eab8a8d0dbc8bf1fd4a8642294494b410c0f00782a",
+      "category": "frontend-source",
+      "lines": 158
+    },
+    {
+      "path": "fulfillment/portal.css",
+      "bytes": 9198,
+      "sha256": "6e13d94c23f906e678586d1eb4cd9313d0a31c463fead95174c674a21b15d0ab",
+      "category": "frontend-source",
+      "lines": 9
+    },
+    {
+      "path": "fulfillment/portal.js",
+      "bytes": 21183,
+      "sha256": "2ff1b0ece3c8bde49af3ecafe79d16d5583f12f0b716f73044cc7a36b24d678d",
+      "category": "frontend-source",
+      "lines": 196
+    },
+    {
+      "path": "fulfillment/store.js",
+      "bytes": 4729,
+      "sha256": "0af14d3b2cfd86694829700caff83554afea53ddc7cf7f036b842e5584d97d7e",
+      "category": "frontend-source",
+      "lines": 80
+    },
+    {
+      "path": "how-it-works.js",
+      "bytes": 1382,
+      "sha256": "69474670346ad8762f8d09a4831a611ed91e2dd0455eca3d49a437a06c0aa4a3",
+      "category": "frontend-source",
+      "lines": 36
+    },
+    {
+      "path": "index.html",
+      "bytes": 120986,
+      "sha256": "9eb9ba2d50536c4937c9cfda0c325665ac6a61aa7437bd2179b8af987b2a76c2",
+      "category": "frontend-source",
+      "lines": 1021
+    },
+    {
+      "path": "language-switch-animation.js",
+      "bytes": 1316,
+      "sha256": "397f1c0dfae38316163fdadcd1018a577b172c3c37e76e119a4168daaf355439",
+      "category": "frontend-source",
+      "lines": 34
+    },
+    {
+      "path": "mall/glowing-store-cards.css",
+      "bytes": 8515,
+      "sha256": "d7a6849276abf20b46687b4aeb4d9d37939635161f12d7de187b64bd9246aba7",
+      "category": "frontend-source",
+      "lines": 238
+    },
+    {
+      "path": "mall/glowing-template/bottle.png",
+      "bytes": 1757273,
+      "sha256": "aaae6332727c0628c4dcb086e1ab06fc971fccf9fef4e36e72908344ea420d13",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "mall/glowing-template/index.html",
+      "bytes": 732,
+      "sha256": "345f95f78b677435a7d3c1da7487017d2e2a99c4ae3d16f9eadb0f66b84a2662",
+      "category": "frontend-source",
+      "lines": 25
+    },
+    {
+      "path": "mall/glowing-template/logo.png",
+      "bytes": 333707,
+      "sha256": "c8301f2511019e1ade3c1e12539d844b4fbdce82514be24010a896358e6d0e38",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "mall/glowing-template/style.css",
+      "bytes": 2430,
+      "sha256": "75d68c9ae34f29d692723f6524c89f12f12c3cd79586490fd0935b4f6c4cd3cb",
+      "category": "frontend-source",
+      "lines": 139
+    },
+    {
+      "path": "mall/index.html",
+      "bytes": 24395,
+      "sha256": "c8ea1cd43aecc3ae88503c2c1c2000228fb144db575a69606ea4d963074c32cf",
+      "category": "frontend-source",
+      "lines": 173
+    },
+    {
+      "path": "mall/mall-data.js",
+      "bytes": 10864,
+      "sha256": "23bc8d9302717b7383a2f398f16218f4ecd8a4030723105dd28f0fc4bf6e91b5",
+      "category": "frontend-source",
+      "lines": 91
+    },
+    {
+      "path": "mall/mall-effects.css",
+      "bytes": 38735,
+      "sha256": "224a76143dbc90cab7322f48e49eedc5d3de119a6a90b0683abd96aa397ba1c9",
+      "category": "frontend-source",
+      "lines": 403
+    },
+    {
+      "path": "mall/mall-effects.js",
+      "bytes": 17615,
+      "sha256": "955f783e5777ec96105a922402bb0f5026a034dbf28f0de51f0a951fa0006d94",
+      "category": "frontend-source",
+      "lines": 352
+    },
+    {
+      "path": "mall/mall-polish.css",
+      "bytes": 14006,
+      "sha256": "ef16d525afce88f4249a39d53bd748b3dee8ecfdb35f5657693ba432c2cc4182",
+      "category": "frontend-source",
+      "lines": 211
+    },
+    {
+      "path": "mall/mall-polish.js",
+      "bytes": 5738,
+      "sha256": "f3da64e4d6bfa27eeb078a36ee9d8255c8d98ca4361e07f518de67d6f485506c",
+      "category": "frontend-source",
+      "lines": 121
+    },
+    {
+      "path": "mall/mall.css",
+      "bytes": 42973,
+      "sha256": "1a7e39055041b88c1e35db5d60c025c9b06595b349f48451c2c2fbc8feff25fa",
+      "category": "frontend-source",
+      "lines": 481
+    },
+    {
+      "path": "mall/mall.js",
+      "bytes": 25061,
+      "sha256": "a5b4b9a7442d1331ebcc2fe1acfa78bd7d8e9e9e8760d8fb41b1ca4e8ff793e0",
+      "category": "frontend-source",
+      "lines": 386
+    },
+    {
+      "path": "mall/offers-original-parallax.css",
+      "bytes": 8064,
+      "sha256": "66632839deb8ee1ad6c091015ccd07f9ace2a8cc1548181b4a3fd8e8d0888c30",
+      "category": "frontend-source",
+      "lines": 281
+    },
+    {
+      "path": "mall/offers-original-parallax.js",
+      "bytes": 1966,
+      "sha256": "fe24e2c27d9867ad757c4b05b7d360f20feba820d3626433cc01bda56a0193ca",
+      "category": "frontend-source",
+      "lines": 43
+    },
+    {
+      "path": "mall/parallax-shoes/blue.png",
+      "bytes": 485261,
+      "sha256": "7faa653d4e1d32fcfa19722e48d2c242052609c11e7185b6f458846e32d62071",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "mall/parallax-shoes/green.png",
+      "bytes": 485552,
+      "sha256": "1109ce2922dd4e2ce7ee19951659d0d26239fb082bb83c6da7de56e8dc94fae6",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "mall/parallax-shoes/red.png",
+      "bytes": 483574,
+      "sha256": "a56edb598fcd8eb35c3fe0dd9bade308c1e026016ef3b840db0f36c9686c3f39",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "mall/parallax-template-original/index.html",
+      "bytes": 1376,
+      "sha256": "a575c76e8ce3845e612b9bc5566047f19b4671b387f3006f23b2c4d261c701df",
+      "category": "frontend-source",
+      "lines": 44
+    },
+    {
+      "path": "mall/parallax-template-original/script.js",
+      "bytes": 281,
+      "sha256": "54fb101dacae85b489cbe57075d81d20626473ef96903fa9768551f88e0c97b8",
+      "category": "frontend-source",
+      "lines": 8
+    },
+    {
+      "path": "mall/parallax-template-original/style.css",
+      "bytes": 4564,
+      "sha256": "f40ad22ba15d3cf51c5d88a5aade004488bf15929c70621667af078891d33a0c",
+      "category": "frontend-source",
+      "lines": 231
+    },
+    {
+      "path": "mall/product.html",
+      "bytes": 1790,
+      "sha256": "d9bbeab125716ce45f6c4483b241470737129c99f29d24c56ffc3bdaea0f41ca",
+      "category": "frontend-source",
+      "lines": 29
+    },
+    {
+      "path": "mall/store.html",
+      "bytes": 1773,
+      "sha256": "488177a7b1e574c8270a4b3fde2ebf7683fbfcef226223e2cbe9701bbbecea9a",
+      "category": "frontend-source",
+      "lines": 29
+    },
+    {
+      "path": "mall-showcase-animation.js",
+      "bytes": 2320,
+      "sha256": "0144a33e680e5fa2d7e111413e09e0ea58ecd9d885e3b283badbd15e75e95746",
+      "category": "frontend-source",
+      "lines": 52
+    },
+    {
+      "path": "mall-statistics.js",
+      "bytes": 1517,
+      "sha256": "630bb9ce15f6c7e409a97d47e51fd59ebc68f3b04e5521471ed3034578af330b",
+      "category": "frontend-source",
+      "lines": 46
+    },
+    {
+      "path": "navbar-animation.js",
+      "bytes": 17039,
+      "sha256": "d12c020164e47ca968210913e9591224713d91147d670ea079a124c358d9ebbb",
+      "category": "frontend-source",
+      "lines": 106
+    },
+    {
+      "path": "nexora-cart-animation.js",
+      "bytes": 2657,
+      "sha256": "a6d421412b92df5d3157c1bdd4efedc7a946cdedc55f4d4f60b2825ef180ced8",
+      "category": "frontend-source",
+      "lines": 64
+    },
+    {
+      "path": "nexora-polish.css",
+      "bytes": 2953,
+      "sha256": "f44d7c3a658b1b6c2ba921865f0ac92b9cbb32e2eaa872ba1577c414f8a4f13f",
+      "category": "frontend-source",
+      "lines": 54
+    },
+    {
+      "path": "owner/analytics.js",
+      "bytes": 2372,
+      "sha256": "a54a82684f7cf2a9d403aca79a34813a7142921ff103b6ecc71dcc6cf955c714",
+      "category": "frontend-source",
+      "lines": 29
+    },
+    {
+      "path": "owner/app.js",
+      "bytes": 14245,
+      "sha256": "dc3726484407da1d26e5b69a0df1422218d21fe0afed1f441acbf59a73646aa6",
+      "category": "frontend-source",
+      "lines": 152
+    },
+    {
+      "path": "owner/data.js",
+      "bytes": 5496,
+      "sha256": "4f2219188e29c4eb37d26b9ffd634b612b5512221edb9524ff9b7538d572a0b1",
+      "category": "frontend-source",
+      "lines": 82
+    },
+    {
+      "path": "owner/index.html",
+      "bytes": 924,
+      "sha256": "e8a46ddd71f4be5dfd00895ba068f48a563df168b9bf4fbdb6fc7bf34c141d95",
+      "category": "frontend-source",
+      "lines": 1
+    },
+    {
+      "path": "owner/neon-lamp.css",
+      "bytes": 21196,
+      "sha256": "88313a3a8d9f4b0479b4b20b634d331fd21d47c247e74cb9f10ce97c37dec5a7",
+      "category": "frontend-source",
+      "lines": 1054
+    },
+    {
+      "path": "owner/neon-lamp.js",
+      "bytes": 9061,
+      "sha256": "b61df0bcd737f2e9310944fb409487863dc2cc8e52cb2fa86208877d6b62a50e",
+      "category": "frontend-source",
+      "lines": 208
+    },
+    {
+      "path": "owner/neon-login.html",
+      "bytes": 14717,
+      "sha256": "dd9b6f5873bf873fa6d2fd88123bf820ed0c6e07066ea78328fc8ed3f557ee91",
+      "category": "frontend-source",
+      "lines": 272
+    },
+    {
+      "path": "owner/NEON_LOGIN_INTEGRATION.md",
+      "bytes": 1300,
+      "sha256": "e47e2a21ea7c2dc23c37f66dfebbdd8bee4a586770326663b4e86453c2f7ee9e",
+      "category": "frontend-document-or-asset",
+      "lines": 12
+    },
+    {
+      "path": "owner/owner.css",
+      "bytes": 12609,
+      "sha256": "3f8a36540985dcc495bf970f2fa8379431c417e4f8049f3070fa029601d11b2d",
+      "category": "frontend-source",
+      "lines": 16
+    },
+    {
+      "path": "owner/views.js",
+      "bytes": 12564,
+      "sha256": "da4190d1be2bf2c969cf01226ae714a7f1268fd5ca70b13e4c93c6ac4d386bf5",
+      "category": "frontend-source",
+      "lines": 69
+    },
+    {
+      "path": "PHASE3_IMPLEMENTATION_REPORT.md",
+      "bytes": 22539,
+      "sha256": "ea954613f301efcd3a8beff592e9c0c4b9205a52cec2fda8cd00cb2cf2bca368",
+      "category": "frontend-document-or-asset",
+      "lines": 234
+    },
+    {
+      "path": "PHASE4_IMPLEMENTATION_REPORT.md",
+      "bytes": 8730,
+      "sha256": "7779aa44a5fe3fb8f3e390ed9b18d32f6e4ebd47d3c2818c27ecd10ac8c359a4",
+      "category": "frontend-document-or-asset",
+      "lines": 52
+    },
+    {
+      "path": "PHASE5_IMPLEMENTATION_REPORT.md",
+      "bytes": 11402,
+      "sha256": "df3de0080f498156eab6f0b34cdf5f2a7b3c69e9c29909a690785f7f03973a48",
+      "category": "frontend-document-or-asset",
+      "lines": 73
+    },
+    {
+      "path": "PHASE6_IMPLEMENTATION_REPORT.md",
+      "bytes": 11192,
+      "sha256": "d8698ee1c4e2f8d9bb452aaee9a18dc5806812ba48810c4dce90da9df4fd87f6",
+      "category": "frontend-document-or-asset",
+      "lines": 57
+    },
+    {
+      "path": "PHASE7_IMPLEMENTATION_REPORT.md",
+      "bytes": 11711,
+      "sha256": "176c57d5009c5391fed508ea5fef75211e13b0ad739a03982a003d21bbfd74d1",
+      "category": "frontend-document-or-asset",
+      "lines": 53
+    },
+    {
+      "path": "PHASE8_IMPLEMENTATION_REPORT.md",
+      "bytes": 13269,
+      "sha256": "db4bb21abab19ef910d8da907aefae1c8615f6a4c56419b050277c5a3b9b20a6",
+      "category": "frontend-document-or-asset",
+      "lines": 62
+    },
+    {
+      "path": "README-ALHAMRA.md",
+      "bytes": 8159,
+      "sha256": "ff6faa76d6e3ca94a2d214ae94c103753ffdd08f0a0e2a5f1d07b1a4830afb2a",
+      "category": "frontend-document-or-asset",
+      "lines": 76
+    },
+    {
+      "path": "README-PHASE3.md",
+      "bytes": 2326,
+      "sha256": "427f746f261ee7dd577b40e207a45af98e1e42f6c2e4fd839e248a53041786cb",
+      "category": "frontend-document-or-asset",
+      "lines": 47
+    },
+    {
+      "path": "README.md",
+      "bytes": 1030,
+      "sha256": "df9d98ca452baa46fd3d4ef001264a6016d1ddfe5d5014bad1149c7eaf00de63",
+      "category": "frontend-document-or-asset",
+      "lines": 18
+    },
+    {
+      "path": "script.js",
+      "bytes": 4118,
+      "sha256": "9d9f4ed68b4b3c46d201c466a8d8628d3b81894044758b750760cc9fa4801122",
+      "category": "frontend-source",
+      "lines": 99
+    },
+    {
+      "path": "START-HERE.html",
+      "bytes": 2805,
+      "sha256": "44349b66e069eb7c902b2e4b1bb65cc7fb7a5dd2fe42d8838d7589f8c205f468",
+      "category": "frontend-source",
+      "lines": 4
+    },
+    {
+      "path": "store-experience/assets/bag-back.webp",
+      "bytes": 104580,
+      "sha256": "5a36cac3e28a9dc617f6ffa46d3d5388f55916f31cbe5eec605707b14ac5c2bd",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/bag-burgundy.webp",
+      "bytes": 113354,
+      "sha256": "bd0ce18ec4d528f3ac1cb55234f4052220b700adebd0dc8c1053e04a88dcaf37",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/blazer-back.webp",
+      "bytes": 71468,
+      "sha256": "66bb983d09ff5ad61d920f82bb46c1cb4ae739ec132c1ae4531142722be840b0",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/blazer-cream.webp",
+      "bytes": 70660,
+      "sha256": "eccdc5348ee21f756501fc2ca92dc0d1a30c0d8bcbe369f2ea3b8f23f6c094e0",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/blazer-wine.webp",
+      "bytes": 70520,
+      "sha256": "8668ddc0cf5a773491ade6526517573bde3dc07b882802f8e6309a726d61532e",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/CAIRO-OFL.txt",
+      "bytes": 4473,
+      "sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/coat-camel.webp",
+      "bytes": 74966,
+      "sha256": "2331c9dac0c3c6012148cf897d0f7245f5da83b751c6555cb135360845c25576",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/dress-olive.webp",
+      "bytes": 36062,
+      "sha256": "c8af3e304adc9f0249fee222edbc0fb1986e779607392029100cbce78f04a14d",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/favicon.svg",
+      "bytes": 226,
+      "sha256": "b69a0bf4f6c22d9843d4c25e62f823a2535feccac58bd08f87d121a50b66d778",
+      "category": "frontend-source",
+      "lines": 1
+    },
+    {
+      "path": "store-experience/assets/knit-ivory.webp",
+      "bytes": 147450,
+      "sha256": "edec99c91431bc239e353cecb0d297ee802c56f374e8b5c4c51e294134144cd8",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/loafers.webp",
+      "bytes": 53450,
+      "sha256": "7e8c53718b6a03d12ef72679e0356e58d4eee9b64672d2fa0dda9c351a89c8e9",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/royal-editorial.webp",
+      "bytes": 120610,
+      "sha256": "5442b7406e7835b831e1f5424a2cd1ba334d2e02962b52499681424063a019f1",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/scarf.webp",
+      "bytes": 77866,
+      "sha256": "3be45c235e420ead7260fcb048a74a75a78c9f6696b091a5b8a773a1071e012f",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/assets/skirt-satin.webp",
+      "bytes": 40522,
+      "sha256": "52854f2d7ef3cd8bd8952ee2ddd39e9f30fe57f346ffc4dd5c9944c0ccab0805",
+      "category": "frontend-document-or-asset"
+    },
+    {
+      "path": "store-experience/css/experience-v2.css",
+      "bytes": 40190,
+      "sha256": "17ffa6ed060caf4e35337157cfca841a42a39704a66d5041f72e6d32b843701f",
+      "category": "frontend-source",
+      "lines": 514
+    },
+    {
+      "path": "store-experience/css/experience.css",
+      "bytes": 40961,
+      "sha256": "bacf93e4c3ccf478efcbfd1b7bc1c582549639611537ab6c1a28e011295e9e0f",
+      "category": "frontend-source",
+      "lines": 21
+    },
+    {
+      "path": "store-experience/data/catalog.js",
+      "bytes": 13268,
+      "sha256": "1a365a88eb6ae21db8841c3bfd8ab36f5f40308425d0edac05a16f33a5fc3f5b",
+      "category": "frontend-source",
+      "lines": 78
+    },
+    {
+      "path": "store-experience/js/experience-v2.js",
+      "bytes": 6774,
+      "sha256": "3b91a86c3fd24571e38640705ac2d7298e24249d49aa5662a72921c3b70a32f7",
+      "category": "frontend-source",
+      "lines": 126
+    },
+    {
+      "path": "store-experience/js/mall-bridge.js",
+      "bytes": 2573,
+      "sha256": "505833a87776fef23f3257dfef1dcec633adc0dc6507891eba7f65092633e27c",
+      "category": "frontend-source",
+      "lines": 42
+    },
+    {
+      "path": "store-experience/js/motion.js",
+      "bytes": 3943,
+      "sha256": "7f6cccca0b8a8678d4a4e6405e312f8315ce8cc06059495ff2d50b2e6303cea3",
+      "category": "frontend-source",
+      "lines": 34
+    },
+    {
+      "path": "store-experience/js/product.js",
+      "bytes": 1370,
+      "sha256": "48e57ce1cdfb00766f3afa7c80f5c7f8b6254b85f8c9befa096fba95a3d7f9c0",
+      "category": "frontend-source",
+      "lines": 10
+    },
+    {
+      "path": "store-experience/js/state.js",
+      "bytes": 3860,
+      "sha256": "f0073a5044baa2e1979b69ff7727428683995f58f3da90570b85c33300c74bf9",
+      "category": "frontend-source",
+      "lines": 55
+    },
+    {
+      "path": "store-experience/js/store.js",
+      "bytes": 12581,
+      "sha256": "5d1666c350974f0ff56b87b83f10119ae499a48304f33963d01d7c5d21751a17",
+      "category": "frontend-source",
+      "lines": 44
+    },
+    {
+      "path": "store-experience/js/ui.js",
+      "bytes": 23488,
+      "sha256": "a43ba5b98ae61bb08f5a5aa93087085e5e2f717d7028a5cfd526f507b0be6272",
+      "category": "frontend-source",
+      "lines": 94
+    },
+    {
+      "path": "styles.css",
+      "bytes": 179094,
+      "sha256": "c0a0f15089f5ed24b8b9d25556919cb79a9633deadf2313436699c0648dc9619",
+      "category": "frontend-source",
+      "lines": 4024
+    },
+    {
+      "path": "thunder-text-animation.js",
+      "bytes": 4830,
+      "sha256": "85035a1fb12b2a5c7b0957ab896d12cc4fc080afd3ed6f46470ec066866365e0",
+      "category": "frontend-source",
+      "lines": 168
+    },
+    {
+      "path": "vendor/adapter.js",
+      "bytes": 6676,
+      "sha256": "cc44230274ba2944c5edf7463d4109ef378e2ffaeae02ad8afbd101d04887a33",
+      "category": "frontend-source",
+      "lines": 91
+    },
+    {
+      "path": "vendor/analytics.js",
+      "bytes": 11279,
+      "sha256": "3ce60d84679ed6908c1683f83174f9e68ba7dcf8000bab3ef397f4694d7e678c",
+      "category": "frontend-source",
+      "lines": 64
+    },
+    {
+      "path": "vendor/animated-login.css",
+      "bytes": 5548,
+      "sha256": "f032af9b665e482def96589e3ce6fa07136aaf6a346f4586fe909aa31a31530e",
+      "category": "frontend-source",
+      "lines": 170
+    },
+    {
+      "path": "vendor/app.js",
+      "bytes": 11470,
+      "sha256": "1efd5bf76eec0700845852b15960ce4dc8e86dedd6fc51e0d65a9dfdf39a44ef",
+      "category": "frontend-source",
+      "lines": 106
+    },
+    {
+      "path": "vendor/index.html",
+      "bytes": 1102,
+      "sha256": "ed42ce78ab0e8ab117d513a3841954e75ae5c4ed6f9b141e3a9ddf25e66f7d2c",
+      "category": "frontend-source",
+      "lines": 4
+    },
+    {
+      "path": "vendor/ledger.js",
+      "bytes": 3722,
+      "sha256": "5cc423bf8f4182f417f8e7a45bd0bc9e3bfdf205ed837920e52f323b496faf83",
+      "category": "frontend-source",
+      "lines": 43
+    },
+    {
+      "path": "vendor/manage.js",
+      "bytes": 13726,
+      "sha256": "019bf358fd027dcb26d366c974ed8bc605e4a064450bf30b8dd49db0934a6a88",
+      "category": "frontend-source",
+      "lines": 99
+    },
+    {
+      "path": "vendor/qr.js",
+      "bytes": 28578,
+      "sha256": "aafa2c0b81808e6ef0ff9727d4ec55a81f55f4cd80955fec73735c663a6373b9",
+      "category": "frontend-source",
+      "lines": 1256
+    },
+    {
+      "path": "vendor/vendor.css",
+      "bytes": 14449,
+      "sha256": "c3c554ff3adab34e57a89ee9c1db7bc2ac5b736e9b8314680e854df12ca1633f",
+      "category": "frontend-source",
+      "lines": 27
+    },
+    {
+      "path": "venom-button.js",
+      "bytes": 98205,
+      "sha256": "6045d78893d9fe52fa7ff31699ad8695651ddca032a3def4d049d87759131a67",
+      "category": "frontend-source",
+      "lines": 1864
+    }
+  ]
+}

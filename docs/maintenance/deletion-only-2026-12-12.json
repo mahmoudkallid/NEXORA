@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-12",
+  "action": "Deletion only; no ZIP or delivery archive created",
+  "beforeBytes": 1057969171,
+  "afterBytes": 777109871,
+  "freedBytes": 280740994,
+  "removedFiles": 18799,
+  "protectedFilesVerified": 14144,
+  "changedProtectedFiles": 0,
+  "removed": [
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\node_modules",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\node_modules",
+      "IsDirectory": true,
+      "Bytes": 62446161,
+      "Files": 5833
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\bacon",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\bacon",
+      "IsDirectory": true,
+      "Bytes": 234814,
+      "Files": 65
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\bin",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\bin",
+      "IsDirectory": true,
+      "Bytes": 29451,
+      "Files": 18
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\brick",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\brick",
+      "IsDirectory": true,
+      "Bytes": 187733,
+      "Files": 19
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\carbonphp",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\carbonphp",
+      "IsDirectory": true,
+      "Bytes": 8180,
+      "Files": 10
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\composer",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\composer",
+      "IsDirectory": true,
+      "Bytes": 2690916,
+      "Files": 12
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\dasprid",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\dasprid",
+      "IsDirectory": true,
+      "Bytes": 28820,
+      "Files": 13
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\dflydev",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\dflydev",
+      "IsDirectory": true,
+      "Bytes": 23072,
+      "Files": 10
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\doctrine",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\doctrine",
+      "IsDirectory": true,
+      "Bytes": 122678,
+      "Files": 64
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\dragonmantank",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\dragonmantank",
+      "IsDirectory": true,
+      "Bytes": 70633,
+      "Files": 14
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\egulias",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\egulias",
+      "IsDirectory": true,
+      "Bytes": 97964,
+      "Files": 90
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\fakerphp",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\fakerphp",
+      "IsDirectory": true,
+      "Bytes": 10092814,
+      "Files": 514
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\filp",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\filp",
+      "IsDirectory": true,
+      "Bytes": 209981,
+      "Files": 44
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\fruitcake",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\fruitcake",
+      "IsDirectory": true,
+      "Bytes": 17155,
+      "Files": 5
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\graham-campbell",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\graham-campbell",
+      "IsDirectory": true,
+      "Bytes": 7857,
+      "Files": 5
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\guzzlehttp",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\guzzlehttp",
+      "IsDirectory": true,
+      "Bytes": 951131,
+      "Files": 115
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\hamcrest",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\hamcrest",
+      "IsDirectory": true,
+      "Bytes": 175149,
+      "Files": 92
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\laravel",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\laravel",
+      "IsDirectory": true,
+      "Bytes": 25161419,
+      "Files": 2418
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\league",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\league",
+      "IsDirectory": true,
+      "Bytes": 1253245,
+      "Files": 459
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\mockery",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\mockery",
+      "IsDirectory": true,
+      "Bytes": 516782,
+      "Files": 150
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\monolog",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\monolog",
+      "IsDirectory": true,
+      "Bytes": 501959,
+      "Files": 125
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\myclabs",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\myclabs",
+      "IsDirectory": true,
+      "Bytes": 37238,
+      "Files": 30
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nesbot",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nesbot",
+      "IsDirectory": true,
+      "Bytes": 3130340,
+      "Files": 928
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nette",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nette",
+      "IsDirectory": true,
+      "Bytes": 271910,
+      "Files": 53
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nikic",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nikic",
+      "IsDirectory": true,
+      "Bytes": 983761,
+      "Files": 273
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nunomaduro",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\nunomaduro",
+      "IsDirectory": true,
+      "Bytes": 257374,
+      "Files": 79
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\paragonie",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\paragonie",
+      "IsDirectory": true,
+      "Bytes": 72651,
+      "Files": 14
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phar-io",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phar-io",
+      "IsDirectory": true,
+      "Bytes": 121877,
+      "Files": 87
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpdocumentor",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpdocumentor",
+      "IsDirectory": true,
+      "Bytes": 322599,
+      "Files": 177
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpoption",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpoption",
+      "IsDirectory": true,
+      "Bytes": 35910,
+      "Files": 6
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpstan",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpstan",
+      "IsDirectory": true,
+      "Bytes": 254474,
+      "Files": 95
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpunit",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\phpunit",
+      "IsDirectory": true,
+      "Bytes": 3973452,
+      "Files": 1134
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\pragmarx",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\pragmarx",
+      "IsDirectory": true,
+      "Bytes": 49775,
+      "Files": 21
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\psr",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\psr",
+      "IsDirectory": true,
+      "Bytes": 107376,
+      "Files": 68
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\psy",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\psy",
+      "IsDirectory": true,
+      "Bytes": 1921187,
+      "Files": 386
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\ralouphie",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\ralouphie",
+      "IsDirectory": true,
+      "Bytes": 4273,
+      "Files": 4
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\ramsey",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\ramsey",
+      "IsDirectory": true,
+      "Bytes": 418287,
+      "Files": 151
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\sebastian",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\sebastian",
+      "IsDirectory": true,
+      "Bytes": 393646,
+      "Files": 181
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\spomky-labs",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\spomky-labs",
+      "IsDirectory": true,
+      "Bytes": 870594,
+      "Files": 357
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\staabm",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\staabm",
+      "IsDirectory": true,
+      "Bytes": 103563,
+      "Files": 6
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\symfony",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\symfony",
+      "IsDirectory": true,
+      "Bytes": 6092466,
+      "Files": 1483
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\theseer",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\theseer",
+      "IsDirectory": true,
+      "Bytes": 15743,
+      "Files": 13
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\tijsverkoyen",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\tijsverkoyen",
+      "IsDirectory": true,
+      "Bytes": 24104,
+      "Files": 8
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\vlucas",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\vlucas",
+      "IsDirectory": true,
+      "Bytes": 88308,
+      "Files": 43
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\voku",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\voku",
+      "IsDirectory": true,
+      "Bytes": 546120,
+      "Files": 199
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\web-auth",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\web-auth",
+      "IsDirectory": true,
+      "Bytes": 512730,
+      "Files": 253
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\webmozart",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\webmozart",
+      "IsDirectory": true,
+      "Bytes": 252508,
+      "Files": 9
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\autoload.php",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\vendor\\autoload.php",
+      "IsDirectory": false,
+      "Bytes": 748,
+      "Files": 1
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\public\\build",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\public\\build",
+      "IsDirectory": true,
+      "Bytes": 144086,
+      "Files": 3
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\public\\dashboard",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\public\\dashboard",
+      "IsDirectory": true,
+      "Bytes": 86098454,
+      "Files": 2171
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\public\\website",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\public\\website",
+      "IsDirectory": true,
+      "Bytes": 6651,
+      "Files": 1
+    },
+    {
+      "Path": "C:\\Users\\L 5\\Desktop\\ملفاتي\\Nexora\\Nexora\\reference\\balqis-course\\balqis-main\\balqis-main\\public\\favicon.ico",
+      "Relative": "reference\\balqis-course\\balqis-main\\balqis-main\\public\\favicon.ico",
+      "IsDirectory": false,
+      "Bytes": 0,
+      "Files": 1
+    },
+    {
+      "Relative": "docs/visual-parity/*.png",
+      "Files": 489,
+      "Bytes": 68800875
+    }
+  ],
+  "scope": "Old course dependency/assets copies and generated visual comparison screenshots only. Current application libraries, source, user uploads, models, tests and teacher custom source/packages preserved.",
+  "validation": {
+    "focusedTests": 34,
+    "assertions": 238,
+    "mysqlTables": 44,
+    "homepageHttp": 200,
+    "mallPageHttp": 200,
+    "localTranslation": "Welcome to the store.",
+    "imageDecode": "1280x452 WebP OK",
+    "teacherCustomPackages": "preserved under reference/vendor/melbedran",
+    "runtimeLibrariesAndPrivateModels": "unchanged SHA-256",
+    "archiveCreated": false
+  },
+  "afterFiles": 14313
+}

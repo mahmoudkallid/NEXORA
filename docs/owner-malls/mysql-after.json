@@ -1,0 +1,36 @@
+{
+    "connection": "mysql",
+    "database": "nexora",
+    "tables": {
+        "admins": {
+            "count": 1,
+            "sha256": "caa5174c655821c08121e3221e63843039073d38792004fa499cd9972a0cb20a"
+        },
+        "users": {
+            "count": 2,
+            "sha256": "b3c1523ad6f80207acf31cae2f6b550988bbdaafb9456e58b2e6612a35b5e941"
+        },
+        "stores": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "roles": {
+            "count": 5,
+            "sha256": "1f8b144ac5232d57148c1cfed258bef15c53293b99879eeae5ec107c5cf01475"
+        },
+        "role_abilities": {
+            "count": 35,
+            "sha256": "2717ca6a4312b9ab2c1a12d8ae8b1b76266a5328284e55bbd7c1c92369f2b53d"
+        },
+        "role_user": {
+            "count": 3,
+            "sha256": "9a7b62585248d674018956675a994a0b34d704bb64274274cb13a036e5b75b4b"
+        },
+        "malls": {
+            "count": 1,
+            "sha256": "a77a317a2141f4c0ac0658fc4c40b248c1bb921c550b1a216bb621f86af46055"
+        }
+    },
+    "duplicate_name_city_groups": 0,
+    "new_columns_present": true
+}

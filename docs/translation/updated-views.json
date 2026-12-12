@@ -1,0 +1,17 @@
+[
+  "resources\\views\\layouts\\dashboard\\admin-security.blade.php",
+  "resources\\views\\layouts\\dashboard\\admin.blade.php",
+  "resources\\views\\layouts\\dashboard\\fulfillment-security.blade.php",
+  "resources\\views\\layouts\\dashboard\\owner-neon.blade.php",
+  "resources\\views\\layouts\\dashboard\\owner.blade.php",
+  "resources\\views\\layouts\\user\\vendor-security.blade.php",
+  "resources\\views\\layouts\\user\\vendor.blade.php",
+  "resources\\views\\layouts\\website\\customer-auth.blade.php",
+  "resources\\views\\layouts\\website\\customer.blade.php",
+  "resources\\views\\layouts\\website\\front.blade.php",
+  "resources\\views\\front\\catalog\\mall.blade.php",
+  "resources\\views\\front\\catalog\\product.blade.php",
+  "resources\\views\\front\\catalog\\search.blade.php",
+  "resources\\views\\front\\catalog\\store.blade.php",
+  "resources\\views\\dashboard\\pages\\fulfillment\\index.blade.php"
+]

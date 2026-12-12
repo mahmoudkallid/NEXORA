@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "restored": [
+    "vendor",
+    "node_modules",
+    "tools/local-translation/node_modules"
+  ],
+  "method": [
+    "composer install --prefer-dist",
+    "npm ci",
+    "npm ci --prefix tools/local-translation"
+  ],
+  "checks": {
+    "focusedTests": 34,
+    "assertions": 238,
+    "localTranslation": "Welcome to the store.",
+    "sharpImageWidth": 1280,
+    "esbuild": "OK",
+    "homepageViaMySQL": 200,
+    "localServer": "http://127.0.0.1:8000/ HTTP 200"
+  },
+  "noDatabaseMigrationsOrDataChanges": true,
+  "globalPhpIniUnchanged": true
+}

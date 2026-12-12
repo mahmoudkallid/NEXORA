@@ -1,0 +1,12 @@
+/* New verification pages only. The approved Panda login and dashboard CSS are unchanged. */
+.admin-verification { min-height: 100svh; padding: 32px 18px; }
+.admin-verification .admin-security { max-width: 560px; margin: 30px auto; padding: clamp(20px, 5vw, 36px); }
+.admin-verification h1 { margin: 24px 0 14px; font-size: clamp(24px, 5vw, 32px); }
+.admin-verification form { display: grid; gap: 16px; margin-block: 20px; }
+.admin-verification [hidden] { display: none !important; }
+.admin-verification #adminQr { width: max-content; max-width: 100%; padding: 12px; background: white; margin: 0 auto; }
+.admin-verification #adminQr svg { display: block; width: 192px; height: auto; max-width: 100%; }
+.admin-verification #adminError { color: #9b1c34; overflow-wrap: anywhere; }
+.admin-verification #adminRecoveryList { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0; list-style: none; }
+.admin-verification #adminRecoveryList code { overflow-wrap: anywhere; }
+.admin-verification .actions { display: flex; flex-wrap: wrap; gap: 8px; }

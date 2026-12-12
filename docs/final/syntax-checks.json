@@ -1,0 +1,114 @@
+[
+  {
+    "file": "app/Http/Controllers/Auth/CustomerPasswordController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Front/CatalogController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Front/MallMapController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Http/Controllers/Dashboard/StoreMapController.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Mall.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Store.php",
+    "passed": true
+  },
+  {
+    "file": "app/Models/Concerns/TranslatesContent.php",
+    "passed": true
+  },
+  {
+    "file": "app/Providers/AppServiceProvider.php",
+    "passed": true
+  },
+  {
+    "file": "routes/auth.php",
+    "passed": true
+  },
+  {
+    "file": "routes/catalog.php",
+    "passed": true
+  },
+  {
+    "file": "routes/dashboard.php",
+    "passed": true
+  },
+  {
+    "file": "config/mall-map.php",
+    "passed": true
+  },
+  {
+    "file": "database/migrations/2026_11_28_000021_add_map_slot_to_stores.php",
+    "passed": true
+  },
+  {
+    "file": "tests/Feature/CustomerPasswordTest.php",
+    "passed": true
+  },
+  {
+    "file": "tests/Feature/FinalIntegrationTest.php",
+    "passed": true
+  },
+  {
+    "file": "tests/Feature/StoreMapTest.php",
+    "passed": true
+  },
+  {
+    "file": "tools/final-data-check.php",
+    "passed": true
+  },
+  {
+    "file": "tools/final-route-check.php",
+    "passed": true
+  },
+  {
+    "file": "public/customer/auth-bridge.js",
+    "passed": true
+  },
+  {
+    "file": "public/customer/password.js",
+    "passed": true
+  },
+  {
+    "file": "public/mall/mall.js",
+    "passed": true
+  },
+  {
+    "file": "public/mall/map-records.js",
+    "passed": true
+  },
+  {
+    "file": "public/admin/map-assignments.js",
+    "passed": true
+  },
+  {
+    "file": "public/localization.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/mall-bridge.js",
+    "passed": true
+  },
+  {
+    "file": "public/store-experience/js/ui.js",
+    "passed": true
+  },
+  {
+    "file": "tools/final-browser-checks.mjs",
+    "passed": true
+  },
+  {
+    "file": "tools/frontend-parity-checks.mjs",
+    "passed": true
+  }
+]

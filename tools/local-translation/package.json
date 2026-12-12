@@ -1,0 +1,1 @@
+{"private":true,"type":"module","name":"nexora-local-translation","version":"1.0.0","description":"Private CPU translation runtime; all NEXORA business logic remains in Laravel.","dependencies":{"@huggingface/transformers":"3.8.1"}}

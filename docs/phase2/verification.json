@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-24",
+  "phpunit": {
+    "tests": 24,
+    "assertions": 402,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "frontend": {
+    "public_files_checked": 139,
+    "source_files_checked": 198,
+    "public_mismatches": [],
+    "source_mismatches": [],
+    "homepage_sha256": "9eb9ba2d50536c4937c9cfda0c325665ac6a61aa7437bd2179b8af987b2a76c2"
+  },
+  "mysql_checks": "mysql-checks.json",
+  "removed_temporary_or_default_paths": [
+    ".setup",
+    ".review-tools",
+    "tools/__pycache__",
+    "resources/views/welcome.blade.php",
+    "public/favicon.ico"
+  ],
+  "frontend_auth_forms_connected": false,
+  "ai_translation_implemented": false
+}

@@ -1,0 +1,560 @@
+{
+    "date": "2026-11-26",
+    "connection": "local nexora\/MySQL",
+    "tables": {
+        "malls": {
+            "columns": [
+                "id",
+                "name",
+                "slug",
+                "city",
+                "description",
+                "status",
+                "created_at",
+                "updated_at",
+                "deleted_at",
+                "cover",
+                "cover_path",
+                "version",
+                "delivery_fee"
+            ],
+            "before": {
+                "count": 3,
+                "sha256": "37ff5a6561700ada9013b967809e9c30be6fb8321f27377782978137a5371ac0"
+            },
+            "after": {
+                "count": 3,
+                "sha256": "37ff5a6561700ada9013b967809e9c30be6fb8321f27377782978137a5371ac0"
+            },
+            "preserved": true
+        },
+        "stores": {
+            "columns": [
+                "id",
+                "mall_id",
+                "name",
+                "slug",
+                "description",
+                "status",
+                "created_at",
+                "updated_at",
+                "deleted_at",
+                "floor_id",
+                "category",
+                "unit",
+                "pending_approval",
+                "version"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "223f184796fc293e2d65a8e28b4ec3d5acece9fbada719e201ced7f6e6edda91"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "223f184796fc293e2d65a8e28b4ec3d5acece9fbada719e201ced7f6e6edda91"
+            },
+            "preserved": true
+        },
+        "admins": {
+            "columns": [
+                "id",
+                "mall_id",
+                "name",
+                "email",
+                "password",
+                "super_admin",
+                "status",
+                "two_factor_secret",
+                "two_factor_recovery_codes",
+                "two_factor_confirmed_at",
+                "remember_token",
+                "created_at",
+                "updated_at",
+                "deleted_at",
+                "version"
+            ],
+            "before": {
+                "count": 4,
+                "sha256": "2710fc77e949e430f5ba7336ca4a160e0facda7c5e514c98bec7bd86b17757b8"
+            },
+            "after": {
+                "count": 4,
+                "sha256": "2710fc77e949e430f5ba7336ca4a160e0facda7c5e514c98bec7bd86b17757b8"
+            },
+            "preserved": true
+        },
+        "users": {
+            "columns": [
+                "id",
+                "name",
+                "email",
+                "email_verified_at",
+                "password",
+                "remember_token",
+                "created_at",
+                "updated_at",
+                "store_id",
+                "phone",
+                "status",
+                "two_factor_secret",
+                "two_factor_recovery_codes",
+                "two_factor_confirmed_at",
+                "deleted_at",
+                "city",
+                "area",
+                "addresses",
+                "version"
+            ],
+            "before": {
+                "count": 5,
+                "sha256": "19ef03345390d130ee47e1181409c3e30a0d4323ec4ded154df199da590bce7d"
+            },
+            "after": {
+                "count": 5,
+                "sha256": "19ef03345390d130ee47e1181409c3e30a0d4323ec4ded154df199da590bce7d"
+            },
+            "preserved": true
+        },
+        "roles": {
+            "columns": [
+                "id",
+                "name",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 5,
+                "sha256": "73981d500687c5d0f8a258d45865e8a38f8ac754be39048bf74d38a759d84370"
+            },
+            "after": {
+                "count": 5,
+                "sha256": "73981d500687c5d0f8a258d45865e8a38f8ac754be39048bf74d38a759d84370"
+            },
+            "preserved": true
+        },
+        "role_abilities": {
+            "columns": [
+                "id",
+                "role_id",
+                "ability",
+                "type"
+            ],
+            "before": {
+                "count": 37,
+                "sha256": "8a6dbfa1875f484b047e2cb6bbc706bca08f30c4c08de0cfdc349e789a42cbfc"
+            },
+            "row_ids": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                36,
+                37,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35
+            ],
+            "new_rows": 1,
+            "after": {
+                "count": 37,
+                "sha256": "8a6dbfa1875f484b047e2cb6bbc706bca08f30c4c08de0cfdc349e789a42cbfc"
+            },
+            "preserved": true
+        },
+        "role_user": {
+            "columns": [
+                "id",
+                "role_id",
+                "authorizable_type",
+                "authorizable_id",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 9,
+                "sha256": "79d9a44c514098b9e63ff42174e0531e8aff81acd01804bc2b7bba4c85333987"
+            },
+            "after": {
+                "count": 9,
+                "sha256": "79d9a44c514098b9e63ff42174e0531e8aff81acd01804bc2b7bba4c85333987"
+            },
+            "preserved": true
+        },
+        "floors": {
+            "columns": [
+                "id",
+                "mall_id",
+                "name",
+                "capacity",
+                "version",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "403d1e3e0d45b28f05c2a30e1180da81b3fa1108266daafa755b1ce363bc33b0"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "403d1e3e0d45b28f05c2a30e1180da81b3fa1108266daafa755b1ce363bc33b0"
+            },
+            "preserved": true
+        },
+        "products": {
+            "columns": [
+                "id",
+                "store_id",
+                "name",
+                "category",
+                "description",
+                "price",
+                "status",
+                "stock",
+                "sizes",
+                "image_path",
+                "version",
+                "created_at",
+                "updated_at",
+                "deleted_at",
+                "reserved_stock"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "f001995b059f99d0a74c7d60d6d7894be9b5c6789402c28e158984aadc74187e"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "f001995b059f99d0a74c7d60d6d7894be9b5c6789402c28e158984aadc74187e"
+            },
+            "preserved": true
+        },
+        "product_colors": {
+            "columns": [
+                "id",
+                "product_id",
+                "public_key",
+                "name",
+                "hex",
+                "position",
+                "active",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 3,
+                "sha256": "14f608664b2c51a8067b4eab060cc2b024377d46a9b6434622af9874f767089a"
+            },
+            "after": {
+                "count": 3,
+                "sha256": "14f608664b2c51a8067b4eab060cc2b024377d46a9b6434622af9874f767089a"
+            },
+            "preserved": true
+        },
+        "product_variants": {
+            "columns": [
+                "id",
+                "product_id",
+                "color_id",
+                "size",
+                "variant_key",
+                "stock",
+                "active",
+                "created_at",
+                "updated_at",
+                "reserved_stock"
+            ],
+            "before": {
+                "count": 9,
+                "sha256": "923db253d98fe1f70f5cb7ef4ec7b305b14290874642bc41eed78dcd36fff60a"
+            },
+            "after": {
+                "count": 9,
+                "sha256": "923db253d98fe1f70f5cb7ef4ec7b305b14290874642bc41eed78dcd36fff60a"
+            },
+            "preserved": true
+        },
+        "shopping_carts": {
+            "columns": [
+                "id",
+                "user_id",
+                "visitor_key",
+                "version",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 5,
+                "sha256": "b2dd86be70bfb0e7e435b04f92335576dc1fbeb0cc901ea5af4e8416a82d9d9c"
+            },
+            "after": {
+                "count": 5,
+                "sha256": "b2dd86be70bfb0e7e435b04f92335576dc1fbeb0cc901ea5af4e8416a82d9d9c"
+            },
+            "preserved": true
+        },
+        "cart_items": {
+            "columns": [
+                "id",
+                "shopping_cart_id",
+                "product_id",
+                "product_variant_id",
+                "selection_key",
+                "quantity",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "c81727db64828c403da24e19969a477f195504df9418f7493cb1d6e7f67ed197"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "c81727db64828c403da24e19969a477f195504df9418f7493cb1d6e7f67ed197"
+            },
+            "preserved": true
+        },
+        "favorites": {
+            "columns": [
+                "id",
+                "shopping_cart_id",
+                "product_id",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 2,
+                "sha256": "db13519036165424d6ff2608723b290c9c834eb9eac02f836b8f1585c8ab85ec"
+            },
+            "after": {
+                "count": 2,
+                "sha256": "db13519036165424d6ff2608723b290c9c834eb9eac02f836b8f1585c8ab85ec"
+            },
+            "preserved": true
+        },
+        "shopping_imports": {
+            "columns": [
+                "token",
+                "shopping_cart_id",
+                "payload_hash",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "2212b0aa172be4a78a2574d836a1fe696d6d5cb48ea678b688fd3b671204894c"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "2212b0aa172be4a78a2574d836a1fe696d6d5cb48ea678b688fd3b671204894c"
+            },
+            "preserved": true
+        },
+        "orders": {
+            "columns": [
+                "id",
+                "reference",
+                "user_id",
+                "checkout_token",
+                "request_hash",
+                "currency",
+                "method",
+                "payment_method",
+                "payment_status",
+                "status",
+                "version",
+                "customer_name",
+                "customer_phone",
+                "customer_city",
+                "customer_area",
+                "customer_address",
+                "notes",
+                "items_total",
+                "delivery_fee",
+                "total",
+                "created_at",
+                "updated_at",
+                "assembled_at",
+                "handoff_at",
+                "delivered_at",
+                "cancelled_at",
+                "cancellation_reason",
+                "cancellation_actor_name",
+                "cancelled_by_user_id",
+                "cancelled_by_admin_id"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "10ca847df81038a279e1afad0098b547cf245066e72db6c6f276a6d133249a59"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "10ca847df81038a279e1afad0098b547cf245066e72db6c6f276a6d133249a59"
+            },
+            "preserved": true
+        },
+        "sub_orders": {
+            "columns": [
+                "id",
+                "order_id",
+                "mall_id",
+                "store_id",
+                "reference",
+                "mall_name",
+                "store_name",
+                "floor_name",
+                "unit",
+                "status",
+                "version",
+                "items_total",
+                "preparing_at",
+                "prepared_at",
+                "ready_at",
+                "created_at",
+                "updated_at",
+                "collection_nonce"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "9541a266945e5288d2c356d0c30d26cc4508a57fd4e8c7332f86edaae2249a8c"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "9541a266945e5288d2c356d0c30d26cc4508a57fd4e8c7332f86edaae2249a8c"
+            },
+            "preserved": true
+        },
+        "order_items": {
+            "columns": [
+                "id",
+                "sub_order_id",
+                "product_id",
+                "product_variant_id",
+                "name",
+                "category",
+                "color_key",
+                "color_name",
+                "size",
+                "image_path",
+                "image_category",
+                "unit_price",
+                "quantity",
+                "line_total",
+                "reservation_status",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 1,
+                "sha256": "88bd0a00ec9d9ff48ff589659fde2e68385e2acb91d76177fe4c9b3864cea738"
+            },
+            "after": {
+                "count": 1,
+                "sha256": "88bd0a00ec9d9ff48ff589659fde2e68385e2acb91d76177fe4c9b3864cea738"
+            },
+            "preserved": true
+        },
+        "order_events": {
+            "columns": [
+                "id",
+                "order_id",
+                "sub_order_id",
+                "user_id",
+                "action",
+                "from_status",
+                "to_status",
+                "created_at",
+                "updated_at",
+                "admin_id",
+                "actor_name"
+            ],
+            "before": {
+                "count": 4,
+                "sha256": "1ecbc94450fd4629a84972abf045f32f016737c44f3bc48d55478d4cf56959c7"
+            },
+            "after": {
+                "count": 4,
+                "sha256": "1ecbc94450fd4629a84972abf045f32f016737c44f3bc48d55478d4cf56959c7"
+            },
+            "preserved": true
+        },
+        "fulfillment_receipts": {
+            "columns": [
+                "id",
+                "sub_order_id",
+                "admin_id",
+                "officer_name",
+                "method",
+                "received_at",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "after": {
+                "count": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "preserved": true
+        },
+        "order_cash_receipts": {
+            "columns": [
+                "id",
+                "order_id",
+                "reference",
+                "admin_id",
+                "officer_name",
+                "receiver_name",
+                "amount",
+                "currency",
+                "payment_method",
+                "collected_at",
+                "created_at",
+                "updated_at"
+            ],
+            "before": {
+                "count": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "after": {
+                "count": 0,
+                "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "preserved": true
+        }
+    },
+    "preserved": true,
+    "finance_schema_present": true,
+    "delivery_schema_present": true,
+    "fulfillment_schema_present": true,
+    "orders_schema_present": true
+}

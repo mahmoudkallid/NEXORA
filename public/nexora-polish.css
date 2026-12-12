@@ -1,0 +1,54 @@
+/* Scoped refinement of the mall-guide call to action on the existing home page.
+   The rest of the original NEXORA homepage is not restyled. */
+.nx-mall-discovery .nx-home-mall-actions {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+  margin-top: 17px;
+}
+.nx-mall-discovery .nx-home-mall-actions > a {
+  min-height: 51px; display: inline-flex; align-items: center; justify-content: center;
+  gap: 10px; padding: 12px 19px; margin: 0; border-radius: 16px;
+  font: 800 12px/1.6 Cairo, sans-serif; text-decoration: none;
+  white-space: nowrap; position: relative; isolation: isolate;
+  transition: transform .28s cubic-bezier(.22,1,.36,1), box-shadow .28s ease, background .28s ease;
+}
+.nx-mall-discovery .nx-home-mall-guide {
+  background: linear-gradient(115deg,#b81527,#830e1d); color: #fffdf8;
+  border: 1px solid #a71920; box-shadow: 0 11px 25px #ad15262c, inset 0 1px 0 #ffffff32;
+  overflow: hidden;
+}
+.nx-mall-discovery .nx-home-mall-guide::after {
+  content: ''; pointer-events: none; position: absolute; inset: 0;
+  background: linear-gradient(105deg,transparent 16%,#ffffff4a 48%,transparent 75%);
+  transform: translateX(130%); transition: transform .65s ease;
+}
+.nx-mall-discovery .nx-home-mall-guide:hover::after,
+.nx-mall-discovery .nx-home-mall-guide:focus-visible::after { transform: translateX(-130%); }
+.nx-mall-discovery .nx-home-guide-glyph { display: inline-grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; background: #ffffff21; font-size: 23px; line-height: 1; color: #ffe3a0; }
+.nx-mall-discovery .nx-home-guide-arrow { color: #f8ca84; font-size: 20px; transition: transform .25s; }
+.nx-mall-discovery .nx-home-mall-guide:hover .nx-home-guide-arrow { transform: translateX(-4px); }
+.nx-mall-discovery .nx-home-mall-actions .nx-mall-cta { color: #8b1620; background: #fffaf1; border: 1px solid #d9b47c; box-shadow: 0 4px 13px #5e28120f; }
+.nx-mall-discovery .nx-home-mall-actions a:hover { transform: translateY(-3px); box-shadow: 0 14px 25px #a7192028; }
+.nx-mall-discovery .nx-home-mall-actions a:focus-visible { outline: 3px solid #c39445; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .nx-mall-discovery .nx-home-mall-actions { gap: 9px; }
+  .nx-mall-discovery .nx-home-mall-actions > a { min-height: 46px; padding: 10px 13px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nx-mall-discovery .nx-home-mall-actions *, .nx-mall-discovery .nx-home-mall-guide::after { transition: none !important; }
+}
+
+
+/* ROUND 8 — small polish only: softer glow, softer dark tone, and disable the homepage map button */
+.nx-mall-discovery .photo-label.is-disabled,
+.nx-mall-discovery .photo-label:disabled {
+  cursor: default;
+  opacity: .92;
+  box-shadow: none;
+  filter: none;
+  pointer-events: none;
+  background: linear-gradient(110deg, #ba202b, #97161f);
+}
+.nx-mall-discovery .photo-label.is-disabled b,
+.nx-mall-discovery .photo-label:disabled b {
+  opacity: .92;
+}

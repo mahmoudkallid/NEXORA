@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-25",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch",
+  "browser_contexts": 4,
+  "checks": [
+    "guest SQL writes require a real CSRF token",
+    "expired CSRF refreshes the session state without automatically replaying a write",
+    "old real-catalog drafts transfer to SQL exactly once while original bytes remain intact",
+    "product and customer cart controls save quantities to SQL and survive navigation",
+    "removing a cart line does not incorrectly mark a published product as unavailable",
+    "login merges guest and existing account choices once, unions favorites and clamps to actual stock",
+    "another customer sees an empty account cart and cannot edit foreign lines or forge ownership",
+    "a separate browser context restores the same account cart and favorites without localStorage",
+    "stale device edits return the current state without overwriting newer quantities",
+    "offline writes never report success or modify the last confirmed cart",
+    "logout clears account display and an old account context cannot write into the next account",
+    "cart prices and decimal totals refresh from SQL rather than browser amounts",
+    "stock exhaustion removes unavailable cart quantities while a published product stays favoritable",
+    "unpublished favorites are hidden and reappear when the same product is published again",
+    "SQL guest cart works even when browser storage is blocked",
+    "saved cart, account favorites and existing side dialogs render at desktop and mobile sizes",
+    "legacy catalog and prototype bytes are preserved after login, mutations and account changes",
+    "real cart persistence does not create fake local orders or reserve stock",
+    "no uncaught browser errors in shopping journeys"
+  ],
+  "exceptions": []
+}

@@ -1,0 +1,1147 @@
+[
+  {
+    "kind": "php",
+    "path": "app/Actions/Fortify/CreateNewUser.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Actions/Fortify/PasswordValidationRules.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Actions/Fortify/ResetUserPassword.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Actions/Fortify/UpdateUserPassword.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Actions/Fortify/UpdateUserProfileInformation.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Api/V1/ProductController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/AuthenticatedSessionController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/ConfirmablePasswordController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/NewPasswordController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/PasswordController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/PasswordResetLinkController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/RegisteredUserController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Auth/VerifyEmailController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Controller.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/AdminsController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/CategoriesController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/DashboardController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/Hr/HrBonusesController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/Hr/HrDeducationController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/Hr/HrPayrollsController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/HrController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/HrDepartmentsController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/HrEmployeesController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/HrLeaveRequestController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/ProductsController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/StoreController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Dashboard/TwoFactorAuthenticatableController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/Front/HomeController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/ProfileController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/RolePermession/RoleController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/RolePermession/UserRoleController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/User/DashboardController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/User/ProductController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/User/StoreController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/User/TeamController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Controllers/User/TwoFactorAuthenticationController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Middleware/UserHasStore.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Requests/Auth/LoginRequest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Http/Requests/ProfileUpdateRequest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/Admin.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/Category.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/HrBonus.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/HrDeducation.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/HrDepartment.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/HrEmployee.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/HrLeaveRequest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/HrPayroll.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/Product.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/Store.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Models/User.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Providers/AppServiceProvider.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/Providers/FortifyServiceProvider.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/View/Components/AppLayout.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/View/Components/GuestLayout.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/View/Components/Nav.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "app/View/Components/UserNav.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "bootstrap/app.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "bootstrap/providers.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/app.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/auth.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/cache.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/database.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/filesystems.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/fortify.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/logging.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/mail.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/multira.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/nav.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/queue.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/role-permession.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/sanctum.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/services.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/session.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "config/user-nav.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/factories/UserFactory.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/0001_01_01_000000_create_users_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/0001_01_01_000001_create_cache_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/0001_01_01_000002_create_jobs_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2025_01_01_000001_create_mrp_roles_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2025_01_01_000002_create_mrp_role_abilities_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2025_01_01_000003_create_mrp_role_user_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_07_01_182114_create_categories_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_08_16_170906_create_stores_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_08_16_171244_create_products_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_08_16_181330_add_store_id_to_users_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_08_16_182237_create_admins_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_08_28_174708_add_two_factor_columns_to_users_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_08_28_174709_create_passkeys_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_09_07_180151_create_hr_departments_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_09_12_173350_create_hr_employees_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_09_12_182815_create_hr_leave_requests_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_09_14_182218_create_hr_bonuses_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_09_21_172004_create_hr_deducations_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_09_21_181211_create_hr_payrolls_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/migrations/2026_10_31_183409_create_personal_access_tokens_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/seeders/AdminSeeder.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/seeders/CategorySeeder.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/seeders/DatabaseSeeder.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/seeders/ProductSeeder.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/seeders/StoreSeeder.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "database/seeders/UserSeeder.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "lang/ar/website.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "lang/en/website.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "routes/api.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "routes/auth.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "routes/console.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "routes/dashboard.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "routes/role-permession.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "routes/user.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "routes/web.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/Auth/AuthenticationTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/Auth/EmailVerificationTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/Auth/PasswordConfirmationTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/Auth/PasswordResetTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/Auth/PasswordUpdateTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/Auth/RegistrationTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/ExampleTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Feature/ProfileTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/TestCase.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "tests/Unit/ExampleTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/config/multira.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/routes/web.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Console/InstallCommand.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Exceptions/UnsupportedLocaleException.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Facades/Multira.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/helpers.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Http/Controllers/LocaleController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Http/Controllers/TranslationController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleCookieRedirect.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleSessionRedirect.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Middleware/LocaleViewPath.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Middleware/MultiraRedirectFilter.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Middleware/MultiraRoutes.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Multira.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/MultiraServiceProvider.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Support/JsonTranslationStore.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Support/LocaleCatalog.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/Traits/Translatable.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/View/Components/Switcher.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/src/View/Components/Translations.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/tests/JsonTranslationStoreTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/tests/MultiraTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/tests/TestCase.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/multira/tests/TranslatableTest.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/config/role-permession.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000001_create_mrp_roles_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000002_create_mrp_role_abilities_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/database/migrations/2025_01_01_000003_create_mrp_role_user_table.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/routes/web.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Concerns/HasRoles.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Console/InstallCommand.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Console/UninstallCommand.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Facades/RolePermession.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Http/Controllers/RoleController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Http/Controllers/UserRoleController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Models/Role.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Models/RoleAbility.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/RolePermessionServiceProvider.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/src/Support/AbilityManager.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/stubs/controllers/RoleController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/stubs/controllers/UserRoleController.php",
+    "passed": true
+  },
+  {
+    "kind": "php",
+    "path": "vendor/melbedran/role-permession/stubs/routes/role-permession.php",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "admin/metrics.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "admin/operations.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "admin/panda-login.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "admin/registry.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "admin/reports.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "admin/shell.js",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "assets/mall-map/index.html:15",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "assets/mall-map/index.html:517",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "assets/nexora-3d.html:616",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "contact-experience/index.html:15",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "contact-experience/index.html:389",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/account.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/auth-bridge.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/auth-template.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/home-count.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/model.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/orders.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/shop.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "customer/view.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "docs/phase3-state-tests.cjs",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "docs/phase4-orders.test.cjs",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "docs/phase5.test.cjs",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "docs/phase6.test.cjs",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "docs/phase7.test.cjs",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "docs/phase8.test.cjs",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "fulfillment/camera.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "fulfillment/portal.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "fulfillment/store.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "how-it-works.js",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "index.html:850",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "index.html:974",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "language-switch-animation.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall/mall-data.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall/mall-effects.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall/mall-polish.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall/mall.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall/offers-original-parallax.js",
+    "passed": true
+  },
+  {
+    "kind": "inline-js",
+    "path": "mall/parallax-template-original/index.html:32",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall/parallax-template-original/script.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall-showcase-animation.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "mall-statistics.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "navbar-animation.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "nexora-cart-animation.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "owner/analytics.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "owner/app.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "owner/data.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "owner/neon-lamp.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "owner/views.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "script.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/data/catalog.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/js/experience-v2.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/js/mall-bridge.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/js/motion.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/js/product.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/js/state.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/js/store.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "store-experience/js/ui.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "thunder-text-animation.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "vendor/adapter.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "vendor/analytics.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "vendor/app.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "vendor/ledger.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "vendor/manage.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "vendor/qr.js",
+    "passed": true
+  },
+  {
+    "kind": "js",
+    "path": "venom-button.js",
+    "passed": true
+  }
+]

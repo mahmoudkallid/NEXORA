@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-25",
+  "browser": "Chrome headless",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch directory",
+  "external_fonts_blocked_in_functional_checks": true,
+  "checks": [
+    "owner creates a real mall manager from the existing mall details modal",
+    "real HTTP manager creation requires CSRF",
+    "owner edits manager status without exposing or changing the existing password",
+    "an old demo session cannot open the real manager dashboard",
+    "original Panda eye and hand focus motions still run",
+    "manager credentials are verified by Laravel and invalid passwords are cleared",
+    "owner credentials in the Panda portal show the correct portal guidance before a 2FA challenge",
+    "manager can enter with a password and later enable optional 2FA from settings with a QR code",
+    "confirmed manager sees only their SQL mall and stores without demo catalog or another mall data",
+    "direct HTTP rejects another mall store and owner manager-management routes",
+    "old browser demo records do not control the authenticated manager snapshot",
+    "manager can regenerate recovery codes after voluntary enrollment",
+    "password alone cannot authenticate an enabled manager and regenerated old recovery codes are rejected",
+    "a manager recovery code is consumed once",
+    "manager dashboard navigation and security page fit the phone viewport",
+    "an owner account revision invalidates the previously verified manager session",
+    "voluntary 2FA can be disabled with the current password and later login needs only the password",
+    "owner manager list and account form fit the phone viewport",
+    "manager password and recovery codes are absent from browser storage",
+    "manager and owner creation flow has no uncaught JavaScript exceptions"
+  ],
+  "exceptions": []
+}

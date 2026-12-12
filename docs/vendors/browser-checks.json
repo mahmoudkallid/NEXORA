@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-25",
+  "database": "disposable SQLite",
+  "storage": "isolated scratch",
+  "external_fonts_blocked_in_functional_checks": true,
+  "checks": [
+    "existing manager account control creates a real vendor linked to its own SQL store",
+    "vendor account creation requires CSRF over real HTTP",
+    "manager edits and pauses the account without exposing its password or changing its assigned store",
+    "manager cannot assign an account to another mall store",
+    "legacy demo sessions grant no access and original rings and password visibility still work",
+    "password is verified and first login requires two factor enrollment before any dashboard",
+    "QR enrollment confirms TOTP and shows eight private recovery codes",
+    "vendor sees only its SQL store with empty commerce records and cannot read another store",
+    "URL and corrupted demo storage cannot switch the authenticated store",
+    "pending commerce mutations never report a successful local demo save",
+    "vendor can regenerate recovery codes but cannot disable mandatory two factor",
+    "enabled login requires a challenge and rejects replaced or already consumed recovery codes",
+    "vendor dashboard navigation and verification fit desktop and mobile",
+    "an account revision invalidates the previously verified vendor session",
+    "revising an account invalidates a pending challenge without consuming its recovery code",
+    "manager account form fits mobile and vendor credentials never enter browser storage",
+    "vendor identity and manager account flows have no uncaught JavaScript errors"
+  ],
+  "exceptions": []
+}

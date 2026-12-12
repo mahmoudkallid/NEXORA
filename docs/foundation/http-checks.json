@@ -1,0 +1,43 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "bytes": 120986,
+    "sha256": "9eb9ba2d50536c4937c9cfda0c325665ac6a61aa7437bd2179b8af987b2a76c2",
+    "matches_original": true
+  },
+  {
+    "path": "/up",
+    "status": 200,
+    "bytes": 1828,
+    "sha256": "af3df7d9eb32ff492a56605210bef93e1bdf3d6fb034a5793179b3e178e7b01d"
+  },
+  {
+    "path": "/styles.css",
+    "status": 200,
+    "bytes": 179094,
+    "sha256": "c0a0f15089f5ed24b8b9d25556919cb79a9633deadf2313436699c0648dc9619",
+    "matches_public_file": true
+  },
+  {
+    "path": "/mall/index.html",
+    "status": 200,
+    "bytes": 24395,
+    "sha256": "c8ea1cd43aecc3ae88503c2c1c2000228fb144db575a69606ea4d963074c32cf",
+    "matches_public_file": true
+  },
+  {
+    "path": "/owner/neon-login.html",
+    "status": 200,
+    "bytes": 14717,
+    "sha256": "dd9b6f5873bf873fa6d2fd88123bf820ed0c6e07066ea78328fc8ed3f557ee91",
+    "matches_public_file": true
+  },
+  {
+    "path": "/assets/mall-map/index.html",
+    "status": 200,
+    "bytes": 103416,
+    "sha256": "6fcc204f55426abe4b215d1cf2df503e3ffb06a108b78cec435f222c1a498d14",
+    "matches_public_file": true
+  }
+]

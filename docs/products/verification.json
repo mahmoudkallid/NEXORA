@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-25",
+  "phpunit": {
+    "tests": 116,
+    "assertions": 1337,
+    "failures": 0,
+    "errors": 0
+  },
+  "product_browser_checks": 18,
+  "uncaught_browser_exceptions": 0,
+  "visual_cases_this_phase": 28,
+  "measured_visual_differences": 0,
+  "visual_report": "docs/visual-parity/products-comparison.json",
+  "original_css_files_unchanged": 21,
+  "external_frontend_files_unchanged": 198,
+  "course_composer_lock_unchanged": true,
+  "route_cache_tested_and_cleared": true,
+  "mysql_additive_migration_applied": true,
+  "mysql_existing_rows_preserved": true,
+  "real_mysql_fixture_products_or_accounts_created": false,
+  "product_crud_and_inventory_connected": true,
+  "images_private_and_validated": true,
+  "soft_deletion_and_retired_variant_rows_retained": true,
+  "vendor_two_factor_enrollment_optional": true,
+  "public_product_catalog_connected": false,
+  "checkout_reservations_connected": false,
+  "manager_product_moderation_connected": false,
+  "test_database": "isolated SQLite",
+  "mysql_concurrent_stress_test_performed": false
+}

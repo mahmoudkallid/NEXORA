@@ -1,0 +1,1 @@
+{"tool":"pint","result":"fixed","files":[{"path":"tools\\translation-db-check.php","fixers":["line_ending","unary_operator_spaces","not_operator_with_successor_space"]}]}

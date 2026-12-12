@@ -1,0 +1,12 @@
+/* New verification pages only. The approved ring login and dashboard CSS are unchanged. */
+.vendor-verification { min-height: 100svh; padding: 32px 18px; }
+.vendor-verification .vendor-security { max-width: 560px; margin: 30px auto; padding: clamp(20px, 5vw, 36px); }
+.vendor-verification h1 { margin: 24px 0 14px; font-size: clamp(24px, 5vw, 32px); }
+.vendor-verification form { display: grid; gap: 16px; margin-block: 20px; }
+.vendor-verification [hidden] { display: none !important; }
+.vendor-verification #vendorQr { width: max-content; max-width: 100%; padding: 12px; background: white; margin: 0 auto; }
+.vendor-verification #vendorQr svg { display: block; width: 192px; height: auto; max-width: 100%; }
+.vendor-verification #vendorError { color: #9b1c34; overflow-wrap: anywhere; }
+.vendor-verification #vendorRecoveryList { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0; list-style: none; }
+.vendor-verification #vendorRecoveryList code { overflow-wrap: anywhere; }
+.vendor-verification .actions { display: flex; flex-wrap: wrap; gap: 8px; }

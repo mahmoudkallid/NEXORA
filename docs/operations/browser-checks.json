@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "database": "disposable SQLite",
+  "contexts": 6,
+  "checks": [
+    "vendor creates a real pending offer through the existing form",
+    "manager approval is saved for the current offer revision in their own mall",
+    "public store catalog publishes the approved discounted price",
+    "checkout charges the approved price and retains a separate immutable discount snapshot",
+    "customer can read and mark their persisted order notification",
+    "customer notification control preserves page width on mobile",
+    "another customer cannot see the order notification",
+    "changing approved economic content requires another review and notifies the vendor",
+    "editing a later offer never reprices an existing customer order",
+    "store identity and actual image uploads persist through the existing form",
+    "vendor settings and persisted notice drawer remain usable at 390px",
+    "manager event feed comes from own-mall persisted notices",
+    "owner reads dedicated customer accounts and operational orders from SQL",
+    "owner blocks a dedicated customer using the existing confirmation flow",
+    "blocking the customer revokes their old authenticated session",
+    "platform settings save to SQL without browser prototype storage",
+    "owner operational CSV exports actual SQL order value without creating a browser download",
+    "existing owner print control produces the SQL operational report as PDF",
+    "timed offer refresh preserves an open dialog and removes the expired price after interaction ends",
+    "no uncaught JavaScript exceptions across six independent browser contexts"
+  ],
+  "exceptions": []
+}

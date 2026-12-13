@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-13",
+  "action": "Remove unused platform alternatives after dependency restoration; keep Windows x64 Node CPU runtime",
+  "removed": [
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-node/bin/napi-v3/darwin",
+      "bytes": 67933549,
+      "files": 4,
+      "directory": true
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-node/bin/napi-v3/linux",
+      "bytes": 79477048,
+      "files": 7,
+      "directory": true
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-node/bin/napi-v3/win32/arm64",
+      "bytes": 35629648,
+      "files": 3,
+      "directory": true
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "bytes": 21596019,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.wasm",
+      "bytes": 11133407,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "bytes": 21596019,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": ".phpunit.result.cache",
+      "bytes": 4090,
+      "files": 1,
+      "directory": false
+    }
+  ],
+  "freedBytes": 237369780,
+  "beforeBytesExcludingGit": 839621417,
+  "afterBytesExcludingGit": 602251637,
+  "protectedFilesVerified": 19962,
+  "changedProtectedFiles": 0,
+  "platform": {
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "translationBefore": {
+    "translations": [
+      "Welcome to the store.",
+      "A comfortable cotton shirt for everyday use."
+    ]
+  },
+  "translationAfter": {
+    "translations": [
+      "Welcome to the store.",
+      "A comfortable cotton shirt for everyday use."
+    ]
+  },
+  "translationIdentical": true,
+  "imageBefore": {
+    "width": 480,
+    "height": 480,
+    "format": "webp"
+  },
+  "imageAfter": {
+    "width": 480,
+    "height": 480,
+    "format": "webp"
+  },
+  "notes": [
+    "Private models, uploaded media, PHP dependencies and root frontend build dependencies unchanged.",
+    "No database command was run.",
+    "For a different OS or architecture restore package contents using npm ci --prefix tools/local-translation.",
+    "npm ci may restore these unused alternatives on the current system too."
+  ]
+}

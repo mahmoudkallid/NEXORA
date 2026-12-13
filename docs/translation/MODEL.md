@@ -21,3 +21,13 @@ If moving to a different OS/architecture or enabling a new WASM/browser inferenc
 ## Dependencies restored (2026-12-13)
 
 Mahmoud requested the installed dependency folders back for local use. npm ci restored the complete locked local-translation dependency tree, including package-distributed platform alternatives and WASM assets. The reduced-install section above describes a historical deletion, not the current installation. Local CPU translation and Sharp were executed successfully after restoration. Composer libraries and root frontend npm tools were also restored. The private model and user media were retained.
+
+
+## Current Windows installation cleanup (2026-12-13)
+
+After restoring dependencies, Mahmoud requested another cleanup of unused files. The six platform/browser alternatives listed in the reduced-runtime section were removed again; Windows x64 native CPU translation, Sharp, private model files, user media and lockfiles remain. Native inference output was identical before and after removal, and 19962 retained protected files matched their SHA-256 baselines. This current installed copy targets Windows x64; run npm ci --prefix tools/local-translation on a different target to restore canonical package contents. See ../maintenance/unused-platform-cleanup-2026-12-13.json.
+
+
+## Final unused distribution audit (2026-12-13)
+
+A module-resolution trace of actual offline inference loaded 88 file modules, using transformers.node.mjs and no onnxruntime-web dist file. Unused browser and alternate-minified distribution files were removed from the installed Transformers/ONNX Web packages. The Node ESM/CJS entrypoints and their debug source maps, sources/types, manifests, license notices, Windows x64 native libraries and the complete private q8 model remain. Translation output and loaded module URLs matched before and after. Sharp image decoding, an in-memory Rollup build and esbuild transformation also matched; Rollup uses the retained MSVC binary rather than its removed MinGW/GNU alternative. Restore package-distributed alternatives with npm ci --prefix tools/local-translation and npm ci if needed. Evidence: ../maintenance/final-unused-files-cleanup-2026-12-13.json.

@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-13",
+  "scope": "Remove unexecuted browser/minified alternative distributions and unused MinGW Rollup native package; keep Node exports, runtime source maps, licenses and Windows MSVC native runtime",
+  "removed": [
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.mjs",
+      "bytes": 44484,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.mjs",
+      "bytes": 20856,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.bundle.min.mjs",
+      "bytes": 832611,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.bundle.min.mjs.map",
+      "bytes": 3114304,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.js",
+      "bytes": 5733825,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.min.js",
+      "bytes": 789395,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.min.js.map",
+      "bytes": 2998822,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.min.mjs",
+      "bytes": 789326,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.min.mjs.map",
+      "bytes": 2998810,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.all.mjs",
+      "bytes": 5655719,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.bundle.min.mjs",
+      "bytes": 398170,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.bundle.min.mjs.map",
+      "bytes": 1464642,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.js",
+      "bytes": 2559644,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.min.js",
+      "bytes": 355131,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.min.js.map",
+      "bytes": 1350735,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.min.mjs",
+      "bytes": 355057,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.min.mjs.map",
+      "bytes": 1350733,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.mjs",
+      "bytes": 2528294,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.bundle.min.mjs",
+      "bytes": 48022,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.bundle.min.mjs.map",
+      "bytes": 305752,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.js",
+      "bytes": 553484,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.min.js",
+      "bytes": 48076,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.min.js.map",
+      "bytes": 305760,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.min.mjs",
+      "bytes": 48008,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.min.mjs.map",
+      "bytes": 305752,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.wasm.mjs",
+      "bytes": 545806,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgl.js",
+      "bytes": 3412544,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgl.min.js",
+      "bytes": 454171,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgl.min.js.map",
+      "bytes": 1814807,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgl.min.mjs",
+      "bytes": 454034,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgl.min.mjs.map",
+      "bytes": 1814538,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgl.mjs",
+      "bytes": 3362598,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.bundle.min.mjs",
+      "bytes": 398191,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.bundle.min.mjs.map",
+      "bytes": 1464642,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.js",
+      "bytes": 2559651,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.min.js",
+      "bytes": 355138,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.min.js.map",
+      "bytes": 1350735,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs",
+      "bytes": 355071,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs.map",
+      "bytes": 1350734,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/onnxruntime-web/dist/ort.webgpu.mjs",
+      "bytes": 2528301,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/ort-wasm-simd-threaded.jsep.mjs",
+      "bytes": 44484,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.js",
+      "bytes": 2253735,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.js.map",
+      "bytes": 2146226,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.min.js",
+      "bytes": 888173,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.min.js.map",
+      "bytes": 2692154,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.node.min.cjs",
+      "bytes": 426274,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.node.min.cjs.map",
+      "bytes": 1799021,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.node.min.mjs",
+      "bytes": 470288,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.node.min.mjs.map",
+      "bytes": 1799404,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.web.js",
+      "bytes": 1777240,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.web.js.map",
+      "bytes": 1576002,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.web.min.js",
+      "bytes": 469931,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.web.min.js.map",
+      "bytes": 1798603,
+      "files": 1,
+      "directory": false
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-x64-gnu",
+      "bytes": 2011679,
+      "files": 3,
+      "directory": true
+    }
+  ],
+  "freedBytes": 77329587,
+  "beforeBytesIncludingGit": 648569854,
+  "afterBytesIncludingGit": 571240267,
+  "protectedFilesVerified": 19907,
+  "changedProtectedFiles": 0,
+  "translationBefore": {
+    "translations": [
+      "Welcome to the store.",
+      "A comfortable cotton shirt for everyday use."
+    ]
+  },
+  "translationAfter": {
+    "translations": [
+      "Welcome to the store.",
+      "A comfortable cotton shirt for everyday use."
+    ]
+  },
+  "loadedFileModulesBefore": [
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/worker.mjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.node.mjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/backend.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/backend-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/env.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/env-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/version.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/inference-session.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/inference-session-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-conversion-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-factory-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-impl-type-mapping.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-utils-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/trace.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-conversion.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-factory.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/onnx-model.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/onnx-value.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/backend.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/env.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/inference-session.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-conversion.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-factory.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/trace.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/onnx-model.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/onnx-value.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/backend-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/env-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/version.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/inference-session-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-conversion-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-factory-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-impl-type-mapping.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-utils-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/backend.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/binding.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/bin/napi-v3/win32/x64/onnxruntime_binding.node",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/version.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/constructor.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/is.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/sharp.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/detect-libc.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/process.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/filesystem.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/elf.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/libvips.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/coerce.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/classes/semver.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/debug.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/constants.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/re.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/parse-options.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/identifiers.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/parse.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/gte.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/compare.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/satisfies.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/classes/range.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/lrucache.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/classes/comparator.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/cmp.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/eq.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/neq.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/gt.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/lt.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/lte.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/trim-comparator-whitespace.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/package.json",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/sharp-win32-x64/lib/sharp-win32-x64.node",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/input.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/resize.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/composite.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/operation.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/colour.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/colour/index.cjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/colour/color.cjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/channel.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/output.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/utility.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/sharp-win32-x64/versions.json"
+  ],
+  "loadedFileModulesAfter": [
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/worker.mjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@huggingface/transformers/dist/transformers.node.mjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/backend.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/backend-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/env.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/env-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/version.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/inference-session.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/inference-session-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-conversion-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-factory-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-impl-type-mapping.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-utils-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/trace.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-conversion.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/tensor-factory.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/onnx-model.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/esm/onnx-value.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/backend.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/env.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/inference-session.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-conversion.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-factory.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/trace.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/onnx-model.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/onnx-value.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/index.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/backend-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/env-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/version.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/inference-session-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-conversion-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-factory-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-impl-type-mapping.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-common/dist/cjs/tensor-utils-impl.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/backend.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/binding.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/bin/napi-v3/win32/x64/onnxruntime_binding.node",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/onnxruntime-node/dist/version.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/constructor.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/is.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/sharp.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/detect-libc.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/process.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/filesystem.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/detect-libc/lib/elf.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/libvips.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/coerce.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/classes/semver.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/debug.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/constants.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/re.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/parse-options.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/identifiers.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/parse.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/gte.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/compare.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/satisfies.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/classes/range.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/lrucache.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/classes/comparator.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/cmp.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/eq.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/neq.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/gt.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/lt.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/functions/lte.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/semver/internal/trim-comparator-whitespace.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/package.json",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/sharp-win32-x64/lib/sharp-win32-x64.node",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/input.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/resize.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/composite.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/operation.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/colour.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/colour/index.cjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/colour/color.cjs",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/channel.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/output.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/sharp/lib/utility.js",
+    "file:///C:/Users/L%205/Desktop/%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%8A/Nexora/Nexora/tools/local-translation/node_modules/@img/sharp-win32-x64/versions.json"
+  ],
+  "buildAndImageBefore": {
+    "native": [
+      "msvc"
+    ],
+    "rollup": "const nexoraCleanupCheck = 42;\n\nexport { nexoraCleanupCheck };\n",
+    "esbuild": "const x = 42;\n",
+    "image": {
+      "width": 480,
+      "height": 480,
+      "format": "webp"
+    }
+  },
+  "buildAndImageAfter": {
+    "native": [
+      "msvc"
+    ],
+    "rollup": "const nexoraCleanupCheck = 42;\n\nexport { nexoraCleanupCheck };\n",
+    "esbuild": "const x = 42;\n",
+    "image": {
+      "width": 480,
+      "height": 480,
+      "format": "webp"
+    }
+  },
+  "noDatabaseCommands": true,
+  "preserved": [
+    "Application source and public assets",
+    "Private user uploads and complete private model",
+    "PHP vendor and root frontend build libraries except unused MinGW binding",
+    "Active Node ESM/CJS entrypoints and their debugging source maps",
+    "Tests, documentation and teacher reference source",
+    "Git history, remotes, index and objects"
+  ],
+  "reinstall": "npm ci --prefix tools/local-translation restores browser distributions; npm ci restores root optional package distributions when needed."
+}
